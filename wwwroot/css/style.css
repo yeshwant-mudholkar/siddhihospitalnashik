@@ -58,7 +58,7 @@ img {
 /* ---------- HEADER ---------- */
 
 .header {
-    background: var(--white);
+    background: #fff3cd;
     position: relative;
     width: 100%;
     z-index: 100;
@@ -72,7 +72,6 @@ img {
     min-height: 100px;
     gap: 30px;
 }
-
 /* ---------- HOSPITAL LOGO ---------- */
 
 .logo {
@@ -102,7 +101,6 @@ img {
         .logo span span {
             color: var(--primary);
         }
-
 /* ---------- NAVIGATION ---------- */
 
 .nav {
@@ -120,7 +118,6 @@ img {
         .nav a:hover {
             color: var(--primary);
         }
-
 /* ---------- BUTTONS ---------- */
 
 .btn {
@@ -142,7 +139,6 @@ img {
     .btn-primary:hover {
         background: var(--primary-dark);
     }
-
 /* ---------- HERO SECTION ---------- */
 
 .hero {
@@ -162,7 +158,6 @@ img {
         max-width: 750px;
         margin: auto;
     }
-
 /* ---------- SECTION ---------- */
 
 .section {
@@ -185,7 +180,6 @@ img {
         color: var(--muted);
         font-size: 1rem;
     }
-
 /* ---------- CONTACT HERO ---------- */
 
 .contact-hero {
@@ -205,7 +199,6 @@ img {
         margin: auto;
         font-size: 1.05rem;
     }
-
 /* ---------- CONTACT SECTION ---------- */
 
 .contact-section {
@@ -258,7 +251,6 @@ img {
     color: var(--primary);
     font-weight: bold;
 }
-
 /* ---------- LOCATION SECTION ---------- */
 
 .location-section {
@@ -299,7 +291,6 @@ img {
         height: 350px;
         border: 0;
     }
-
 /* ---------- FOOTER ---------- */
 
 .footer {
@@ -313,7 +304,6 @@ img {
         color: #cbd5e1;
         font-size: 0.95rem;
     }
-
 /* ---------- GENERAL RESPONSIVE ---------- */
 
 @media (max-width: 900px) {
@@ -334,7 +324,6 @@ img {
         grid-template-columns: 1fr;
     }
 }
-
 /* ---------- TABLETS AND MOBILE ---------- */
 
 @media (max-width: 768px) {
@@ -391,7 +380,6 @@ img {
         font-size: 1.8rem;
     }
 }
-
 /* ---------- SMALL MOBILE ---------- */
 
 @media (max-width: 600px) {
