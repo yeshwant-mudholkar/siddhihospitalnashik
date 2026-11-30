@@ -294,12 +294,13 @@ a {
         font-size: 1.4rem;
         text-decoration: none;
     }
+
         .logo img {
             width: 100px;
             height: 100px;
             object-fit: contain;
-            display: block;
         }
+
     .map-wrapper iframe {
         height: 350px;
     }
