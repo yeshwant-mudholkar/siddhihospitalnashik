@@ -1,7 +1,9 @@
 ﻿
-/* =========================================
+/* =====================================================
    SIDDHI HOSPITAL - WEBSITE STYLES
-   ========================================= */
+   ===================================================== */
+
+/* ---------- CSS VARIABLES ---------- */
 
 :root {
     --primary: #0f766e;
@@ -15,6 +17,8 @@
     --border: #e2e8f0;
     --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
 }
+
+/* ---------- RESET ---------- */
 
 * {
     margin: 0;
@@ -38,11 +42,128 @@ a {
     color: inherit;
 }
 
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ---------- COMMON CONTAINER ---------- */
+
 .container {
     width: 90%;
     max-width: 1200px;
     margin: auto;
 }
+
+/* ---------- HEADER ---------- */
+
+.header {
+    background: var(--white);
+    position: relative;
+    width: 100%;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100px;
+    gap: 30px;
+}
+
+/* ---------- HOSPITAL LOGO ---------- */
+
+.logo {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 15px;
+    white-space: nowrap;
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--navy);
+    flex-shrink: 0;
+}
+
+    .logo img {
+        width: 85px;
+        height: 85px;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+
+    .logo span {
+        display: inline-block;
+    }
+
+        .logo span span {
+            color: var(--primary);
+        }
+
+/* ---------- NAVIGATION ---------- */
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+    .nav a {
+        color: var(--navy);
+        font-weight: 600;
+        transition: color 0.3s ease;
+    }
+
+        .nav a:hover {
+            color: var(--primary);
+        }
+
+/* ---------- BUTTONS ---------- */
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+}
+
+    .btn-primary:hover {
+        background: var(--primary-dark);
+    }
+
+/* ---------- HERO SECTION ---------- */
+
+.hero {
+    background: linear-gradient( 135deg, var(--navy), var(--primary-dark) );
+    color: var(--white);
+    text-align: center;
+    padding: 80px 20px;
+}
+
+    .hero h1 {
+        font-size: 2.8rem;
+        margin-bottom: 15px;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+        max-width: 750px;
+        margin: auto;
+    }
+
+/* ---------- SECTION ---------- */
 
 .section {
     padding: 80px 0;
@@ -56,114 +177,40 @@ a {
     .section-heading h1,
     .section-heading h2 {
         color: var(--navy);
-        font-size: 2.5rem;
-        margin-bottom: 12px;
+        font-size: 2rem;
+        margin-bottom: 15px;
     }
 
     .section-heading p {
         color: var(--muted);
-        font-size: 1.05rem;
+        font-size: 1rem;
     }
 
-/* Header */
-
-.header {
-    background: var(--white);
-    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-}
-
-.header-inner {
-    min-height: 85px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 25px;
-}
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    font-size: 1.4rem;
-    text-decoration: none;
-}
-
-    .logo img {
-        width: 100px;
-        height: 100px;
-        object-fit: contain;
-    }
-
-.nav {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-}
-
-    .nav a {
-        font-weight: 600;
-        color: var(--navy);
-        transition: color 0.3s ease;
-    }
-
-        .nav a:hover {
-            color: var(--primary);
-        }
-
-.btn {
-    display: inline-block;
-    padding: 13px 24px;
-    border-radius: 8px;
-    font-weight: 700;
-    text-align: center;
-    transition: all 0.3s ease;
-}
-
-.btn-primary {
-    background: var(--primary);
-    color: var(--white);
-}
-
-    .btn-primary:hover {
-        background: var(--primary-dark);
-        transform: translateY(-2px);
-    }
-
-.btn-outline {
-    border: 2px solid var(--primary);
-    color: var(--primary);
-}
-
-    .btn-outline:hover {
-        background: var(--primary);
-        color: var(--white);
-    }
-
-/* Contact Hero */
+/* ---------- CONTACT HERO ---------- */
 
 .contact-hero {
-    background: linear-gradient(135deg, var(--navy), var(--primary-dark));
+    background: linear-gradient( 135deg, var(--navy), var(--primary-dark) );
     color: var(--white);
-    padding: 90px 0;
     text-align: center;
+    padding: 65px 20px;
 }
 
     .contact-hero h1 {
-        font-size: 3rem;
+        font-size: 2.2rem;
         margin-bottom: 15px;
     }
 
     .contact-hero p {
         max-width: 700px;
         margin: auto;
-        font-size: 1.15rem;
-        color: #dbeafe;
+        font-size: 1.05rem;
     }
 
-/* Contact Cards */
+/* ---------- CONTACT SECTION ---------- */
+
+.contact-section {
+    padding: 80px 0;
+}
 
 .contact-grid {
     display: grid;
@@ -173,68 +220,93 @@ a {
 
 .contact-card {
     background: var(--white);
-    padding: 35px 28px;
+    padding: 35px 25px;
     border-radius: 16px;
-    box-shadow: var(--shadow);
     text-align: center;
+    box-shadow: var(--shadow);
     transition: transform 0.3s ease;
 }
 
     .contact-card:hover {
-        transform: translateY(-6px);
+        transform: translateY(-5px);
     }
 
 .contact-icon {
     width: 70px;
     height: 70px;
     margin: 0 auto 20px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     background: #ccfbf1;
     border-radius: 50%;
-    color: var(--primary);
-    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
 }
 
 .contact-card h3 {
     color: var(--navy);
-    font-size: 1.35rem;
     margin-bottom: 15px;
+    font-size: 1.3rem;
 }
 
 .contact-card p {
     color: var(--muted);
+    margin-bottom: 10px;
 }
 
 .contact-card a {
     color: var(--primary);
-    font-weight: 600;
+    font-weight: bold;
 }
 
-/* Map */
+/* ---------- LOCATION SECTION ---------- */
+
+.location-section {
+    padding: 80px 0;
+    background: var(--white);
+}
+
+.location-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.location-info {
+    padding: 25px;
+}
+
+    .location-info h2 {
+        color: var(--navy);
+        margin-bottom: 20px;
+    }
+
+    .location-info p {
+        margin-bottom: 15px;
+        color: var(--muted);
+    }
 
 .map-wrapper {
+    width: 100%;
+    border-radius: 12px;
     overflow: hidden;
-    border-radius: 18px;
     box-shadow: var(--shadow);
-    background: var(--white);
 }
 
     .map-wrapper iframe {
         width: 100%;
-        height: 450px;
+        height: 350px;
         border: 0;
-        display: block;
     }
 
-/* Footer */
+/* ---------- FOOTER ---------- */
 
 .footer {
     background: var(--navy);
     color: var(--white);
-    padding: 35px 0;
     text-align: center;
+    padding: 30px 20px;
 }
 
     .footer p {
@@ -242,65 +314,90 @@ a {
         font-size: 0.95rem;
     }
 
-
-
-.header-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.logo {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 15px;
-    white-space: nowrap;
-}
-
-    .logo img {
-        flex-shrink: 0;
-    }
-
-    .logo span {
-        display: inline;
-    }
-
-/* Responsive */
+/* ---------- GENERAL RESPONSIVE ---------- */
 
 @media (max-width: 900px) {
+
+    .header-inner {
+        gap: 20px;
+    }
+
+    .nav {
+        gap: 20px;
+    }
+
     .contact-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .header-inner {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
+    .location-content {
+        grid-template-columns: 1fr;
     }
+}
+
+/* ---------- TABLETS AND MOBILE ---------- */
+
+@media (max-width: 768px) {
+
+    .header-inner {
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px 0;
+        gap: 20px;
+    }
+
+    .logo {
+        justify-content: center;
+        font-size: 1.3rem;
+    }
+
+        .logo img {
+            width: 75px;
+            height: 75px;
+        }
 
     .nav {
         flex-wrap: wrap;
         justify-content: center;
-    }
-}
-
-@media (max-width: 600px) {
-    .section {
-        padding: 55px 0;
+        gap: 20px;
     }
 
-    .contact-hero {
-        padding: 65px 0;
+    .header-inner > .btn {
+        margin-top: 5px;
     }
 
-        .contact-hero h1 {
+    .hero {
+        padding: 60px 20px;
+    }
+
+        .hero h1 {
             font-size: 2.2rem;
         }
 
+    .contact-hero {
+        padding: 55px 20px;
+    }
+
+        .contact-hero h1 {
+            font-size: 2rem;
+        }
+
+    .section {
+        padding: 60px 0;
+    }
+
     .section-heading h1,
     .section-heading h2 {
-        font-size: 2rem;
+        font-size: 1.8rem;
+    }
+}
+
+/* ---------- SMALL MOBILE ---------- */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 92%;
     }
 
     .contact-grid {
@@ -309,27 +406,48 @@ a {
 
     .nav {
         gap: 15px;
+        font-size: 0.95rem;
     }
 
-        .nav a {
-            font-size: 0.9rem;
-        }
-
     .logo {
-        display: flex;
-        align-items: center;
-        gap: 15px;
-        font-size: 1.4rem;
-        text-decoration: none;
+        font-size: 1.2rem;
+        gap: 10px;
     }
 
         .logo img {
-            width: 100px;
-            height: 100px;
-            object-fit: contain;
+            width: 65px;
+            height: 65px;
         }
 
+    .btn {
+        padding: 11px 20px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .contact-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .contact-hero p {
+        font-size: 1rem;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .contact-card {
+        padding: 30px 20px;
+    }
+
     .map-wrapper iframe {
-        height: 350px;
+        height: 300px;
     }
 }
