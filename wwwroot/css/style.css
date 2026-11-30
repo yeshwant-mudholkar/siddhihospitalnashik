@@ -288,7 +288,17 @@ a {
 
     .logo {
         font-size: 1.4rem;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
     }
+
+        .logo img {
+            height: 50px;
+            width: 50px;
+            object-fit: contain;
+        }
 
     .map-wrapper iframe {
         height: 350px;
