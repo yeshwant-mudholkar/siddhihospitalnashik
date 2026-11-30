@@ -58,7 +58,7 @@ img {
 /* ---------- HEADER ---------- */
 
 .header {
-    background: #fff3cd;
+    background: var(--white);
     position: relative;
     width: 100%;
     z-index: 100;
