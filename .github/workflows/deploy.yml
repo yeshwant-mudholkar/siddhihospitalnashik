@@ -29,12 +29,20 @@ jobs:
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
           subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
 
+      - name: Prepare static website with build version
+        run: |
+          mkdir -p deploy
+          cp -r wwwroot/. deploy/
+          VERSION="${GITHUB_SHA::7}"
+          sed -i "s/__BUILD_VERSION__/$VERSION/g" deploy/index.html
+          echo "Website asset version: $VERSION"
+
       - name: Deploy static website files
         run: |
           az storage blob upload-batch \
             --account-name "${{ vars.AZURE_STORAGE_ACCOUNT }}" \
             --destination '$web' \
-            --source ./wwwroot \
+            --source ./deploy \
             --auth-mode login \
             --overwrite
 
