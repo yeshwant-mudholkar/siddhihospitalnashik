@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Hospital photographs managed separately in Azure Storage
+/wwwroot/images/facilities/
+/wwwroot/images/hospital/
+/wwwroot/images/virtual-tour/
