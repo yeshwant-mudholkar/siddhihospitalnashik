@@ -1,6 +1,7 @@
 ﻿﻿/* =====================================================
    SIDDHI HOSPITAL - DYNAMIC OPTIMIZED GALLERY
    Loads category image-mapping.csv files from Azure Storage.
+   Yeshwant Mudholkar 08-12-2026
    ===================================================== */
 
 (function () {
