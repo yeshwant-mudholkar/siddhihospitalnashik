@@ -1,0 +1,219 @@
+﻿
+/* =====================================================
+   SIDDHI HOSPITAL - GALLERY STYLES
+   ===================================================== */
+
+/* ---------- GALLERY HERO ---------- */
+
+.gallery-hero {
+    background: linear-gradient(135deg, var(--navy), var(--primary-dark));
+    color: var(--white);
+    text-align: center;
+    padding: 65px 20px;
+}
+
+    .gallery-hero h1 {
+        font-size: 2.2rem;
+        margin-bottom: 15px;
+    }
+
+    .gallery-hero p {
+        max-width: 750px;
+        margin: auto;
+        font-size: 1.05rem;
+    }
+
+/* ---------- GALLERY SECTION ---------- */
+
+.gallery-section {
+    padding: 70px 0;
+}
+
+.gallery-category {
+    margin-bottom: 65px;
+}
+
+    .gallery-category h2 {
+        color: var(--navy);
+        font-size: 1.7rem;
+        margin-bottom: 10px;
+    }
+
+    .gallery-category p {
+        color: var(--muted);
+        margin-bottom: 25px;
+    }
+
+/* ---------- GALLERY GRID ---------- */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gallery-item {
+    background: var(--white);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    transition: transform 0.3s ease;
+}
+
+    .gallery-item:hover {
+        transform: translateY(-5px);
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 240px;
+        object-fit: cover;
+    }
+
+.gallery-caption {
+    padding: 15px;
+    color: var(--navy);
+    font-weight: 600;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-hero {
+        padding: 50px 20px;
+    }
+
+        .gallery-hero h1 {
+            font-size: 1.8rem;
+        }
+
+    .gallery-section {
+        padding: 45px 0;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .gallery-item img {
+        height: 230px;
+    }
+}
+
+
+/* ---------- GALLERY CATEGORY OVERVIEW ---------- */
+
+.gallery-category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.gallery-category-card {
+    display: block;
+    width: 100%;
+    padding: 0;
+    text-align: left;
+    font: inherit;
+    color: inherit;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .gallery-category-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 14px 35px rgba(15, 23, 42, 0.12);
+    }
+
+    .gallery-category-card:focus-visible,
+    .gallery-back-button:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 4px;
+    }
+
+    .gallery-category-card img {
+        display: block;
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+.gallery-category-details {
+    padding: 20px;
+}
+
+    .gallery-category-details h2 {
+        color: var(--navy);
+        font-size: 1.25rem;
+        margin-bottom: 10px;
+    }
+
+    .gallery-category-details p {
+        color: var(--muted);
+        margin-bottom: 15px;
+        line-height: 1.6;
+    }
+
+.gallery-photo-count {
+    display: inline-block;
+    color: var(--primary-dark);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.gallery-back-button {
+    display: inline-block;
+    margin-bottom: 25px;
+    padding: 10px 18px;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+    .gallery-back-button:hover {
+        background: var(--primary-dark);
+    }
+
+.gallery-detail-heading {
+    color: var(--navy);
+    font-size: 1.7rem;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 900px) {
+    .gallery-category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-category-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .gallery-category-card img {
+        height: 210px;
+    }
+
+    .gallery-category-details {
+        padding: 16px;
+    }
+}
