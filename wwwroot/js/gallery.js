@@ -12,7 +12,6 @@
     const CATEGORY_CONFIG = [
         { group: "hospital", folder: "exterior", title: "Hospital Exterior", description: "A look at Siddhi Hospital and its surroundings." },
         { group: "hospital", folder: "reception", title: "Reception and Waiting Areas", description: "Our reception and visitor waiting spaces." },
-        { group: "hospital", folder: "exterior", title: "Hospital Exterior", description: "Hospital Front View, Entrance, Parking area, Medical Store." },
         { group: "hospital", folder: "interior", title: "Hospital Interiors", description: "Hospital corridors and interior spaces." },
         { group: "hospital", folder: "consultation", title: "Consultation Rooms", description: "Consultation spaces within the hospital." },
         { group: "hospital", folder: "departments", title: "Departments", description: "Department information and hospital service directories." },
