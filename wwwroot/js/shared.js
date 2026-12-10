@@ -13,6 +13,7 @@ document.addEventListener("DOMContentLoaded", async function () {
             }
 
             headerContainer.innerHTML = await response.text();
+            document.dispatchEvent(new Event("headerLoaded"));
         }
         catch (error) {
             console.error("Header loading error:", error);

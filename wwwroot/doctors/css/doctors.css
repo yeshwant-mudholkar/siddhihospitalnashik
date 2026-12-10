@@ -408,3 +408,110 @@
 /* ---------------------------------------------------------
    END OF DOCTORS DIRECTORY STYLES
    --------------------------------------------------------- */
+
+
+/* =========================================================
+   VISUAL REFINEMENTS - DOCTORS DIRECTORY
+   Existing layout and functionality preserved
+   ========================================================= */
+
+/* Doctor Cards */
+.doctor-card {
+    border-radius: 15px;
+    border: 1px solid #e5edf0;
+    box-shadow: 0 5px 18px rgba(22, 50, 79, 0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+    .doctor-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(15, 118, 110, 0.35);
+        box-shadow: 0 14px 30px rgba(22, 50, 79, 0.12);
+    }
+
+/* Doctor Photograph Area */
+.doctor-card-image {
+    height: 225px;
+    padding: 16px;
+    background: linear-gradient(145deg, #f1f7f8, #eaf2f5);
+    border-bottom: 1px solid #edf1f3;
+}
+
+    .doctor-card-image img {
+        border-radius: 10px;
+    }
+
+/* Doctor Information */
+.doctor-card-content {
+    padding: 20px;
+}
+
+    .doctor-card-content h3 {
+        min-height: 25px;
+        margin-bottom: 11px;
+        font-size: 17px;
+        letter-spacing: -0.2px;
+    }
+
+.doctor-card-department {
+    margin-bottom: 14px;
+    padding: 6px 12px;
+    background: #e8f5f2;
+    color: #11665f;
+    font-size: 12px;
+    letter-spacing: 0.1px;
+}
+
+.doctor-card-qualification {
+    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+/* View Profile Button */
+.doctor-profile-link {
+    width: 100%;
+    min-height: 43px;
+    margin-top: auto;
+    border-radius: 7px;
+    letter-spacing: 0.1px;
+    box-shadow: 0 3px 8px rgba(15, 118, 110, 0.13);
+}
+
+    .doctor-profile-link:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 5px 12px rgba(15, 118, 110, 0.2);
+    }
+
+/* Search and Filter Panel */
+.doctors-toolbar {
+    border-radius: 15px;
+    box-shadow: 0 7px 24px rgba(22, 50, 79, 0.07);
+}
+
+/* Results Count */
+.doctors-results p {
+    font-weight: 500;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .doctor-card-image {
+        height: 215px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .doctor-card-image {
+        height: 250px;
+    }
+
+    .doctor-card-content h3 {
+        min-height: auto;
+    }
+}
+
+/* =========================================================
+   END OF VISUAL REFINEMENTS
+   ========================================================= */
