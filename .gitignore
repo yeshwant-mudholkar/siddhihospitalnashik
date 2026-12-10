@@ -363,7 +363,11 @@ MigrationBackup/
 FodyWeavers.xsd
 
 # Hospital photographs managed separately in Azure Storage
+/wwwroot/images/doctors-profile/
 /wwwroot/images/facilities/
 /wwwroot/images/hospital/
 /wwwroot/images/virtual-tour/
 /wwwroot/images/optimized
+/wwwroot/images/doctors-profile/
+/wwwroot/images/doctors-profile/dr-b-k-mutha.jpg
+/wwwroot/images/doctors-profile/dr-sudarshan-patil.jpg
