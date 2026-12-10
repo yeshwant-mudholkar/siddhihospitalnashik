@@ -1,0 +1,115 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Doctors | Siddhi Hospital Nashik</title>
+
+    <meta name="description"
+          content="Meet the experienced doctors and specialists at Siddhi Hospital Nashik. Explore our medical team and their professional profiles.">
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/doctors/css/doctors.css">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+</head>
+
+<body>
+
+    <!-- Shared Header -->
+    <div id="site-header"></div>
+
+    <main class="doctors-page">
+
+        <!-- Page Hero -->
+        <section class="doctors-hero">
+            <div class="container">
+                <h1>Our Doctors</h1>
+                <p>
+                    Meet our team of doctors and medical specialists
+                    dedicated to providing quality healthcare.
+                </p>
+            </div>
+        </section>
+
+        <!-- Doctors Directory -->
+        <section class="doctors-section">
+            <div class="container">
+
+                <div class="doctors-intro">
+                    <h2>Meet Our Medical Team</h2>
+                    <p>
+                        Explore our doctors by name or department
+                        and learn more about their professional
+                        qualifications and areas of expertise.
+                    </p>
+                </div>
+
+                <!-- Search and Department Filter -->
+                <div class="doctors-toolbar">
+
+                    <div class="doctor-search">
+                        <label for="doctorSearch">Search Doctors</label>
+                        <input type="search"
+                               id="doctorSearch"
+                               placeholder="Search by doctor name or speciality..."
+                               autocomplete="off">
+                    </div>
+
+                    <div class="doctor-filter">
+                        <label for="departmentFilter">Department</label>
+                        <select id="departmentFilter">
+                            <option value="">All Departments</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <!-- Doctor Count -->
+                <div class="doctors-results">
+                    <p id="doctorCount" aria-live="polite">
+                        Loading doctors...
+                    </p>
+                </div>
+
+                <!-- Doctor Cards -->
+                <div id="doctorsGrid"
+                     class="doctors-grid"
+                     aria-live="polite">
+
+                    <div class="doctors-loading">
+                        Loading doctor profiles...
+                    </div>
+
+                </div>
+
+                <!-- No Results -->
+                <div id="noDoctorsFound" class="no-doctors-found" hidden>
+                    <h3>No Doctors Found</h3>
+                    <p>
+                        No doctors match your search.
+                        Please try another name or department.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <div id="site-footer"></div>
+
+    <!-- Shared Components -->
+    <script src="/js/shared.js"></script>
+
+    <!-- Doctors Directory Logic -->
+    <script src="/doctors/js/doctors.js"></script>
+
+</body>
+</html>

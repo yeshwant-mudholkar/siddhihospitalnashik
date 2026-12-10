@@ -1,0 +1,169 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Doctor Profile | Siddhi Hospital Nashik</title>
+
+    <meta name="description"
+          content="View doctor profile, qualifications, experience and areas of expertise at Siddhi Hospital Nashik.">
+
+    <!-- Common Website CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+
+    <!-- Doctor Profile CSS -->
+    <link rel="stylesheet" href="/doctors/css/doctor-profile.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+</head>
+
+<body>
+
+    <!-- Shared Header -->
+    <div id="site-header"></div>
+
+    <main class="doctor-profile-page">
+
+        <!-- Profile Hero -->
+        <section class="doctor-profile-hero">
+            <div class="container">
+
+                <a href="/doctors/doctors.html" class="back-to-doctors">
+                    <span aria-hidden="true">←</span>
+                    Back to Our Doctors
+                </a>
+
+                <div class="doctor-profile-heading">
+                    <p class="doctor-profile-label">OUR MEDICAL TEAM</p>
+                    <h1 id="doctorName">Loading Doctor Profile...</h1>
+                    <p id="doctorDepartment" class="doctor-profile-department"></p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Doctor Profile Details -->
+        <section class="doctor-profile-section">
+
+            <div class="container">
+
+                <div id="doctorProfileContent" class="doctor-profile-content">
+
+                    <!-- Doctor Photo -->
+                    <div class="doctor-profile-photo">
+                        <img id="doctorImage"
+                             src=""
+                             alt="Doctor photograph">
+                    </div>
+
+                    <!-- Doctor Information -->
+                    <div class="doctor-profile-information">
+
+                        <div id="doctorDesignationSection"
+                             class="profile-information-item"
+                             hidden>
+
+                            <h2>Designation</h2>
+                            <p id="doctorDesignation"></p>
+
+                        </div>
+
+                        <div id="doctorQualificationsSection"
+                             class="profile-information-item"
+                             hidden>
+
+                            <h2>Qualifications</h2>
+                            <p id="doctorQualifications"></p>
+
+                        </div>
+
+                        <div id="doctorExperienceSection"
+                             class="profile-information-item"
+                             hidden>
+
+                            <h2>Professional Experience</h2>
+                            <p id="doctorExperience"></p>
+
+                        </div>
+
+                        <div id="doctorTrainingSection"
+                             class="profile-information-item"
+                             hidden>
+
+                            <h2>Training & Institutions</h2>
+                            <p id="doctorTraining"></p>
+
+                        </div>
+
+                        <div id="doctorExpertiseSection"
+                             class="profile-information-item"
+                             hidden>
+
+                            <h2>Expertise & Areas of Interest</h2>
+                            <p id="doctorExpertise"></p>
+
+                        </div>
+
+                        <div id="doctorProceduresSection"
+                             class="profile-information-item"
+                             hidden>
+
+                            <h2>Conditions & Procedures</h2>
+                            <p id="doctorProcedures"></p>
+
+                        </div>
+
+                        <div id="doctorNotesSection"
+                             class="profile-information-item"
+                             hidden>
+
+                            <h2>Additional Information</h2>
+                            <p id="doctorNotes"></p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Doctor Not Found -->
+                <div id="doctorNotFound" class="doctor-not-found" hidden>
+
+                    <h2>Doctor Profile Not Found</h2>
+
+                    <p>
+                        We could not find the requested doctor profile.
+                        Please return to our Doctors Directory.
+                    </p>
+
+                    <a href="/doctors/doctors.html" class="back-to-doctors-button">
+                        View All Doctors
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <div id="site-footer"></div>
+
+    <!-- Shared Website JavaScript -->
+    <script src="/js/shared.js"></script>
+
+    <!-- Doctor Profile JavaScript -->
+    <script src="/doctors/js/doctor-profile.js"></script>
+
+</body>
+</html>

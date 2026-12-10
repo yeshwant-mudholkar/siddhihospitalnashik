@@ -1,11 +1,12 @@
-﻿document.addEventListener("DOMContentLoaded", async function () {
+﻿
+document.addEventListener("DOMContentLoaded", async function () {
 
     // Load shared header
     const headerContainer = document.getElementById("site-header");
 
     if (headerContainer) {
         try {
-            const response = await fetch("components/header.html");
+            const response = await fetch("/components/header.html");
 
             if (!response.ok) {
                 throw new Error("Unable to load shared header.");
@@ -23,7 +24,7 @@
 
     if (footerContainer) {
         try {
-            const response = await fetch("components/footer.html");
+            const response = await fetch("/components/footer.html");
 
             if (!response.ok) {
                 throw new Error("Unable to load shared footer.");
