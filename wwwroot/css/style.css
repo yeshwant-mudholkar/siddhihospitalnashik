@@ -1025,80 +1025,252 @@ body,
     display: block;
 }
 
-/* =====================================
-   FACILITIES & SERVICES PAGE
-===================================== */
 
-.facility-section {
+/* =========================================
+   HOME PAGE - IMAGE SLIDER
+========================================= */
+
+.hero-slider {
+    position: relative;
     width: 100%;
-    margin-bottom: 25px;
-}
-
-    .facility-section h3 {
-        color: var(--primary);
-        font-size: 1.2rem;
-        margin-bottom: 20px;
-    }
-
-    .facility-section p {
-        color: var(--text);
-    }
-
-    .facility-section ul {
-        margin: 0;
-        padding-left: 22px;
-    }
-
-    .facility-section li {
-        color: var(--text);
-        line-height: 1.9;
-        padding-left: 4px;
-    }
-
-.facility-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
-    width: 100%;
-}
-
-.facility-divider {
-    width: 100%;
-    height: 1px;
-    background: var(--border);
-    margin: 25px 0;
-}
-
-/* Mobile Responsive */
-
-@media (max-width: 768px) {
-    .facility-section {
-        padding: 25px;
-    }
-
-    .facility-grid {
-        grid-template-columns: 1fr;
-        gap: 0;
-    }
-}
-
-
-/* Facilities heading with medical icon */
-
-.facility-heading {
+    height: clamp(480px, 65vw, 680px);
+    overflow: hidden;
     display: flex;
     align-items: center;
-    gap: 14px;
-    margin-bottom: 20px;
+    justify-content: center;
+    isolation: isolate;
+    background: #eaf1f5;
 }
 
-    .facility-heading svg {
-        width: 38px;
-        height: 38px;
-        flex-shrink: 0;
-        color: var(--primary);
+/* Blurred side background */
+
+.hero-slider-backdrop {
+    position: absolute;
+    inset: -25px;
+    z-index: -2;
+    background: linear-gradient(135deg, #eaf3f7, #dce9ef);
+    filter: blur(18px);
+}
+
+/* Slide container */
+
+.hero-slider-track {
+    position: relative;
+    width: min(78%, 1250px);
+    height: 100%;
+    z-index: -1;
+}
+
+/* Individual slides */
+
+.hero-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s ease, visibility 1s ease;
+}
+
+    .hero-slide.active {
+        opacity: 1;
+        visibility: visible;
     }
 
-    .facility-heading h3 {
-        margin: 0;
+    .hero-slide img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: contain;
+        object-position: center;
     }
+
+/* Soft side blur using active slide image */
+
+.hero-slider::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background: inherit;
+}
+
+/* Readability overlay */
+
+.hero-slider-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient( 90deg, rgba(15, 35, 55, 0.12), rgba(15, 35, 55, 0.04), rgba(15, 35, 55, 0.12) );
+    pointer-events: none;
+}
+
+/* Welcome text */
+
+.hero-slider-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(90%, 850px);
+    padding: 25px;
+    text-align: center;
+    color: #ffffff;
+    z-index: 3;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+
+    .hero-slider-content h1 {
+        color: #ffffff;
+        font-size: clamp(2rem, 4vw, 3.5rem);
+        margin-bottom: 18px;
+    }
+
+    .hero-slider-content p {
+        color: #ffffff;
+        font-size: clamp(1rem, 1.5vw, 1.2rem);
+        line-height: 1.8;
+    }
+
+/* Previous / Next buttons */
+
+.hero-slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 4;
+    width: 46px;
+    height: 46px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.85);
+    color: #16324f;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background 0.25s ease;
+}
+
+    .hero-slider-arrow:hover {
+        background: #ffffff;
+    }
+
+    .hero-slider-arrow.prev {
+        left: 20px;
+    }
+
+    .hero-slider-arrow.next {
+        right: 20px;
+    }
+
+/* Slide indicators */
+
+.hero-slider-dots {
+    position: absolute;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 4;
+}
+
+.hero-slider-dot {
+    width: 11px;
+    height: 11px;
+    padding: 0;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.55);
+    cursor: pointer;
+}
+
+    .hero-slider-dot.active {
+        background: #ffffff;
+        transform: scale(1.2);
+    }
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+    .hero-slider {
+        height: 430px;
+    }
+
+    .hero-slider-track {
+        width: 100%;
+    }
+
+    .hero-slider-content {
+        padding: 15px;
+    }
+
+    .hero-slider-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+
+        .hero-slider-arrow.prev {
+            left: 8px;
+        }
+
+        .hero-slider-arrow.next {
+            right: 8px;
+        }
+}
+
+
+
+
+/* =====================================
+   HOME SLIDER - CAPTION POSITION
+===================================== */
+
+.hero-slider-caption {
+    position: absolute;
+    /* Align with the left edge of the main image */
+    left: 37%;
+    bottom: 55px;
+    z-index: 5;
+    width: auto;
+    max-width: 520px;
+    padding: 18px 24px;
+    text-align: left;
+    background: rgba(15, 50, 79, 0.82);
+    border-radius: 10px;
+    color: #ffffff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.18);
+}
+
+    .hero-slider-caption h2 {
+        margin: 0 0 8px;
+        color: #ffffff;
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+
+    .hero-slider-caption p {
+        margin: 0;
+        color: #ffffff;
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+
+    .hero-slider-caption {
+        left: 20px;
+        right: 20px;
+        bottom: 55px;
+        max-width: none;
+        padding: 12px 16px;
+    }
+
+        .hero-slider-caption h2 {
+            font-size: 1.15rem;
+        }
+
+        .hero-slider-caption p {
+            font-size: 0.9rem;
+        }
+}

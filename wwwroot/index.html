@@ -8,9 +8,9 @@
     <title>Siddhi Hospital | Nashik</title>
 
     <meta name="description"
-          content="Welcome to Siddhi Hospital, Satpur, Nashik. Explore our hospital gallery and contact information.">
+          content="Welcome to Siddhi Hospital, Satpur, Nashik. Explore our hospital facilities and contact information.">
 
-    <link rel="stylesheet" href="css/style.css?v=__BUILD_VERSION__" />
+    <link rel="stylesheet" href="css/style.css?v=__BUILD_VERSION__">
 
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -23,32 +23,123 @@
     <!-- Shared Header -->
     <div id="site-header"></div>
 
-    <!-- Home Hero -->
-    <section class="hero" id="home">
-        <div class="container">
 
-            <h1>Welcome to Siddhi Hospital</h1>
+    <!-- =====================================
+         HOME PAGE IMAGE SLIDER
+    ====================================== -->
 
-            <p>
-                Welcome to Siddhi Hospital, Nashik.
-                Explore our hospital facilities and
-                find the information you need.
+    <section class="hero-slider" id="home">
+
+        <!-- Blurred Background -->
+        <div class="hero-slider-backdrop"></div>
+
+        <!-- Slides -->
+        <div class="hero-slider-track">
+
+            <!-- Slide 1: Hospital Exterior -->
+            <div class="hero-slide active">
+                <img src="/images/home-page/home-page-hospital-front-exterior.png"
+                     alt="Siddhi Hospital Nashik exterior">
+            </div>
+
+            <!-- Slide 2: Intensive Care Unit -->
+            <div class="hero-slide">
+                <img src="/images/home-page/home-page-icu-room-bed-01.jpg"
+                     alt="Siddhi Hospital Intensive Care Unit">
+            </div>
+
+            <!-- Slide 3: Reception -->
+            <div class="hero-slide">
+                <img src="/images/home-page/home-page-reception-workstations-overview.jpg"
+                     alt="Siddhi Hospital reception and workstations">
+            </div>
+
+            <!-- Slide 4: Operation Theatre -->
+            <div class="hero-slide">
+                <img src="/images/home-page/home-page-operation-theatre-room-01.jpg"
+                     alt="Siddhi Hospital operation theatre">
+            </div>
+
+        </div>
+
+        <!-- Image Overlay -->
+        <div class="hero-slider-overlay"></div>
+
+        <!-- Dynamic Slide Caption -->
+        <div class="hero-slider-caption">
+
+            <h2 id="heroSlideTitle">
+                Siddhi Hospital, Nashik
+            </h2>
+
+            <p id="heroSlideDescription">
+                Providing healthcare services with a commitment to patient care.
             </p>
 
         </div>
+
+        <!-- Previous Slide -->
+        <button class="hero-slider-arrow prev"
+                type="button"
+                aria-label="Previous slide">
+            &#10094;
+        </button>
+
+        <!-- Next Slide -->
+        <button class="hero-slider-arrow next"
+                type="button"
+                aria-label="Next slide">
+            &#10095;
+        </button>
+
+        <!-- Slide Indicators -->
+        <div class="hero-slider-dots"></div>
+
     </section>
 
-    <!-- Home Information Panels -->
-    <section class="section">
+
+    <!-- =====================================
+         WELCOME SECTION
+    ====================================== -->
+
+    <section class="section home-welcome-section">
+
         <div class="container">
 
             <div class="section-heading">
+
+                <h1>Welcome to Siddhi Hospital</h1>
+
+                <p>
+                    Welcome to Siddhi Hospital, Nashik.
+                    Explore our hospital facilities and
+                    find the information you need.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         HOME INFORMATION PANELS
+    ====================================== -->
+
+    <section class="section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
                 <h2>Explore Siddhi Hospital</h2>
 
                 <p>
                     Find out more about our hospital
                     and how to reach us.
                 </p>
+
             </div>
 
             <div class="home-panels">
@@ -91,16 +182,25 @@
             </div>
 
         </div>
+
     </section>
+
 
     <!-- Shared Footer -->
     <div id="site-footer"></div>
 
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
     <!-- Shared Components -->
-    <script src="js/shared.js"></script>
+    <script src="/js/shared.js"></script>
 
     <!-- Shared Theme -->
     <script src="/js/theme.js"></script>
+
+    <!-- Home Page Image Slider -->
+    <script src="/js/home-slider.js"></script>
 
 </body>
 </html>
