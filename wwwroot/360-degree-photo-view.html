@@ -1,0 +1,734 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Virtual Tour Siddhi Hospital | Nashik</title>
+
+    <meta name="description"
+          content="Contact Siddhi Hospital, Satpur, Nashik. Find our location, contact numbers and directions.">
+
+    <link rel="stylesheet" href="css/style.css?v=__BUILD_VERSION__" />
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/pannellum@2.5.7/build/pannellum.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f8fafc;
+            color: #16324f;
+        }
+
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 14px 24px;
+            background: white;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .area-buttons {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 9px;
+        }
+
+        .area-btn {
+            padding: 11px 19px;
+            border: 1px solid #cbd5e1;
+            border-radius: 9px;
+            background: #f1f5f9;
+            color: #16324f;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all .2s ease;
+        }
+
+            .area-btn:hover {
+                background: #dbeafe;
+                border-color: #93c5fd;
+            }
+
+            .area-btn.active {
+                background: #16324f;
+                color: white;
+                border-color: #16324f;
+                box-shadow: 0 3px 8px rgba(22,50,79,.2);
+            }
+
+        .navigation-buttons {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 9px;
+            margin-left: auto;
+        }
+
+            .navigation-buttons button {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 44px;
+                height: 44px;
+                padding: 0;
+                border: none;
+                border-radius: 9px;
+                background: #16324f;
+                color: white;
+                font-size: 27px;
+                line-height: 1;
+                cursor: pointer;
+                transition: background .2s ease, transform .2s ease;
+            }
+
+                .navigation-buttons button:hover:not(:disabled) {
+                    background: #24547c;
+                    transform: translateY(-1px);
+                }
+
+                .navigation-buttons button:focus-visible,
+                .area-btn:focus-visible {
+                    outline: 3px solid #93c5fd;
+                    outline-offset: 2px;
+                }
+
+                .navigation-buttons button:hover:not(:disabled) {
+                    background: #24547c;
+                }
+
+                .navigation-buttons button:disabled {
+                    opacity: .4;
+                    cursor: not-allowed;
+                }
+
+        #panorama {
+            width: 100%;
+            height: 72vh;
+            min-height: 400px;
+            background: #e2e8f0;
+        }
+
+        /* Temporary photo identification label */
+
+        .pnlm-panorama-info {
+            opacity: 0.70;
+            transition: opacity 0.50s ease;
+        }
+
+            .pnlm-panorama-info:hover {
+                opacity: 0.95;
+            }
+
+
+        /* Custom navigation hotspot */
+
+        .custom-hotspot {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: rgba(22,50,79,.92);
+            border: 2px solid white;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,.35);
+        }
+
+            .custom-hotspot:hover {
+                background: #168bba;
+                transform: scale(1.12);
+            }
+
+            .custom-hotspot.home {
+                background: #168bba;
+                font-size: 18px;
+            }
+
+        @media (max-width: 600px) {
+            #panorama {
+                height: 65vh;
+                min-height: 350px;
+            }
+
+            .controls {
+                justify-content: space-between;
+                gap: 10px;
+                padding: 12px;
+            }
+
+            .area-buttons {
+                width: auto;
+                flex: 1 1 auto;
+                gap: 6px;
+            }
+
+            .area-btn {
+                flex: 0 1 auto;
+                padding: 10px 11px;
+                font-size: 12px;
+            }
+
+            .navigation-buttons {
+                width: auto;
+                flex: 0 0 auto;
+                margin-left: auto;
+                gap: 6px;
+            }
+
+                .navigation-buttons button {
+                    width: 40px;
+                    height: 40px;
+                }
+
+            .custom-hotspot {
+                width: 38px;
+                height: 38px;
+            }
+        }
+
+
+        .tour-hint {
+            position: absolute;
+            inset: 0;
+            z-index: 20;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.12);
+            pointer-events: none;
+            opacity: 1;
+            visibility: visible;
+            transition: opacity 2s ease-in-out, visibility 5s ease-in-out;
+        }
+
+            .tour-hint.hide {
+                opacity: 0;
+                visibility: hidden;
+            }
+
+        .tour-hint-content {
+            background: rgba(15, 35, 55, 0.85);
+            color: white;
+            padding: 22px 35px;
+            border-radius: 12px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .tour-hint-icon {
+            font-size: 38px;
+            animation: dragHint 1.5s infinite ease-in-out;
+        }
+
+        @keyframes dragHint {
+            0%, 100% {
+                transform: translateX(-15px);
+            }
+
+            50% {
+                transform: translateX(15px);
+            }
+        }
+
+        .tour-hint.hide {
+            opacity: 0;
+            visibility: hidden;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Shared Header -->
+    <div id="site-header"></div>
+
+    <div class="controls">
+
+        <div id="tourHint" class="tour-hint">
+            <div class="tour-hint-content">
+                <div class="tour-hint-icon">↔</div>
+                <strong>Explore in 360°!</strong>
+                <span>Drag your mouse to look around</span>
+                <small>Scroll to zoom in and out</small>
+            </div>
+        </div>
+
+        <div class="area-buttons" id="areaButtons">
+        </div>
+
+        <div class="navigation-buttons">
+
+            <button id="homeBtn" type="button" style="display: none;">
+            </button>
+
+            <button id="previousBtn" type="button">
+                <
+            </button>
+
+            <button id="nextBtn" type="button">
+                >
+            </button>
+
+        </div>
+
+    </div>
+
+    <div id="panorama"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.7/build/pannellum.js"></script>
+
+    <script src="/js/virtual-tour-config.js"></script>
+
+    <script>
+
+        // ==========================================
+        // 1. CONFIGURATION
+        // ==========================================
+
+        const config = window.SiddhiTourConfig;
+
+        const tourAreas = config.areas;
+
+        const assetVersion =
+            config.settings.assetVersion || "2";
+
+        let currentArea =
+            tourAreas[config.settings.defaultArea]
+                ? config.settings.defaultArea
+                : Object.keys(tourAreas)[0];
+
+        let currentIndex =
+            Math.min(
+                Math.max(1, config.settings.defaultPhoto || 1),
+                tourAreas[currentArea].count
+            );
+
+        // Display buttons in the preferred order.
+
+        const areaOrder = [
+            "outside-area",
+            "ground-floor",
+            "first-floor"
+        ];
+
+        // ==========================================
+        // 2. SCENE IDENTIFICATION
+        // ==========================================
+
+        function getSceneId(area, index) {
+
+            const number = String(index).padStart(2, "0");
+
+            return `${area}-${number}`;
+        }
+
+        // ==========================================
+        // 3. HOTSPOT CREATION
+        // ==========================================
+
+        function createHotspot(
+            icon,
+            tooltip,
+            sceneId,
+            cssClass
+        ) {
+
+            return {
+
+                pitch: 0,
+                yaw: 0,
+
+                type: "scene",
+                text: tooltip,
+                sceneId: sceneId,
+
+                createTooltipFunc: function(hotSpotDiv) {
+
+                    hotSpotDiv.classList.add("custom-hotspot");
+
+                    if (cssClass) {
+                        hotSpotDiv.classList.add(cssClass);
+                    }
+
+                    hotSpotDiv.innerHTML = icon;
+
+                    hotSpotDiv.setAttribute(
+                        "aria-label",
+                        tooltip
+                    );
+
+                    hotSpotDiv.title = tooltip;
+                }
+            };
+        }
+
+        // ==========================================
+        // 4. GENERATE PANORAMA SCENES
+        // ==========================================
+
+        function generateScenes() {
+
+            const scenes = {};
+
+            Object.entries(tourAreas).forEach(
+                ([areaKey, area]) => {
+
+                    for (let i = 1; i <= area.count; i++) {
+
+                        const sceneId =
+                            getSceneId(areaKey, i);
+
+                        const photoNumber = String(i).padStart(2, "0");
+
+                        const hotspots = [];
+
+                        // Previous panorama
+
+                        if (i > 1) {
+
+                            const hotspot = createHotspot(
+                                "&#8592;",
+                                "Previous View",
+                                getSceneId(areaKey, i - 1),
+                                ""
+                            );
+
+                            hotspot.yaw = -45;
+
+                            hotspots.push(hotspot);
+                        }
+
+                        // Next panorama
+
+                        if (i < area.count) {
+
+                            const hotspot = createHotspot(
+                                "&#8594;",
+                                "Next View",
+                                getSceneId(areaKey, i + 1),
+                                ""
+                            );
+
+                            hotspot.yaw = 45;
+
+                            hotspots.push(hotspot);
+                        }
+
+                        // Home panorama
+
+                        if (i !== 1) {
+
+                            const hotspot = createHotspot(
+                                "⌂",
+                                `Return to ${area.name} Home`,
+                                getSceneId(areaKey, 1),
+                                "home"
+                            );
+
+                            hotspot.pitch = -15;
+                            hotspot.yaw = 180;
+
+                            hotspots.push(hotspot);
+                        }
+
+                        scenes[sceneId] = {
+
+                            // Location description appears
+                            // at the bottom-left of the panorama.
+
+                            title:
+                                `${config.getLocationLabel(areaKey, i)} | Photo ${photoNumber}`,
+
+                            type: "equirectangular",
+
+                            panorama:
+                                `/images/virtual-tour/${area.folder}/${area.prefix}-${photoNumber}.jpg?v=${assetVersion}`,
+
+                            type: "equirectangular",
+
+                            panorama:
+                                `/images/virtual-tour/${area.folder}/${area.prefix}-${String(i).padStart(2, "0")}.jpg?v=${assetVersion}`,
+
+                            hotSpots: hotspots
+                        };
+
+                    }
+
+                }
+            );
+
+            return scenes;
+        }
+
+        // ==========================================
+        // 5. INITIALIZE PANNELLUM
+        // ==========================================
+
+        const viewer = pannellum.viewer(
+            "panorama",
+            {
+
+                default: {
+
+                    firstScene:
+                        getSceneId(currentArea, currentIndex),
+
+                    autoLoad: true,
+
+                    showZoomCtrl: true,
+                    showFullscreenCtrl: true,
+
+                    compass: false,
+
+                    mouseZoom: true,
+                    draggable: true,
+                    keyboardZoom: true,
+
+                    hfov: 100,
+                    minHfov: 40,
+                    maxHfov: 120
+                },
+
+                scenes: generateScenes()
+
+            }
+        );
+
+        // ==========================================
+        // 6. GENERATE FLOOR / AREA BUTTONS
+        // ==========================================
+
+        function createAreaButtons() {
+
+            const container =
+                document.getElementById("areaButtons");
+
+            container.innerHTML = "";
+
+            areaOrder
+                .filter(areaKey => tourAreas[areaKey])
+                .forEach(areaKey => {
+
+                    const area = tourAreas[areaKey];
+
+                    const button =
+                        document.createElement("button");
+
+                    button.type = "button";
+
+                    button.className = "area-btn";
+
+                    button.textContent = area.name;
+
+                    button.dataset.area = areaKey;
+
+                    button.addEventListener("click", function() {
+
+                        currentArea = areaKey;
+
+                        currentIndex = 1;
+
+                        showPhoto();
+
+                    });
+
+                    container.appendChild(button);
+
+                });
+
+            updateAreaButtons();
+        }
+
+        // ==========================================
+        // 7. UPDATE ACTIVE AREA BUTTON
+        // ==========================================
+
+        function updateAreaButtons() {
+
+            document.querySelectorAll(".area-btn")
+                .forEach(button => {
+
+                    const active =
+                        button.dataset.area === currentArea;
+
+                    button.classList.toggle(
+                        "active",
+                        active
+                    );
+
+                    button.setAttribute(
+                        "aria-pressed",
+                        String(active)
+                    );
+
+                });
+        }
+
+        // ==========================================
+        // 8. UPDATE NAVIGATION BUTTONS
+        // ==========================================
+
+        function updateNavigation() {
+
+            const area = tourAreas[currentArea];
+
+            document.getElementById("previousBtn").disabled =
+                currentIndex === 1;
+
+            document.getElementById("nextBtn").disabled =
+                currentIndex === area.count;
+
+            updateAreaButtons();
+        }
+
+        // ==========================================
+        // 9. LOAD SELECTED PANORAMA
+        // ==========================================
+
+        function showPhoto() {
+
+            viewer.loadScene(
+                getSceneId(currentArea, currentIndex)
+            );
+
+            updateNavigation();
+        }
+
+        // ==========================================
+        // 10. PREVIOUS PANORAMA
+        // ==========================================
+
+        document.getElementById("previousBtn")
+            .addEventListener("click", function() {
+
+                if (currentIndex > 1) {
+
+                    currentIndex--;
+
+                    showPhoto();
+                }
+
+            });
+
+        // ==========================================
+        // 11. NEXT PANORAMA
+        // ==========================================
+
+        document.getElementById("nextBtn")
+            .addEventListener("click", function() {
+
+                if (
+                    currentIndex <
+                    tourAreas[currentArea].count
+                ) {
+
+                    currentIndex++;
+
+                    showPhoto();
+                }
+
+            });
+
+        // ==========================================
+        // 12. TRACK HOTSPOT NAVIGATION
+        // ==========================================
+
+        viewer.on("scenechange", function(sceneId) {
+
+            for (
+                const [areaKey, area]
+                of Object.entries(tourAreas)
+            ) {
+
+                for (
+                    let i = 1;
+                    i <= area.count;
+                    i++
+                ) {
+
+                    if (
+                        sceneId === getSceneId(areaKey, i)
+                    ) {
+
+                        currentArea = areaKey;
+
+                        currentIndex = i;
+
+                        updateNavigation();
+
+                        return;
+                    }
+
+                }
+
+            }
+
+        });
+
+        // ==========================================
+        // 13. INITIALIZE PAGE
+        // ==========================================
+        const hint = document.getElementById("tourHint");
+
+        // Reset visibility whenever the page loads
+        if (hint) {
+
+            hint.classList.remove("hide");
+
+            // Keep visible for 10 seconds
+            setTimeout(() => {
+                hint.classList.add("hide");
+            }, 5000);
+        }
+
+        // Hide immediately when visitor interacts
+        function hideTourHint() {
+            hint?.classList.add("hide");
+        }
+
+        document.addEventListener("pointerdown", hideTourHint);
+        document.addEventListener("touchstart", hideTourHint);
+        document.addEventListener("wheel", hideTourHint);
+
+            createAreaButtons();
+
+        updateNavigation();
+
+    </script>
+
+    <!-- Shared Footer -->
+    <div id="site-footer"></div>
+
+    <!-- Shared Components -->
+    <script src="js/shared.js"></script>
+
+    <!-- Shared Theme -->
+    <script src="/js/theme.js"></script>
+
+</body>
+</html>
