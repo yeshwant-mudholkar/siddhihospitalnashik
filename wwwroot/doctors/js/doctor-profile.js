@@ -21,25 +21,51 @@ document.addEventListener("DOMContentLoaded", function () {
     const doctorNotFound =
         document.getElementById("doctorNotFound");
 
+
     // -----------------------------------------------------
-    // 2. Helper: Safely Display Text
+    // 2. Helper: Safely Display Text or Bullet Lists
     // -----------------------------------------------------
 
-    function setText(elementId, value) {
+    function setContent(elementId, value) {
 
         const element = document.getElementById(elementId);
 
-        if (!element) return;
+        if (!element) return false;
 
-        const text = typeof value === "string"
-            ? value.trim()
-            : "";
+        // Clear previous content
+        element.replaceChildren();
 
-        if (text) {
-            element.textContent = text;
+        // Handle arrays: Display as bullet lists
+        if (Array.isArray(value)) {
+
+            const items = value
+                .filter(item => typeof item === "string" && item.trim())
+                .map(item => item.trim());
+
+            if (items.length === 0) return false;
+
+            const ul = document.createElement("ul");
+
+            items.forEach(item => {
+                const li = document.createElement("li");
+                li.textContent = item;
+                ul.appendChild(li);
+            });
+
+            element.appendChild(ul);
+
             return true;
         }
 
+        // Handle strings: Display as normal text
+        if (typeof value === "string" && value.trim()) {
+
+            element.textContent = value.trim();
+
+            return true;
+        }
+
+        // Null, empty or unsupported values
         return false;
     }
 
@@ -53,7 +79,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         if (!section) return;
 
-        const hasValue = setText(textId, value);
+        const hasValue = setContent(textId, value);
 
         section.hidden = !hasValue;
     }

@@ -120,12 +120,12 @@
       "name": "Dr. Lalit Derle",
       "image": "/images/doctors-profile/dr-lalit-derle.jpg",
       "department": "Plastic Surgery",
-      "qualifications": "MBBS; MS (General Surgery); MCh/DNB (Plastic Surgery) – source gives alternatives as written",
+      "qualifications": "MCh. , DNB, MNAMS",
       "experience": null,
-      "designation": "Plastic & Cosmetic Surgeon",
+      "designation": "Consultant Plastic, Reconstructive ,Cosmetic and Hand Surgeon",
       "trainingAndInstitutions": "",
-      "expertise": "Plastic and cosmetic surgery; scar revision; liposuction; abdominoplasty; breast augmentation",
-      "conditionsAndProcedures": "Scar revision; liposuction; abdominoplasty; breast augmentation",
+      "expertise": "Plastic, reconstructive and cosmetic surgery; hand and microvascular surgery;  AV fistula construction for dialysis, Diabetic foot management, burn reconstruction and contracture release; body contouring; scar revision; facial aesthetic procedures; advanced wound management, NOn healing wounds.",
+      "conditionsAndProcedures": "Liposuction and body contouring; abdominoplasty (tummy tuck); breast augmentation, reduction and lift; gynecomastia correction; rhinoplasty; scar revision; post-burn reconstruction; hand trauma, tendon repair and replantation; skin grafting and flap surgery; diabetic foot and chronic wound care",
       "otherNotes": null,
       "imageStatus": "placeholder"
     },
@@ -152,7 +152,14 @@
       "experience": "Practicing in Nashik since 2007; more than 5,000 major orthopedic surgeries",
       "designation": null,
       "trainingAndInstitutions": "Orthopedic postgraduate training at Grant Medical College (J.J. Hospital); work at Bombay Hospital; fellowship at University of Tübingen, Germany",
-      "expertise": "Orthopedic trauma; joint replacement",
+      "expertise": [
+        "Orthopaedic Trauma Management",
+        "Fracture Fixation and Complex Fractures",
+        "Total Knee Replacement",
+        "Total Hip Replacement",
+        "Management of Arthritis and Degenerative Joint Disorders",
+        "Post-operative Rehabilitation and Mobility Restoration"
+      ],
       "conditionsAndProcedures": "Orthopedic trauma and joint replacement (no detailed treatment list)",
       "otherNotes": "Trauma and joint replacement consultant at Bombay Hospital.",
       "imageStatus": "placeholder"
