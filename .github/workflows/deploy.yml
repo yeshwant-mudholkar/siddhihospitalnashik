@@ -29,13 +29,30 @@ jobs:
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
           subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
 
+
       - name: Prepare static website with build version
         run: |
           mkdir -p deploy
           cp -r wwwroot/. deploy/
+
           VERSION="${GITHUB_SHA::7}"
-          sed -i "s/__BUILD_VERSION__/$VERSION/g" deploy/index.html
+
           echo "Website asset version: $VERSION"
+
+          # Replace build version placeholder in all HTML, CSS and JS files
+          find deploy -type f \( -name "*.html" -o -name "*.css" -o -name "*.js" \) \
+            -exec sed -i "s/__BUILD_VERSION__/$VERSION/g" {} +
+
+          if grep -R -n "__BUILD_VERSION__" deploy \
+            --include="*.html" \
+            --include="*.css" \
+            --include="*.js"; then
+            echo "ERROR: Unreplaced build version placeholders found!"
+            exit 1
+          fi          
+          
+          echo "Build version replacement completed."
+
 
       - name: Deploy static website files
         run: |
