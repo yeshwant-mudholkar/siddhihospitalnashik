@@ -30,7 +30,6 @@ html {
     scroll-behavior: smooth;
 }
 
-
 body {
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
     font-size: 16px;
@@ -195,7 +194,7 @@ img {
     background: linear-gradient( 135deg, var(--navy), var(--primary-dark) );
     color: var(--white);
     text-align: center;
-    padding: 10px 10px;
+    padding: 65px 20px;
 }
 
     .contact-hero h1 {
@@ -206,7 +205,7 @@ img {
     .contact-hero p {
         max-width: 700px;
         margin: auto;
-        font-size: 0.95rem;
+        font-size: 1.05rem;
     }
 /* ---------- CONTACT SECTION ---------- */
 
