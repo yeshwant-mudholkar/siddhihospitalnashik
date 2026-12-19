@@ -195,7 +195,7 @@ img {
     background: linear-gradient( 135deg, var(--navy), var(--primary-dark) );
     color: var(--white);
     text-align: center;
-    padding: 65px 20px;
+    padding: 10px 10px;
 }
 
     .contact-hero h1 {
@@ -206,7 +206,7 @@ img {
     .contact-hero p {
         max-width: 700px;
         margin: auto;
-        font-size: 1.05rem;
+        font-size: 0.95rem;
     }
 /* ---------- CONTACT SECTION ---------- */
 
