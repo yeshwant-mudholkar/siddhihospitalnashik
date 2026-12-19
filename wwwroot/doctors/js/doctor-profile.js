@@ -152,13 +152,18 @@ document.addEventListener("DOMContentLoaded", function () {
             document.title =
                 `${doctor.name || "Doctor Profile"} | Siddhi Hospital Nashik`;
 
-            // -------------------------------------------------
+            // -----------------------------------------------------
             // 7. Doctor Photograph
-            // -------------------------------------------------
+            // -----------------------------------------------------
 
             if (doctor.image) {
 
-                doctorImage.src = doctor.image;
+                const BUILD_VERSION = "__BUILD_VERSION__";
+
+                const imageUrl =
+                    `${doctor.image}${doctor.image.includes("?") ? "&" : "?"}v=${BUILD_VERSION}`;
+
+                doctorImage.src = imageUrl;
 
                 doctorImage.alt =
                     doctor.name

@@ -110,8 +110,15 @@ document.addEventListener("DOMContentLoaded", function () {
     function createDoctorCard(doctor) {
 
         const name = escapeHtml(doctor.name);
-        const image = escapeHtml(doctor.image);
+
+        const BUILD_VERSION = "__BUILD_VERSION__";
+
+        const imageUrl = `${doctor.image}${doctor.image.includes("?") ? "&" : "?"}v=${BUILD_VERSION}`;
+
+        const image = escapeHtml(imageUrl);
+
         const department = escapeHtml(doctor.department);
+
         const qualifications = escapeHtml(doctor.qualifications);
         const doctorId = encodeURIComponent(doctor.id);
 

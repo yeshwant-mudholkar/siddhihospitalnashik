@@ -14,7 +14,7 @@ window.SiddhiTourConfig = {
         defaultArea: "outside-area",
         defaultPhoto: 1,
         navigationMode: "sequential-preview",
-        assetVersion: "3"
+        assetVersion: "__BUILD_VERSION__"
     },
 
     areas: {
