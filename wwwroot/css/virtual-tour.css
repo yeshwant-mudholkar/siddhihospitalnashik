@@ -26,12 +26,16 @@ body, html {
 @media (max-width: 768px) {
     .google-tour-container {
         width: 100%;
+        max-width: 100%;
+        margin: 0;
+        height: calc(100vh - 320px);
+        min-height: 480px;
     }
 
         .google-tour-container iframe {
-            display: block;
             width: 100%;
             height: 100%;
+            display: block;
             border: 0;
         }
 }
