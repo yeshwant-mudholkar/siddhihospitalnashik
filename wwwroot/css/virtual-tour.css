@@ -13,7 +13,7 @@ body, html {
 .google-tour-container {
     width: 100%;
     height: calc(100vh - 320px);
-    min-height: 400px;
+    min-height: 480px;
 }
 
     .google-tour-container iframe {
