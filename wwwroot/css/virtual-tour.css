@@ -23,16 +23,19 @@ body, html {
     }
 
 /* Responsive layout */
-@media (max-width: 768px) {
+/* Full-width virtual tour on mobile */
+@media (max-width: 767px) {
     .google-tour-container {
-        width: 100%;
-        height: calc(100vh - 320px);
-        min-height: 360px;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
     }
 
         .google-tour-container iframe {
             display: block;
-            width: 100%;
+            width: 100% !important;
+            max-width: 100% !important;
             border: 0;
         }
 }
