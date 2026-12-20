@@ -14,7 +14,16 @@ window.SiddhiTourConfig = {
         defaultArea: "outside-area",
         defaultPhoto: 1,
         navigationMode: "sequential-preview",
-        assetVersion: "__BUILD_VERSION__"
+        assetVersion: "__BUILD_VERSION__",
+
+        // Scroll-based panorama navigation
+        scrollNavigation: {
+            enabled: true,
+            rightBoundaryOffset: 70,
+            leftBoundaryOffset: -70,
+            boundaryTolerance: 8,
+            wheelCooldownMs: 700
+        }
     },
 
     areas: {

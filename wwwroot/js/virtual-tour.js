@@ -406,3 +406,209 @@ createAreaButtons();
 
 updateNavigation();
 
+// ==========================================
+// 14. BOUNDARY-BASED PANORAMA NAVIGATION
+// ==========================================
+
+const panoramaElement = document.getElementById("panorama");
+
+const scrollSettings =
+    config.settings.scrollNavigation || {};
+
+const scrollEnabled =
+    scrollSettings.enabled === true;
+
+const rightBoundary =
+    Number(scrollSettings.rightBoundaryOffset ?? 70);
+
+const leftBoundary =
+    Number(scrollSettings.leftBoundaryOffset ?? -70);
+
+const boundaryTolerance =
+    Number(scrollSettings.boundaryTolerance ?? 8);
+
+const wheelCooldown =
+    Number(scrollSettings.wheelCooldownMs ?? 700);
+
+let wheelLocked = false;
+
+// Create subtle navigation arrows.
+
+const arrowStyle = document.createElement("style");
+
+arrowStyle.textContent = `
+    .tour-boundary-arrow {
+        position: absolute;
+        top: 50%;
+        z-index: 1000;
+        transform: translateY(-50%);
+        width: 48px;
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        background: rgba(15, 35, 55, 0.55);
+        border-radius: 12px;
+        font-size: 38px;
+        font-weight: 300;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity .25s ease, visibility .25s ease;
+        pointer-events: none;
+    }
+
+    .tour-boundary-arrow.visible {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .tour-boundary-arrow.left {
+        left: 16px;
+    }
+
+    .tour-boundary-arrow.right {
+        right: 16px;
+    }
+
+    @media (max-width: 600px) {
+        .tour-boundary-arrow {
+            width: 38px;
+            height: 54px;
+            font-size: 30px;
+        }
+    }
+`;
+
+document.head.appendChild(arrowStyle);
+
+function createBoundaryArrow(direction, symbol) {
+
+    const arrow = document.createElement("div");
+
+    arrow.className =
+        `tour-boundary-arrow ${direction}`;
+
+    arrow.textContent = symbol;
+    arrow.setAttribute("aria-hidden", "true");
+
+    panoramaElement.appendChild(arrow);
+
+    return arrow;
+}
+
+const previousBoundaryArrow =
+    createBoundaryArrow("left", "‹");
+
+const nextBoundaryArrow =
+    createBoundaryArrow("right", "›");
+
+// Normalize yaw to the range -180 to +180.
+
+function normalizeYaw(yaw) {
+    return ((yaw + 180) % 360 + 360) % 360 - 180;
+}
+
+// Check the current viewing direction.
+
+function updateBoundaryArrows() {
+
+    if (!scrollEnabled) return;
+
+    const yaw = normalizeYaw(viewer.getYaw());
+
+    const canGoPrevious = currentIndex > 1;
+
+    const canGoNext =
+        currentIndex < tourAreas[currentArea].count;
+
+    const rightThreshold =
+        Math.max(0, rightBoundary - boundaryTolerance);
+
+    const leftThreshold =
+        Math.min(0, leftBoundary + boundaryTolerance);
+
+    const atRightBoundary = yaw >= rightThreshold;
+
+    const atLeftBoundary = yaw <= leftThreshold;
+
+    nextBoundaryArrow.classList.toggle(
+        "visible",
+        atRightBoundary && canGoNext
+    );
+
+    previousBoundaryArrow.classList.toggle(
+        "visible",
+        atLeftBoundary && canGoPrevious
+    );
+}
+
+// Update arrows whenever the visitor rotates the panorama.
+
+viewer.on("viewchange", updateBoundaryArrows);
+
+viewer.on("scenechange", function () {
+    wheelLocked = false;
+    updateBoundaryArrows();
+});
+
+// Scroll UP at the right boundary: NEXT panorama.
+// Scroll DOWN at the left boundary: PREVIOUS panorama.
+
+panoramaElement.addEventListener(
+    "wheel",
+    function (event) {
+
+        if (!scrollEnabled) return;
+
+        const yaw = normalizeYaw(viewer.getYaw());
+
+        const rightThreshold =
+            Math.max(0, rightBoundary - boundaryTolerance);
+
+        const leftThreshold =
+            Math.min(0, leftBoundary + boundaryTolerance);
+
+        const atRightBoundary = yaw >= rightThreshold;
+        const atLeftBoundary = yaw <= leftThreshold;
+
+        const goNext =
+            event.deltaY < 0 &&
+            atRightBoundary &&
+            currentIndex < tourAreas[currentArea].count;
+
+        const goPrevious =
+            event.deltaY > 0 &&
+            atLeftBoundary &&
+            currentIndex > 1;
+
+        // Allow normal Pannellum zoom away from boundaries.
+
+        if (!goNext && !goPrevious) return;
+
+        event.preventDefault();
+        event.stopImmediatePropagation();
+
+        if (wheelLocked) return;
+
+        wheelLocked = true;
+
+        if (goNext) {
+            currentIndex++;
+        } else if (goPrevious) {
+            currentIndex--;
+        }
+
+        showPhoto();
+
+        setTimeout(function () {
+            wheelLocked = false;
+        }, wheelCooldown);
+
+    },
+    { passive: false, capture: true }
+);
+
+// Initial arrow state.
+
+updateBoundaryArrows();
