@@ -17,55 +17,6 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body, html {
-            margin: 0;
-            min-height: 100%;
-            font-family: "Segoe UI", Arial, sans-serif;
-            background: #f8fafc;
-            color: #16324f;
-        }
-
-        .google-tour-container {
-            width: 100%;
-            height: calc(100vh - 320px);
-            min-height: 480px;
-        }
-
-            .google-tour-container iframe {
-                display: block;
-                width: 100%;
-                border: 0;
-            }
-
-        /* Responsive layout */
-        /* Full-width virtual tour on mobile */
-        /* Force Google Virtual Tour to use the full mobile viewport */
-        @media (max-width: 767px) {
-            .google-tour-container {
-                width: 100vw !important;
-                max-width: 100vw !important;
-                margin-left: calc(50% - 50vw) !important;
-                margin-right: 0 !important;
-                padding: 0 !important;
-                box-sizing: border-box;
-            }
-
-                .google-tour-container iframe {
-                    display: block;
-                    width: 100% !important;
-                    max-width: 100% !important;
-                    margin: 0 !important;
-                    border: 0 !important;
-                }
-        }
-    </style>
-
 </head>
 
 <body>
@@ -73,15 +24,16 @@
     <!-- Shared Header -->
     <div id="site-header"></div>
 
-    <div style="width: 80vw; margin: 0 auto; height: 768px;">
-        <iframe src="https://www.google.com/maps/embed?pb=!4v1797762564080!6m8!1m7!1sCAoSHENJQUJJaEJ2d2k3UkxyU1hsSVpzcUxCdTBLaVE.!2m2!1d19.9891847143002!2d73.74979782240257!3f320!4f10!5f0.7820865974627469"
-                title="Siddhi Hospital - Virtual Tour"
-                style="display: block; width: 100%; height: 100%; border: 0;"
-                allowfullscreen
-                loading="lazy"
-                referrerpolicy="strict-origin-when-cross-origin">
-        </iframe>
-    </div>
+    <iframe src="https://www.google.com/maps/embed?pb=!4v1797762564080!6m8!1m7!1sCAoSHENJQUJJaEJ2d2k3UkxyU1hsSVpzcUxCdTBLaVE.!2m2!1d19.9891847143002!2d73.74979782240257!3f320!4f10!5f0.7820865974627469"
+            title="Siddhi Hospital - Virtual Tour"
+            style="margin: 0; margin: 0; padding: 0; display: block; width: 100%; min-height: 720px; border: 0;"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+
+    <!--<div style="width: 80vw; margin: 0 auto; height: 768px;">
+    </div>-->
 
     <!-- Shared Footer -->
     <div id="site-footer"></div>
