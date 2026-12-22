@@ -326,14 +326,19 @@
       "id": "dr-mehul-sarkar",
       "name": "Dr. Mehul Sarkar",
       "image": "/images/doctors-profile/dr-mehul-sarkar.jpg",
-      "department": "Medical Director",
+      "department": "Endoscopy",
       "qualifications": "MBBS,MS Orthopaedics, fellowships in Minimally Invasive Spine Surgery",
       "experience": "More than 10 years of experience in spine surgery including minimal invasive endoscopic surgery",
       "designation": "Endoscopy and Minimally Invasive Spine Surgeon",
       "trainingAndInstitutions": "",
-      "expertise": "Spinal Decompression Surgery, Minimally Invasive Spine Surgery, Vertebroplasty & Kyphoplasty, Cervical and lumbar spine surgery",
+      "expertise": [
+        "Spinal Decompression Surgery",
+        "Minimally Invasive Spine Surgery",
+        "Vertebroplasty & Kyphoplasty",
+        "Cervical and Lumbar Spine Surgery"
+      ],
       "conditionsAndProcedures": "",
-      "otherNotes": "As Medical Director, Dr. Umesh Ladhe provides medical leadership with a focus on maintaining high standards of clinical practice, patient safety, ethical medical care, and continuous improvement in healthcare delivery. He believes in combining medical expertise with compassion, integrity, and a patient-first approach. His vision is to promote a healthcare environment where every patient receives quality treatment, personalised attention, and care with dignity and respect.",
+      "otherNotes": "",
       "imageStatus": "placeholder"
     }
   ]
