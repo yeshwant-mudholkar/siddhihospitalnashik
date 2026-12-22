@@ -119,7 +119,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }, slideDuration);
     }
 
-    // Restart timer after manual navigation
+    // Restart timer after manual der
     function restartAutoSlide() {
         clearInterval(slideInterval);
         startAutoSlide();

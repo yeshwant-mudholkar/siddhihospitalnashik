@@ -57,7 +57,6 @@ img {
     max-width: 1200px;
     margin: auto;
 }
-
 /* ---------- HEADER ---------- */
 
 .header {
@@ -124,8 +123,6 @@ img {
         .nav a:hover {
             color: var(--primary);
         }
-
-
 /* ---------- BUTTONS ---------- */
 
 .btn {
@@ -312,9 +309,6 @@ img {
         color: #cbd5e1;
         font-size: 0.95rem;
     }
-
-
-
 /* Responsive Home Page Panels */
 
 @media (max-width: 768px) {
@@ -462,9 +456,6 @@ img {
         height: 300px;
     }
 }
-
-
-
 /* ==============================
    HOME PAGE PANELS
 ============================== */
@@ -502,7 +493,6 @@ img {
     .home-card .btn {
         margin-top: 5px;
     }
-
 /* Responsive Home Page Panels */
 
 @media (max-width: 768px) {
@@ -515,8 +505,6 @@ img {
         padding: 25px;
     }
 }
-
-
 /* ==============================
    SHARED FOOTER
 ============================== */
@@ -603,54 +591,49 @@ img {
         text-align: center;
     }
 }
-
 /* =========================================================
    SIDDHI HOSPITAL - WEBSITE THEME SYSTEM
    Default: Hospital Teal
    ========================================================= */
-
-    /* Theme 2: Clinical Blue */
-    :root[data-theme="blue"] {
-        --primary: #2563a6;
-        --primary-dark: #1e4f85;
-        --navy: #17365d;
-        --accent: #60a5fa;
-        --background: #f5f9ff;
-        --white: #ffffff;
-        --text: #334155;
-        --muted: #64748b;
-        --border: #dbe7f5;
-        --shadow: 0 10px 30px rgba(23, 54, 93, 0.08);
-    }
-
-    /* Theme 3: Natural Green */
-    :root[data-theme="green"] {
-        --primary: #47745b;
-        --primary-dark: #355c47;
-        --navy: #254b3b;
-        --accent: #86b99a;
-        --background: #f5f9f5;
-        --white: #ffffff;
-        --text: #34443a;
-        --muted: #68796d;
-        --border: #dce8de;
-        --shadow: 0 10px 30px rgba(37, 75, 59, 0.08);
-    }
-
-    /* Theme 4: Elegant Purple */
-    :root[data-theme="purple"] {
-        --primary: #66518f;
-        --primary-dark: #514075;
-        --navy: #382e58;
-        --accent: #a78bfa;
-        --background: #f8f7fc;
-        --white: #ffffff;
-        --text: #403b50;
-        --muted: #777187;
-        --border: #e6e1f0;
-        --shadow: 0 10px 30px rgba(56, 46, 88, 0.08);
-    }
-
+/* Theme 2: Clinical Blue */
+:root[data-theme="blue"] {
+    --primary: #2563a6;
+    --primary-dark: #1e4f85;
+    --navy: #17365d;
+    --accent: #60a5fa;
+    --background: #f5f9ff;
+    --white: #ffffff;
+    --text: #334155;
+    --muted: #64748b;
+    --border: #dbe7f5;
+    --shadow: 0 10px 30px rgba(23, 54, 93, 0.08);
+}
+/* Theme 3: Natural Green */
+:root[data-theme="green"] {
+    --primary: #47745b;
+    --primary-dark: #355c47;
+    --navy: #254b3b;
+    --accent: #86b99a;
+    --background: #f5f9f5;
+    --white: #ffffff;
+    --text: #34443a;
+    --muted: #68796d;
+    --border: #dce8de;
+    --shadow: 0 10px 30px rgba(37, 75, 59, 0.08);
+}
+/* Theme 4: Elegant Purple */
+:root[data-theme="purple"] {
+    --primary: #66518f;
+    --primary-dark: #514075;
+    --navy: #382e58;
+    --accent: #a78bfa;
+    --background: #f8f7fc;
+    --white: #ffffff;
+    --text: #403b50;
+    --muted: #777187;
+    --border: #e6e1f0;
+    --shadow: 0 10px 30px rgba(56, 46, 88, 0.08);
+}
 /* Smooth theme transitions */
 body,
 .header,
@@ -660,12 +643,9 @@ body,
 .location-section {
     transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
-
 /* =========================================================
    END OF WEBSITE THEME SYSTEM
    ========================================================= */
-
-
 /* =========================================================
    SIDDHI HOSPITAL - CUSTOM THEME PALETTE
    ========================================================= */
@@ -795,7 +775,6 @@ body,
 .theme-option.active .theme-check::after {
     content: "✓";
 }
-
 /* Mobile layout */
 @media (max-width: 768px) {
     .theme-picker {
@@ -807,13 +786,9 @@ body,
         transform: translateX(50%);
     }
 }
-
 /* =========================================================
    END OF CUSTOM THEME PALETTE
    ========================================================= */
-
-
-
 /* =====================================
    ABOUT US - HOSPITAL HISTORY TIMELINE
 ===================================== */
@@ -907,7 +882,6 @@ body,
         .timeline-card p:last-child {
             margin-bottom: 0;
         }
-
 /* Healthcare Commitment */
 
 .about-commitment {
@@ -943,7 +917,6 @@ body,
         .commitment-text p:last-child {
             margin-bottom: 0;
         }
-
 /* Mobile Responsive */
 
 @media (max-width: 768px) {
@@ -1024,15 +997,14 @@ body,
     display: block;
 }
 
-
 /* =========================================
-   HOME PAGE - IMAGE SLIDER
+HOME PAGE - IMAGE SLIDER
 ========================================= */
 
 .hero-slider {
     position: relative;
     width: 100%;
-    height: clamp(480px, 65vw, 680px);
+    height: clamp(360px, 32vw, 460px);
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -1040,7 +1012,6 @@ body,
     isolation: isolate;
     background: #eaf1f5;
 }
-
 /* Blurred side background */
 
 .hero-slider-backdrop {
@@ -1050,7 +1021,6 @@ body,
     background: linear-gradient(135deg, #eaf3f7, #dce9ef);
     filter: blur(18px);
 }
-
 /* Slide container */
 
 .hero-slider-track {
@@ -1059,7 +1029,6 @@ body,
     height: 100%;
     z-index: -1;
 }
-
 /* Individual slides */
 
 .hero-slide {
@@ -1082,7 +1051,6 @@ body,
         object-fit: contain;
         object-position: center;
     }
-
 /* Soft side blur using active slide image */
 
 .hero-slider::before {
@@ -1092,7 +1060,6 @@ body,
     z-index: -2;
     background: inherit;
 }
-
 /* Readability overlay */
 
 .hero-slider-overlay {
@@ -1102,7 +1069,6 @@ body,
     background: linear-gradient( 90deg, rgba(15, 35, 55, 0.12), rgba(15, 35, 55, 0.04), rgba(15, 35, 55, 0.12) );
     pointer-events: none;
 }
-
 /* Welcome text */
 
 .hero-slider-content {
@@ -1129,7 +1095,6 @@ body,
         font-size: clamp(1rem, 1.5vw, 1.2rem);
         line-height: 1.8;
     }
-
 /* Previous / Next buttons */
 
 .hero-slider-arrow {
@@ -1159,7 +1124,6 @@ body,
     .hero-slider-arrow.next {
         right: 20px;
     }
-
 /* Slide indicators */
 
 .hero-slider-dots {
@@ -1186,12 +1150,11 @@ body,
         background: #ffffff;
         transform: scale(1.2);
     }
-
 /* Mobile layout */
 
 @media (max-width: 768px) {
     .hero-slider {
-        height: 430px;
+        height: 300px;
     }
 
     .hero-slider-track {
@@ -1216,10 +1179,6 @@ body,
             right: 8px;
         }
 }
-
-
-
-
 /* =====================================
    HOME SLIDER - CAPTION POSITION
 ===================================== */
@@ -1253,7 +1212,6 @@ body,
         font-size: 1rem;
         line-height: 1.5;
     }
-
 /* Mobile adjustments */
 @media (max-width: 768px) {
 
@@ -1273,3 +1231,239 @@ body,
             font-size: 0.9rem;
         }
 }
+
+/* =========================================
+   Floating Contact Panel
+========================================= */
+
+
+/* Floating Contact Toggle - Enhanced Design */
+
+.floating-contact-toggle {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    padding: 17px 10px;
+    border: none;
+    border-right: 3px solid #35b5a5;
+    border-radius: 8px 0 0 8px;
+    background: linear-gradient(180deg, #167f78, #173b59);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 14px rgba(20, 45, 65, 0.25);
+    transition: background 0.25s ease, box-shadow 0.25s ease;
+}
+
+    .floating-contact-toggle:hover {
+        background: linear-gradient(180deg, #19978b, #204d70);
+        box-shadow: 0 5px 18px rgba(20, 45, 65, 0.32);
+    }
+
+.contact-toggle-arrow {
+    font-size: 13px;
+    transition: transform 0.25s ease;
+}
+
+.floating-contact.is-open .contact-toggle-arrow {
+    transform: rotate(180deg);
+}
+
+
+/* =========================================
+   FLOATING CONTACT PANEL
+   Complete Desktop + Mobile Styling
+========================================= */
+
+.floating-contact {
+    position: fixed;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    z-index: 1000;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    font-family: inherit;
+}
+
+/* =========================================
+   CONTACT US TOGGLE TAB
+========================================= */
+
+.floating-contact-toggle {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    padding: 17px 10px;
+    border: none;
+    border-right: 3px solid #084298;
+    border-radius: 8px 0 0 8px;
+    background: #0d6efd;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.25);
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .floating-contact-toggle:hover {
+        background: #0b5ed7;
+        box-shadow: 0 5px 15px rgba(13, 110, 253, 0.35);
+    }
+
+.contact-toggle-arrow {
+    font-size: 13px;
+    transition: transform 0.25s ease;
+}
+
+.floating-contact.is-open .contact-toggle-arrow {
+    transform: rotate(180deg);
+}
+
+
+/* =========================================
+   FLOATING CONTACT - PREMIUM VISITING CARD
+========================================= */
+
+.floating-contact-panel {
+    width: 130px;
+    background: #ffffff;
+    border: 5px solid lightskyblue;
+    border-radius: 3px 0 0 3px;
+    box-shadow: 0 8px 28px rgba(22, 50, 79, 0.18);
+}
+
+    .floating-contact-panel[hidden] {
+        display: none;
+    }
+
+    .floating-contact-panel h3 {
+        color: #16324f;
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: 0.8px;
+    }
+
+    .floating-contact-panel p {
+        color: #168477;
+        font-size: 11px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+    }
+
+    .floating-contact-panel a {
+        display: block;
+        width: fit-content;
+        color: #263f59;
+        font-size: 14px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: color 0.2s ease;
+    }
+
+        .floating-contact-panel a:hover {
+            color: #0d6efd;
+            text-decoration: underline;
+        }
+
+        .floating-contact-panel a:focus-visible {
+            border-radius: 3px;
+        }
+
+    /* Reception and Emergency section headers */
+
+    .floating-contact-panel p.head-label {
+        display: block;
+        box-sizing: border-box;
+        width: 100%;
+        background-color: #87CEEB;
+        color: #ffffff;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+    }
+
+    .floating-contact-panel .reception-label,
+    .floating-contact-panel .emergency-label {
+        display: block;
+        background: #87CEEB;
+        color: #ffffff;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+    }
+
+/* Mobile adjustments */
+
+@media (max-width: 768px) {
+    .floating-contact-panel {
+        width: 130px;
+        padding: 5px 5px;
+    }
+
+        .floating-contact-panel h3 {
+            font-size: 15px;
+        }
+
+        .floating-contact-panel a {
+            font-size: 13px;
+        }
+}
+
+/* =========================================
+   CONTACT CARD - SECTION BOX DESIGN
+========================================= */
+
+.floating-contact-panel .head-section {
+    padding: 3px;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    border: 2px solid #0861d5;
+    border-top: 3px;
+    overflow: hidden;
+    background: #fffdf5;
+}
+
+    /* Blue section heading */
+    .floating-contact-panel .head-section p {
+        background: linear-gradient(to bottom, #0861d5, #0861d5);
+        color: #ffffff;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+    }
+
+/* Section body */
+.floating-contact-panel .section-body {
+    padding: 5px;
+    background: #fffdf5;
+}
+
+    /* Contact numbers */
+    .floating-contact-panel .section-body a {
+        display: block;
+        width: fit-content;
+        color: #263f59;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+    }
+
+        /* Hover */
+        .floating-contact-panel .section-body a:hover {
+            color: #0861d5;
+        }
