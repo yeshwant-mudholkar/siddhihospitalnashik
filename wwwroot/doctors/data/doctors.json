@@ -36,13 +36,13 @@
       "name": "Dr. Umesh Ladhe",
       "image": "/images/doctors-profile/dr-umesh-ladhe.jpg",
       "department": "Medical Director",
-      "qualifications": "",
+      "qualifications": "Medical Director",
       "experience": "",
-      "designation": "",
+      "designation": "Medical Director",
       "trainingAndInstitutions": "",
-      "expertise": "",
+      "expertise": "healthcare, clinical quality, and patient-centred medical services",
       "conditionsAndProcedures": "",
-      "otherNotes": "",
+      "otherNotes": "As Medical Director, Dr. Umesh Ladhe provides medical leadership with a focus on maintaining high standards of clinical practice, patient safety, ethical medical care, and continuous improvement in healthcare delivery. He believes in combining medical expertise with compassion, integrity, and a patient-first approach. His vision is to promote a healthcare environment where every patient receives quality treatment, personalised attention, and care with dignity and respect.",
       "imageStatus": "placeholder"
     },
     {
@@ -50,13 +50,13 @@
       "name": "Dr. Bhushan Patil",
       "image": "/images/doctors-profile/dr-bhushan-patil.jpg",
       "department": "Medical Director",
-      "qualifications": "",
+      "qualifications": "Medical Director",
       "experience": "",
-      "designation": "",
+      "designation": "Medical Director",
       "trainingAndInstitutions": "",
-      "expertise": "",
+      "expertise": "healthcare, clinical quality, and patient-centred medical services",
       "conditionsAndProcedures": "",
-      "otherNotes": "",
+      "otherNotes": "As Medical Director, Dr. Bhushan Patil provides medical leadership with a focus on maintaining high standards of clinical practice, patient safety, ethical medical care, and continuous improvement in healthcare delivery. He believes in combining medical expertise with compassion, integrity, and a patient-first approach. His vision is to promote a healthcare environment where every patient receives quality treatment, personalised attention, and care with dignity and respect.",
       "imageStatus": "placeholder"
     },
     {
@@ -92,13 +92,21 @@
       "name": "Dr. Amit Sharad Kele",
       "image": "/images/doctors-profile/dr-amit-sharad-kele.jpg",
       "department": "General Surgery",
-      "qualifications": "MBBS; DNB (General Surgery); MRCS (Part 1 and 2, Edinburgh); EFIAGES",
+      "qualifications": "MBBS (Maharashtra University of Health Sciences); DNB (Diplomate of National Board in General Surgery) (General Surgery); MRCS (Part 1 and 2, Edinburgh); EFIAGES",
       "experience": "Worked as Junior Consultant at Wockhardt Hospital, Nashik for 2 years; surgeon at Civil Hospital, Nashik for 2 years; registrar and senior registrar roles at MIMS Hospital",
       "designation": null,
       "trainingAndInstitutions": "MBBS, Medical College Nashik (2006); DNB General Surgery, MIMS Hospital, Calicut (2007–2010); BLS and ACLS courses (American Heart Association)",
       "expertise": "General surgery; advanced laparoscopic and thoracoscopic surgery; abdominal wall hernia repair; thyroidectomy; mastectomy; emergency and critical care exposure",
-      "conditionsAndProcedures": "Abdominal pain; acute abdomen; haematemesis; piles/fissure/fistula; appendicitis; intestinal obstruction; gallbladder calculus; chronic acidity/gastric ulcer; gastroscopy; colonoscopy; laparoscopic surgery; abdominal cancer surgery; phimosis; bariatric surgery",
-      "otherNotes": "Registration with National Board of Examinations; registration number 3847. Awards, presentations, case reports and dissertation listed",
+      "conditionsAndProcedures": [
+        "Best Paper Award – Association of Surgeons of India (ASI) National Conference, December 2009, for the study on Outcome in Patients Undergoing Infrapopliteal Bypass Surgeries.",
+        "Presented a case report on Spinal Primitive Neuroectodermal Tumour at Neuron Club, Calicut",
+        "Presented a case report on Gastrointestinal Stromal Tumour at Calicut Gut Club",
+        "Presented research on Efficacy of Added Tamsulosin in the Management of Lower Ureteric Calculi",
+        "Completed dissertation on Efficacy of Added Tamsulosin Therapy in the Management of Ureteric Stones",
+        "Published a case report on Broncho-oesophageal Fistula in Adults in STM Journal (2014)",
+        "Video presentation on Endoscopic Management of Metallophagia at MASICON, Mumbai."
+      ],
+      "otherNotes": "Registration with National Board of Examinations; registration number 3847.",
       "imageStatus": "available"
     },
     {
@@ -130,17 +138,23 @@
       "imageStatus": "available"
     },
     {
-      "id": "dr-dhande-mukesh-arun",
+      "id": "dr-mukesh-arun-dhande",
       "name": "Dr. Mukesh Arun Dhande",
       "image": "/images/doctors-profile/dr-mukesh-arun-dhande.jpg",
       "department": "Neurosurgery",
       "qualifications": "MBBS; DNB; M.Ch (Neurosurgery)",
-      "experience": "More than 15 years in Brain and Spine Surgery",
-      "designation": "Freelance Consultant Neurosurgeon based in Nashik (December 2017 till date)",
+      "experience": "Neurosurgeon with experience since 2012",
+      "designation": "Consultant Neurosurgeon",
       "trainingAndInstitutions": "MBBS, University of Pune; M.Ch Neurosurgery, Rajiv Gandhi University of Health Sciences, St. John's Medical College & Hospital, Bangalore; DNB (lists National Board of Examinations)",
-      "expertise": "Skull base surgery; minimally invasive spine surgery including microdiscectomy; traumatic brain and spine injuries; neuro-oncology; endoscopic neurosurgery",
+      "expertise": [
+        "Skull Base Surgery",
+        "Spine Surgery",
+        "Brain and Spine Trauma",
+        "Neuro-oncology",
+        "Endoscopic Neurosurgery"
+      ],
       "conditionsAndProcedures": "Brain haemorrhage; brain surgery; accidental brain injuries; skull fracture; brain tumour; endoscopic neurosurgery; minimally invasive spine surgery; spine injuries/fractures; spinal canal stenosis (source appears misspelled); spinal stenosis/compression; sciatica/leg pain",
-      "otherNotes": "Work history includes Deendayal Hospital, R.C.S.M. Govt Medical College, MIMER Medical College and St. John's Medical College & Hospital. Publications/presentations listed.",
+      "otherNotes": "Publications: Research papers and presentations on appendicitis, pineal region tumours and pituitary apoplexy.",
       "imageStatus": "available"
     },
     {
@@ -154,7 +168,7 @@
       "trainingAndInstitutions": "MBBS (1994); MD Medicine (2000), MGIMS, Sevagram, Wardha; training in Neurology at NIMS Hyderabad (2000); Evidence-Based Medicine teaching training, Oxford (2004)",
       "expertise": "Bedside medical practice; teaching clinical medicine; doctor-patient relationship and communication; evidence-based medicine",
       "conditionsAndProcedures": "Paralysis/stroke; heart attack; urinary infections; epilepsy; diarrhoea; gastroenteritis; fever; typhoid/malaria/dengue; jaundice/hepatitis; hypertension; diabetes; chronic headache/migraine; chronic abdominal pain; asthma/COPD/pneumonia/TB/ILD/lung cancer/allergy/pleural effusion/chest trauma/pneumothorax/chronic cough",
-      "otherNotes": "Faculty at MGIMS until 2004; Associate Professor, Department of Medicine, Vasantrao Pawar Medical College (2006–2014); publications listed.",
+      "otherNotes": "Publications: Hypothyroidism presenting as Sleep Apnoea Hypoapnoea Syndrome(May, 2002), Mind, Heart and Medicine Issues in Medical Ethics Vol XI, No 4 (October-December 2003), Mycobacterium Tuberculosis Infection in Health Care Workers In rural India (June 8, 2005)",
       "imageStatus": "available"
     },
     {
@@ -180,7 +194,7 @@
       "experience": null,
       "designation": "Consultant Plastic, Reconstructive ,Cosmetic and Hand Surgeon",
       "trainingAndInstitutions": "",
-      "expertise": "Plastic, reconstructive and cosmetic surgery; hand and microvascular surgery;  AV fistula construction for dialysis, Diabetic foot management, burn reconstruction and contracture release; body contouring; scar revision; facial aesthetic procedures; advanced wound management, NOn healing wounds.",
+      "expertise": "Plastic, reconstructive and cosmetic surgery; hand and microvascular surgery;  AV fistula construction for dialysis, Diabetic foot management, burn reconstruction and contracture release; body contouring; scar revision; facial aesthetic procedures; advanced wound management, Non healing wounds.",
       "conditionsAndProcedures": "Liposuction and body contouring; abdominoplasty (tummy tuck); breast augmentation, reduction and lift; gynecomastia correction; rhinoplasty; scar revision; post-burn reconstruction; hand trauma, tendon repair and replantation; skin grafting and flap surgery; diabetic foot and chronic wound care",
       "otherNotes": null,
       "imageStatus": "placeholder"
@@ -208,7 +222,8 @@
       "experience": "Practicing in Nashik since 2007; more than 5,000 major orthopedic surgeries",
       "designation": null,
       "trainingAndInstitutions": "Orthopedic postgraduate training at Grant Medical College (J.J. Hospital); work at Bombay Hospital; fellowship at University of Tübingen, Germany",
-      "expertise": [
+      "expertise": "",
+      "conditionsAndProcedures": [
         "Orthopaedic Trauma Management",
         "Fracture Fixation and Complex Fractures",
         "Total Knee Replacement",
@@ -216,8 +231,7 @@
         "Management of Arthritis and Degenerative Joint Disorders",
         "Post-operative Rehabilitation and Mobility Restoration"
       ],
-      "conditionsAndProcedures": "Orthopedic trauma and joint replacement (no detailed treatment list)",
-      "otherNotes": "Trauma and joint replacement consultant at Bombay Hospital.",
+      "otherNotes": "Special interest in the management of orthopaedic trauma, fractures, and joint replacement surgery.",
       "imageStatus": "placeholder"
     },
     {
@@ -243,7 +257,18 @@
       "experience": "More than 10 years in surgery and urology",
       "designation": "Urologist",
       "trainingAndInstitutions": "MBBS, Saint Petersburg, Russia; MS General Surgery, NDMVP Nashik; MCh Urology, Bharati Vidyapeeth, Pune",
-      "expertise": "Urology; endoscopic urinary stone surgery; laser surgery",
+      "expertise": [
+        "Kidney Stone, Ureteric Stone, Bladder Stone",
+        "Endoscopic Urinary stone Surgeries",
+        "Urinary Obstruction",
+        "Prostate diseases",
+        "Prostate cancers",
+        "Urinary bladder cancer/ Tumours",
+        "Urinary Infections",
+        "Male Infertility",
+        "Laser Surgery",
+        "RIRS Surgeries"
+      ],
       "conditionsAndProcedures": "Kidney/ureteric/bladder stones; urinary obstruction; prostate diseases and cancers; urinary bladder cancer/tumours; urinary infections; male infertility; laser surgery",
       "otherNotes": null,
       "imageStatus": "available"
@@ -285,9 +310,30 @@
       "experience": "10–15 years",
       "designation": null,
       "trainingAndInstitutions": null,
-      "expertise": "Gastroenterology",
+      "expertise": [
+        "Endoscopy & Colonoscopy",
+        "ERCP",
+        "Liver Disease Management",
+        "IBD Care",
+        "IBS Management",
+        "GI Cancer Screening"
+      ],
       "conditionsAndProcedures": null,
-      "otherNotes": "Source document is a short profile with only specialty, education and experience.",
+      "otherNotes": "",
+      "imageStatus": "placeholder"
+    },
+    {
+      "id": "dr-mehul-sarkar",
+      "name": "Dr. Mehul Sarkar",
+      "image": "/images/doctors-profile/dr-mehul-sarkar.jpg",
+      "department": "Medical Director",
+      "qualifications": "MBBS,MS Orthopaedics, fellowships in Minimally Invasive Spine Surgery",
+      "experience": "More than 10 years of experience in spine surgery including minimal invasive endoscopic surgery",
+      "designation": "Endoscopy and Minimally Invasive Spine Surgeon",
+      "trainingAndInstitutions": "",
+      "expertise": "Spinal Decompression Surgery, Minimally Invasive Spine Surgery, Vertebroplasty & Kyphoplasty, Cervical and lumbar spine surgery",
+      "conditionsAndProcedures": "",
+      "otherNotes": "As Medical Director, Dr. Umesh Ladhe provides medical leadership with a focus on maintaining high standards of clinical practice, patient safety, ethical medical care, and continuous improvement in healthcare delivery. He believes in combining medical expertise with compassion, integrity, and a patient-first approach. His vision is to promote a healthcare environment where every patient receives quality treatment, personalised attention, and care with dignity and respect.",
       "imageStatus": "placeholder"
     }
   ]
