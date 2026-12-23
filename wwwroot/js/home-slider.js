@@ -1,12 +1,10 @@
-﻿
-document.addEventListener("DOMContentLoaded", function () {
+﻿document.addEventListener("DOMContentLoaded", function () {
 
     const slider = document.querySelector(".hero-slider");
 
     if (!slider) return;
 
     const slides = slider.querySelectorAll(".hero-slide");
-    const backdrop = slider.querySelector(".hero-slider-backdrop");
     const previousButton = slider.querySelector(".hero-slider-arrow.prev");
     const nextButton = slider.querySelector(".hero-slider-arrow.next");
     const dotsContainer = slider.querySelector(".hero-slider-dots");
@@ -14,14 +12,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const titleElement = document.getElementById("heroSlideTitle");
     const descriptionElement = document.getElementById("heroSlideDescription");
 
-    if (!slides.length || !backdrop || !dotsContainer) return;
+    if (!slides.length || !dotsContainer) return;
 
     let currentIndex = 0;
     let slideInterval;
 
     const slideDuration = 5000;
 
-    // Slide titles and descriptions
     const slideContent = [
         {
             title: "Siddhi Hospital, Nashik",
@@ -37,6 +34,10 @@ document.addEventListener("DOMContentLoaded", function () {
         },
         {
             title: "Operation Theatre",
+            description: ""
+        },
+        {
+            title: "Pathology Laboratory",
             description: ""
         }
     ];
@@ -60,26 +61,48 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const dots = dotsContainer.querySelectorAll(".hero-slider-dot");
 
-    // Display selected slide
+    // Display current, previous and next slides
+    // Display selected slide and arrange carousel positions
     function showSlide(index) {
 
         currentIndex = (index + slides.length) % slides.length;
 
+        const totalSlides = slides.length;
+
         slides.forEach(function (slide, i) {
-            slide.classList.toggle("active", i === currentIndex);
+
+            // Clear all previous position classes
+            slide.classList.remove(
+                "active",
+                "is-previous",
+                "is-next",
+                "is-far-previous",
+                "is-far-next"
+            );
+
+            const position = (i - currentIndex + totalSlides) % totalSlides;
+
+            if (position === 0) {
+                slide.classList.add("active");
+            }
+            else if (position === 1) {
+                slide.classList.add("is-next");
+            }
+            else if (position === totalSlides - 1) {
+                slide.classList.add("is-previous");
+            }
+            else if (position === 2) {
+                slide.classList.add("is-far-next");
+            }
+            else if (position === totalSlides - 2) {
+                slide.classList.add("is-far-previous");
+            }
         });
 
+        // Update navigation dots
         dots.forEach(function (dot, i) {
             dot.classList.toggle("active", i === currentIndex);
         });
-
-        // Update blurred background
-        const activeImage = slides[currentIndex].querySelector("img");
-
-        if (activeImage) {
-            backdrop.style.backgroundImage =
-                'url("' + activeImage.src + '")';
-        }
 
         // Update slide title and description
         const content = slideContent[currentIndex];
@@ -114,18 +137,20 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Automatic slideshow
     function startAutoSlide() {
+
         slideInterval = setInterval(function () {
             showSlide(currentIndex + 1);
         }, slideDuration);
     }
 
-    // Restart timer after manual der
+    // Restart timer after manual navigation
     function restartAutoSlide() {
+
         clearInterval(slideInterval);
         startAutoSlide();
     }
 
-    // Initialize slider
+    // Initialize
     showSlide(0);
     startAutoSlide();
 
