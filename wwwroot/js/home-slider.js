@@ -22,7 +22,7 @@
     const slideContent = [
         {
             title: "Siddhi Hospital, Nashik",
-            description: "A welcoming hospital environment focused on accessible, compassionate healthcare."
+            description: ""
         },
         {
             title: "Intensive Care Unit",

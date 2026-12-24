@@ -611,3 +611,49 @@
         max-width: 100%;
     }
 }
+
+
+
+/* =========================================
+   HOMEPAGE HERO SLIDER - MOBILE TYPOGRAPHY
+========================================= */
+
+@media (max-width: 600px) {
+
+    /* Caption container */
+    .hero-slider .hero-slider-caption {
+        width: 88%;
+        max-width: 460px;
+        padding: 12px 14px;
+        bottom: 48px;
+    }
+
+        /* Main facility heading */
+        .hero-slider .hero-slider-caption h2 {
+            font-size: clamp(26px, 6vw, 31px);
+            line-height: 1.15;
+            font-weight: 750;
+            margin-bottom: 8px;
+            text-wrap: balance;
+        }
+
+        /* Supporting description */
+        .hero-slider .hero-slider-caption p {
+            font-size: 14px;
+            line-height: 1.4;
+            margin-bottom: 8px;
+        }
+
+    /* Welcome eyebrow */
+    .hero-slider .home-hero-eyebrow {
+        font-size: 11px !important;
+        letter-spacing: 0.12em;
+    }
+
+    /* Explore button */
+    .hero-slider .home-hero-cta {
+        margin-top: 9px;
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
