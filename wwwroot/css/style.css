@@ -59,13 +59,21 @@ img {
 }
 /* ---------- HEADER ---------- */
 
+/* ---------- STICKY HEADER ---------- */
+
 .header {
     background: #ffffff;
-    position: relative;
+    position: fixed;
+    top: 0;
+    left: 0;
     width: 100%;
-    z-index: 100;
+    z-index: 1000;
     box-shadow: 0 3px 14px rgba(22, 50, 79, 0.08);
     border-bottom: 1px solid #edf2f7;
+}
+
+#site-header {
+    height: 100px;
 }
 
 .header-inner {
@@ -147,23 +155,44 @@ img {
     }
 /* ---------- HERO SECTION ---------- */
 
-.hero {
-    background: linear-gradient( 135deg, var(--navy), var(--primary-dark) );
+.gallery-hero {
+    background: linear-gradient(135deg, var(--navy), var(--primary-dark));
     color: var(--white);
     text-align: center;
-    padding: 80px 20px;
+    padding: 28px 20px;
+}
+
+    .gallery-hero h1 {
+        margin: 0 0 8px;
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .gallery-hero p {
+        max-width: 750px;
+        margin: auto;
+        line-height: 1.4;
+    }
+
+.hero {
+    background: linear-gradient(135deg, var(--navy), var(--primary-dark));
+    color: var(--white);
+    text-align: center;
+    padding: 28px 20px;
 }
 
     .hero h1 {
-        font-size: 2.8rem;
-        margin-bottom: 15px;
+        margin: 0 0 8px;
+        font-size: 2rem;
+        line-height: 1.2;
     }
 
     .hero p {
-        font-size: 1.1rem;
         max-width: 750px;
         margin: auto;
+        line-height: 1.4;
     }
+
 /* ---------- SECTION ---------- */
 
 .section {
@@ -1507,4 +1536,36 @@ body,
 .hero-slider-overlay {
     background: transparent !important;
     display: none !important;
+}
+
+
+/* Highlight background behind slider caption */
+.hero-slider-caption {
+    background: rgba(0, 0, 0, 0.30);
+    padding: 6px 6px;
+    border:1px solid lightgray;
+    border-radius: 10px;
+    width: fit-content;
+    max-width: 85%;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+    /* Caption title */
+    .hero-slider-caption h2 {
+        margin-bottom: 2px;
+        color: #ffffff;
+    }
+
+    /* Caption description */
+    .hero-slider-caption p {
+        margin-bottom: 0;
+        color: #ffffff;
+    }
+
+
+/* Subtle 3D bottom edge for homepage slider */
+/* Single subtle 3D bottom shadow for the complete slider */
+.hero-slider {
+    box-shadow: 0 5px 12px -5px rgba(25, 45, 65, 0.18);
 }

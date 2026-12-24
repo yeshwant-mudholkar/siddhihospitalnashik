@@ -1,0 +1,192 @@
+﻿
+/* =====================================================
+   FACILITY DETAILS EXPERIENCE
+   Used when showDetailsPane = 1
+   ===================================================== */
+
+.facility-gallery-experience {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(300px, 0.85fr);
+    gap: 24px;
+    align-items: stretch;
+    margin-top: 18px;
+}
+
+/* Left panel: Selected image and thumbnails */
+
+.facility-gallery-photos {
+    min-width: 0;
+    padding: 18px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+.facility-gallery-main-photo {
+    display: block;
+    width: 100%;
+    height: 460px;
+    padding: 0;
+    overflow: hidden;
+    background: #eef2f6;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    cursor: zoom-in;
+}
+
+    .facility-gallery-main-photo img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        transition: transform 0.25s ease;
+    }
+
+    .facility-gallery-main-photo:hover img {
+        transform: scale(1.015);
+    }
+
+    .facility-gallery-main-photo:focus-visible,
+    .facility-gallery-thumbnail:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 3px;
+    }
+
+/* Thumbnail section */
+
+.facility-gallery-thumbnails-heading {
+    margin: 20px 0 12px;
+    color: var(--navy);
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.facility-gallery-thumbnails {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+    gap: 12px;
+}
+
+.facility-gallery-thumbnail {
+    display: block;
+    min-width: 0;
+    height: 105px;
+    padding: 0;
+    overflow: hidden;
+    background: #eef2f6;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+    .facility-gallery-thumbnail:hover {
+        transform: translateY(-2px);
+    }
+
+    .facility-gallery-thumbnail[aria-pressed="true"] {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.15);
+    }
+
+    .facility-gallery-thumbnail img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+/* Right panel: Facility information */
+
+.facility-gallery-details {
+    min-width: 0;
+    padding: 26px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+.facility-gallery-details-title {
+    margin: 0 0 20px;
+    padding-bottom: 15px;
+    color: var(--navy);
+    font-size: 1.5rem;
+    line-height: 1.35;
+    border-bottom: 1px solid var(--border);
+}
+
+.facility-gallery-details-heading {
+    margin: 0 0 16px;
+    color: var(--navy);
+    font-size: 1.1rem;
+}
+
+.facility-gallery-details-list p {
+    position: relative;
+    margin: 0 0 13px;
+    padding-left: 23px;
+    color: var(--text);
+    font-size: 0.96rem;
+    line-height: 1.55;
+}
+
+    .facility-gallery-details-list p:not(.facility-gallery-details-empty)::before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        color: var(--primary);
+        font-weight: 700;
+    }
+
+.facility-gallery-details-separator {
+    margin: 16px 0;
+    border: 0;
+    border-top: 1px solid var(--border);
+}
+
+.facility-gallery-details-list .facility-gallery-details-empty {
+    padding: 15px;
+    color: var(--muted);
+    background: #f5f7fa;
+    border-radius: 8px;
+}
+
+/* Tablet */
+
+@media (max-width: 950px) {
+    .facility-gallery-experience {
+        grid-template-columns: 1fr;
+    }
+
+    .facility-gallery-main-photo {
+        height: 400px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .facility-gallery-photos,
+    .facility-gallery-details {
+        padding: 14px;
+    }
+
+    .facility-gallery-main-photo {
+        height: 280px;
+    }
+
+    .facility-gallery-thumbnails {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .facility-gallery-thumbnail {
+        height: 90px;
+    }
+
+    .facility-gallery-details-title {
+        font-size: 1.25rem;
+    }
+}

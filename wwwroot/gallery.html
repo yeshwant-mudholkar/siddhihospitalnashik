@@ -24,7 +24,7 @@
 
 </head>
 
-<body>
+<body data-gallery-group="hospital">
 
     <!-- Shared Header -->
     <div id="site-header"></div>
@@ -32,13 +32,10 @@
     <!-- Gallery Hero -->
     <section class="gallery-hero">
         <div class="container">
-
             <h1>Photo Gallery</h1>
-
             <p>
-                Explore Siddhi Hospital through photographs of our hospital, infrastructure and clinical facilities.
+                Explore Siddhi Hospital through photographs of our hospital exterior, reception, interiors, departments and patient rooms.
             </p>
-
         </div>
     </section>
 
@@ -57,13 +54,14 @@
     <div id="site-footer"></div>
 
     <!-- Shared Components -->
-    <script src="js/shared.js"></script>
+    <script src="js/shared.js?v=__BUILD_VERSION__"></script>
 
     <!-- Shared Theme -->
-    <script src="/js/theme.js"></script>
+    <script src="/js/theme.js?v=__BUILD_VERSION__"></script>
 
     <!-- Gallery Image Catalogue -->
-    <script src="js/gallery.js"></script>
+    <script src="js/shared-gallery-engine.js?v=__BUILD_VERSION__"></script>
+    <script src="js/gallery.js?v=__BUILD_VERSION__"></script>
 
 </body>
 </html>

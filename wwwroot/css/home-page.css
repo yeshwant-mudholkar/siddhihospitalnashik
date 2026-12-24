@@ -1,0 +1,613 @@
+/* =====================================================
+   SIDDHI HOSPITAL - HOMEPAGE PRESENTATION
+   Homepage-only styles. Shared site styles remain intact.
+   ===================================================== */
+
+.home-hero-slider {
+    height: clamp(390px, 36vw, 510px);
+}
+
+.home-hero-slider .hero-slider-caption {
+    bottom: 42px;
+    width: min(88%, 760px);
+    padding: 20px 28px 22px;
+    background: linear-gradient(135deg, rgba(13, 39, 61, .78), rgba(15, 118, 110, .58));
+    border: 1px solid rgba(255,255,255,.28);
+    border-radius: 16px;
+    box-shadow: 0 14px 38px rgba(7, 22, 36, .2);
+    backdrop-filter: blur(5px);
+}
+
+.home-hero-slider .hero-slider-caption h1 {
+    margin: 3px 0 7px;
+    color: #fff;
+    font-size: clamp(1.8rem, 3.4vw, 2.8rem);
+    line-height: 1.18;
+}
+
+.home-hero-slider .hero-slider-caption p {
+    color: rgba(255,255,255,.94);
+}
+
+.home-hero-eyebrow {
+    font-size: .74rem !important;
+    font-weight: 800;
+    letter-spacing: .16em;
+}
+
+.home-hero-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    padding: 11px 18px;
+    border-radius: 8px;
+    background: #fff;
+    color: #115e59;
+    font-size: .9rem;
+    font-weight: 750;
+    text-shadow: none;
+    transition: transform .2s ease, background .2s ease;
+}
+
+.home-hero-cta:hover {
+    transform: translateY(-2px);
+    background: #eaf7f5;
+}
+
+.home-intro {
+    padding: 35px 0 30px;
+    background: #fff;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.home-intro-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.home-intro-copy {
+    max-width: 690px;
+}
+
+.home-section-kicker {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #0f766e;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .14em;
+}
+
+.home-intro-copy h2 {
+    margin: 0 0 10px;
+    color: #16324f;
+    font-size: clamp(1.65rem, 2.5vw, 2.25rem);
+    line-height: 1.2;
+}
+
+.home-intro-copy h2 span {
+    color: #0f766e;
+}
+
+.home-intro-copy p {
+    max-width: 650px;
+    color: #64748b;
+    font-size: .98rem;
+    line-height: 1.7;
+}
+
+.home-intro-contact {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 290px;
+    padding: 16px 18px;
+    border: 1px solid #dcebe8;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #f1faf8, #fff);
+    box-shadow: 0 8px 24px rgba(15, 80, 75, .06);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.home-intro-contact:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(15, 80, 75, .1);
+}
+
+.home-intro-contact-icon {
+    display: grid;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    border-radius: 12px;
+    background: #0f766e;
+    color: #fff;
+    font-size: 1.25rem;
+}
+
+.home-intro-contact-copy {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.45;
+}
+
+.home-intro-contact-copy small {
+    color: #64748b;
+    font-size: .76rem;
+}
+
+.home-intro-contact-copy strong {
+    color: #16324f;
+    font-size: 1.08rem;
+}
+
+.home-intro-contact-copy em {
+    color: #0f766e;
+    font-size: .76rem;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.home-intro-contact-arrow {
+    margin-left: auto;
+    color: #0f766e;
+    font-size: 1.25rem;
+}
+
+.home-explore-section {
+    padding: 48px 0 58px;
+    background: #f6f9fc;
+}
+
+.home-section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.home-section-heading h2 {
+    margin: 0 0 6px;
+    color: #16324f;
+    font-size: clamp(1.55rem, 2.4vw, 2rem);
+    line-height: 1.25;
+}
+
+.home-section-heading p {
+    color: #64748b;
+    font-size: .96rem;
+}
+
+.home-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.home-feature-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #e4eaf0;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(22, 50, 79, .055);
+    transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
+}
+
+.home-feature-card:hover {
+    transform: translateY(-5px);
+    border-color: #c7dfdb;
+    box-shadow: 0 16px 34px rgba(22, 50, 79, .12);
+}
+
+.home-feature-image {
+    position: relative;
+    height: 190px;
+    overflow: hidden;
+    background: #e8eef2;
+}
+
+.home-feature-image::after {
+    position: absolute;
+    inset: 35% 0 0;
+    background: linear-gradient(180deg, transparent, rgba(9, 31, 49, .55));
+    content: "";
+    pointer-events: none;
+}
+
+.home-feature-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .45s ease;
+}
+
+.home-feature-card:hover .home-feature-image img {
+    transform: scale(1.045);
+}
+
+.home-feature-image-label {
+    position: absolute;
+    z-index: 1;
+    bottom: 13px;
+    left: 15px;
+    color: #fff;
+    font-size: .66rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-shadow: 0 1px 4px rgba(0,0,0,.35);
+}
+
+.home-feature-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 18px 18px 19px;
+}
+
+.home-feature-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.home-feature-title-row h3 {
+    margin: 0;
+    color: #16324f;
+    font-size: 1.08rem;
+    line-height: 1.35;
+}
+
+.home-feature-arrow {
+    display: grid;
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border-radius: 50%;
+    background: #edf7f5;
+    color: #0f766e;
+    font-size: 1rem;
+    transition: background .2s ease, color .2s ease;
+}
+
+.home-feature-card:hover .home-feature-arrow {
+    background: #0f766e;
+    color: #fff;
+}
+
+.home-feature-content p {
+    margin: 10px 0 17px;
+    color: #64748b;
+    font-size: .88rem;
+    line-height: 1.6;
+}
+
+.home-feature-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    color: #0f766e;
+    font-size: .87rem;
+    font-weight: 750;
+}
+
+.home-contact-band {
+    padding: 30px 0;
+    background: linear-gradient(115deg, #16324f, #0f766e);
+    color: #fff;
+}
+
+.home-contact-band-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.home-contact-band .home-section-kicker {
+    color: #a9e5dc;
+}
+
+.home-contact-band h2 {
+    margin: 0 0 5px;
+    color: #fff;
+    font-size: clamp(1.35rem, 2vw, 1.8rem);
+}
+
+.home-contact-band p {
+    color: rgba(255,255,255,.82);
+    font-size: .91rem;
+}
+
+.home-contact-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.home-contact-phone {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.4;
+}
+
+.home-contact-phone small {
+    color: rgba(255,255,255,.75);
+    font-size: .75rem;
+}
+
+.home-contact-phone strong {
+    color: #fff;
+    font-size: 1.08rem;
+    white-space: nowrap;
+}
+
+.home-contact-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 17px;
+    border: 1px solid rgba(255,255,255,.7);
+    border-radius: 8px;
+    color: #fff;
+    font-size: .88rem;
+    font-weight: 750;
+    white-space: nowrap;
+    transition: background .2s ease, color .2s ease;
+}
+
+.home-contact-button:hover {
+    background: #fff;
+    color: #115e59;
+}
+
+@media (max-width: 1050px) {
+    .home-feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home-feature-image {
+        height: 210px;
+    }
+}
+
+@media (max-width: 760px) {
+    .home-hero-slider {
+        height: 390px;
+    }
+
+    .home-hero-slider .hero-slider-caption {
+        bottom: 36px;
+        padding: 16px 18px;
+    }
+
+    .home-intro-inner,
+    .home-contact-band-inner {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .home-intro-contact {
+        min-width: 0;
+        max-width: 420px;
+    }
+
+    .home-explore-section {
+        padding: 38px 0 42px;
+    }
+
+    .home-contact-actions {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 540px) {
+    .home-hero-slider {
+        height: 340px;
+    }
+
+    .home-hero-slider .hero-slider-caption {
+        width: 88%;
+        bottom: 34px;
+        padding: 13px 14px;
+    }
+
+    .home-hero-slider .hero-slider-caption h1 {
+        font-size: 1.55rem;
+    }
+
+    .home-hero-cta {
+        margin-top: 10px;
+        padding: 9px 13px;
+        font-size: .82rem;
+    }
+
+    .home-feature-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .home-feature-image {
+        height: 205px;
+    }
+
+    .home-feature-content {
+        padding: 16px;
+    }
+
+    .home-contact-actions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-feature-card,
+    .home-feature-image img,
+    .home-intro-contact,
+    .home-hero-cta {
+        transition: none;
+    }
+}
+
+/* Doctors profile slideshow */
+
+.home-doctors-slider {
+    position: relative;
+    overflow: hidden;
+}
+
+    .home-doctors-slider img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 20%;
+    }
+    
+    .home-doctors-slider > img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 1;
+        transition: opacity .55s ease;
+    }
+
+        .home-doctors-slider > img.fade-out {
+            opacity: 0;
+        }
+
+.home-doctor-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 15px;
+    background: linear-gradient( to bottom, rgba(0,0,0,.15), transparent 35%, rgba(0,0,0,.72) );
+    pointer-events: none;
+}
+
+.home-doctor-caption {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    color: white;
+}
+
+    .home-doctor-caption strong {
+        font-size: 1.05rem;
+    }
+
+    .home-doctor-caption span {
+        font-size: .82rem;
+    }
+
+.home-doctor-indicators {
+    position: absolute;
+    z-index: 3;
+    bottom: 12px;
+    right: 15px;
+    display: flex;
+    gap: 5px;
+}
+
+    .home-doctor-indicators span {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: rgba(255,255,255,.5);
+    }
+
+        .home-doctor-indicators span.active {
+            background: white;
+            width: 18px;
+            border-radius: 5px;
+        }
+
+
+
+/* Unified Emergency & Reception Contact Card */
+
+.home-intro-contacts {
+    width: 100%;
+    max-width: 340px;
+    justify-self: end;
+}
+
+.home-intro-contact-card {
+    padding: 12px;
+    background: linear-gradient(135deg, #f3fbf8, #ffffff);
+    border: 1px solid rgba(15, 118, 110, 0.15);
+    border-radius: 16px;
+    box-shadow: 0 8px 26px rgba(20, 50, 60, 0.06);
+}
+
+    /* Emergency contact */
+
+    .home-intro-contact-card .home-intro-contact {
+        width: 100%;
+        max-width: none;
+        box-shadow: none;
+        border: none;
+        background: transparent;
+    }
+
+/* Reception section */
+
+.home-intro-reception {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 3px;
+    padding-top: 3px;
+    border-top: 1px solid #dcebe7;
+}
+
+.home-intro-reception-heading {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #183b50;
+    margin-bottom: 2px;
+}
+
+    .home-intro-reception-heading strong {
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+.home-intro-reception-icon {
+    color: #087f70;
+    font-size: 17px;
+}
+
+.home-intro-reception a {
+    color: #087f70;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+    .home-intro-reception a:hover {
+        color: #075c53;
+        text-decoration: underline;
+    }
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .home-intro-contacts {
+        max-width: 100%;
+    }
+}

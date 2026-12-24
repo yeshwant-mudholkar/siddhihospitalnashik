@@ -363,7 +363,5 @@ MigrationBackup/
 FodyWeavers.xsd
 
 # Hospital photographs managed separately in Azure Storage
-/wwwroot/images/facilities/
-/wwwroot/images/hospital/
 /wwwroot/images/virtual-tour/
 /wwwroot/images/optimized

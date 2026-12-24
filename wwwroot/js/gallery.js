@@ -1,4 +1,4 @@
-﻿﻿/* =====================================================
+﻿/* =====================================================
    SIDDHI HOSPITAL - DYNAMIC OPTIMIZED GALLERY
    Loads category image-mapping.csv files from Azure Storage.
    Yeshwant Mudholkar 08-12-2026
@@ -9,24 +9,132 @@
 
     const OPTIMIZED_BASE = "images/optimized/";
 
-    const CATEGORY_CONFIG = [
-        { group: "hospital", folder: "exterior", title: "Hospital Exterior", description: "A look at Siddhi Hospital and its surroundings." },
-        { group: "hospital", folder: "reception", title: "Reception and Waiting Areas", description: "Our reception and visitor waiting spaces." },
-        { group: "hospital", folder: "interior", title: "Hospital Interiors", description: "Hospital corridors and interior spaces." },
-        { group: "hospital", folder: "consultation", title: "Consultation Rooms", description: "Consultation spaces within the hospital." },
-        { group: "hospital", folder: "departments", title: "Departments", description: "Department information and hospital service directories." },
-        { group: "hospital", folder: "rooms", title: "Hospital Rooms", description: "An overview of the hospital rooms and wards." },
+    const galleryGroup =
+        document.body.dataset.galleryGroup || "hospital";
 
-        { group: "facilities", folder: "clinical-room", title: "Clinical Facilities", description: "Clinical rooms and equipment." },
-        { group: "facilities", folder: "diagnostic", title: "Diagnostic Facilities", description: "Diagnostic equipment and testing facilities." },
-        { group: "facilities", folder: "dialysis", title: "Dialysis Facilities", description: "Dialysis facilities and equipment." },
-        { group: "facilities", folder: "icu", title: "Intensive Care Unit (ICU)", description: "An overview of the hospital's ICU facilities." },
-        { group: "facilities", folder: "operation-theatre", title: "Operation Theatre", description: "An overview of the operation theatre environment." },
-        { group: "facilities", folder: "pathology", title: "Pathology", description: "Pathology laboratory and work areas." },
-        { group: "facilities", folder: "research", title: "Research", description: "Research and clinical workspace." }
+    const CATEGORY_CONFIG = [
+        { group: "hospital", folder: "exterior", title: "Hospital Exterior", description: "A look at Siddhi Hospital and its surroundings.", details: "", showDetailsPane: 0 },
+        { group: "hospital", folder: "reception", title: "Reception and Waiting Areas", description: "Our reception and visitor waiting spaces.", details: "", showDetailsPane: 0 },
+        { group: "hospital", folder: "interior", title: "Hospital Interiors", description: "Hospital corridors and interior spaces.", details: "", showDetailsPane: 0 },
+        { group: "hospital", folder: "consultation", title: "Consultation Rooms", description: "Consultation spaces within the hospital.", details: "", showDetailsPane: 0 },
+        { group: "hospital", folder: "departments", title: "Departments", description: "Department information and hospital service directories.", details: "", showDetailsPane: 0 },
+        { group: "hospital", folder: "rooms", title: "Hospital Rooms", description: "An overview of the hospital rooms and wards.", details: "", showDetailsPane: 0 },
+        { group: "hospital", folder: "exterior", title: "Hospital Exterior", description: "A look at Siddhi Hospital and its surroundings.", details: "", showDetailsPane: 0 },
+
+        {
+            group: "facilities", folder: "icu", title: "Intensive Care Unit (ICU)", description: "ICU", "details": [
+                "8-Bedded Medical ICU",
+                "4-Bedded Surgical ICU",
+                "Central O2",
+                "Central Suction",
+                "Invasive & Non-Invasive Ventilators",
+                "Video Laryngoscope",
+                "Infusion Pump",
+                "Multipara Monitors",
+                "D-Fibrillators",
+                "ABG, I-STAT Point of Care",
+                "Pacemaker",
+                "Positive Ventilation"
+            ], showDetailsPane: 1
+        },
+        {
+            group: "facilities", folder: "operation-theatre", title: "Operation Theatres", description: "", "details": [
+                "Major OT – Equipped With",
+                "-----",
+                "Laminar Air Flow",
+                "Positive Air Flow",
+                "Automatic Hydraulic Operation Table with Ortho and Neuro Attachments",
+                "GE Anaesthesia Work Station",
+                "Double Dome High Frequency LED Light System",
+                "9-inch High Frequency C-Arm",
+                "Anaesthesia Pendant",
+                "-----",
+                "Minor OT – Equipped With",
+                "-----",
+                "Laminar Air Flow",
+                "Positive Air Flow",
+                "Anaesthesia Pendant",
+                "Automatic Hydraulic Operation Table",
+                "GE Anaesthesia Work Station"
+            ], showDetailsPane: 1
+        },
+        {
+            group: "facilities", folder: "clinical-room", title: "Clinical Rooms", description: "", "details": [
+                "Super Deluxe",
+                "Deluxe",
+                "Special",
+                "Semi-Special",
+                "General",
+                "----",
+                "All rooms have a Central Oxygen System"
+            ], showDetailsPane: 1
+        },
+        {
+            group: "facilities", folder: "diagnostic", title: "Diagnostic & Extra Facilities", description: "", "details": [
+                "Spirometry / Pulmonary Function Test",
+                "Oscillometry – Pending Hospital Confirmation",
+                "Digital X-ray",
+                "Sonography",
+                "2D Echo",
+                "Stress Test",
+                "Pulmonary Function Test (PFT)",
+                "FENO",
+                "Diffusion Study (DLCO)",
+                "ABG",
+                "----",
+                "Sleep Study",
+                "6 Minute Walk Test",
+                "24-Hour Pathology",
+                "24-Hour Pharmacy",
+                "Patient Stretcher Lift"
+            ], showDetailsPane: 1
+        }, {
+            group: "facilities", folder: "diagnostic", title: "Interventional Pulmonology", description: "", "details": [
+                "Video Bronchoscopy",
+                "Rigid Bronchoscopy",
+                "EBUS – Radial and Curvilinear",
+                "Cryo Biopsy – Pending Hospital Confirmation",
+                "Thoracoscopy",
+                "Sleep Study",
+                "6 Minute Walk Test"
+            ], showDetailsPane: 1
+        }, {
+            group: "facilities", folder: "pathology", title: "Pathology", description: "", "details": [
+                "Pathology laboratory and work areas",
+                "Diagnostic laboratory testing"
+            ], showDetailsPane: 1
+        }, {
+            group: "facilities", folder: "clinical-room", title: "Other Procedures", description: "", "details": [
+                "Gastroscopy",
+                "Colonoscopy",
+                "Cystoscopy",
+                "Laparoscopy",
+                "Thoracoscopy"
+            ], showDetailsPane: 1
+        },
+        {
+            group: "facilities", folder: "icu", title: "Emergency & Supporting Infrastructure", description: "", "details": [
+                "24-Hour Emergency Service",
+                "24-Hour Generator Backup",
+                "24-Hour Pathology",
+                "24-Hour Pharmacy",
+                "Patient Stretcher Lift",
+                "Trained and Patient-Friendly Staff"
+            ], showDetailsPane: 1
+        },
+        { group: "facilities", folder: "dialysis", title: "Dialysis", description: "", "details": "", showDetailsPane: 1 },
+        { group: "facilities", folder: "research", title: "Clinical Research", description: "", "details": "", showDetailsPane: 1 },
     ];
 
     document.addEventListener("DOMContentLoaded", initializeGallery);
+
+    function shouldShowDetailsPane(config) {
+        if (config.showDetailsPane === 0) return false;
+        if (config.showDetailsPane === 1) return true;
+
+        return Array.isArray(config.details) &&
+            config.details.some(item => typeof item === "string" && item.trim() !== "");
+    }
 
     async function initializeGallery() {
         const container = document.getElementById("gallery-content");
@@ -44,7 +152,6 @@
         }
 
         showCategories(container, categories);
-        createViewer();
 
         async function loadCategory(config) {
             const categoryPath = `${OPTIMIZED_BASE}${config.group}/${config.folder}/`;
@@ -72,85 +179,51 @@
         }
 
         function showCategories(target, items) {
-            target.innerHTML = "";
 
-            const intro = document.createElement("div");
-            intro.className = "gallery-landing-intro";
+            const selectedCategories = items.filter(
+                category => category.group === galleryGroup
+            );
 
-            const heading = document.createElement("h2");
-            heading.textContent = "Explore Our Hospital";
-
-            const description = document.createElement("p");
-            description.textContent = "Browse photographs of our hospital, infrastructure and clinical facilities.";
-
-            intro.append(heading, description);
-
-            const grid = document.createElement("div");
-            grid.className = "gallery-section-grid";
-
-            const sections = [
-                {
+            const groupConfig = {
+                hospital: {
                     group: "hospital",
                     title: "Hospital Gallery",
-                    description: "Explore our hospital exterior, reception, interiors, consultation rooms, departments and patient rooms.",
-                    imageAlt: "Siddhi Hospital building and premises"
+                    description: "Explore our hospital exterior, reception, interiors, consultation rooms, departments and patient rooms."
                 },
-                {
+
+                facilities: {
                     group: "facilities",
-                    title: "Facilities Gallery",
-                    description: "Explore our clinical, diagnostic, dialysis, ICU, operation theatre, pathology and research facilities.",
-                    imageAlt: "Siddhi Hospital clinical facilities"
+                    title: "Hospital Facilities",
+                    description: "Explore Siddhi Hospital's facilities, equipment and specialised services."
                 }
-            ];
+            };
 
-            sections.forEach(section => {
-                const sectionCategories = items.filter(category => category.group === section.group);
-                if (!sectionCategories.length) return;
+            const selectedGroup = groupConfig[galleryGroup];
 
-                const firstImage = sectionCategories[0].images[0];
-                const card = document.createElement("button");
-                card.type = "button";
-                card.className = "gallery-section-card";
-                card.setAttribute("aria-label", `${section.title}, ${sectionCategories.length} categories`);
+            if (!selectedGroup) {
+                console.error("Invalid gallery group:", galleryGroup);
+                return;
+            }
 
-                const image = document.createElement("img");
-                image.src = firstImage.thumbnailUrl;
-                image.alt = section.imageAlt;
-                image.loading = "lazy";
-                image.decoding = "async";
-                image.addEventListener("error", () => image.classList.add("gallery-image-unavailable"), { once: true });
-
-                const details = document.createElement("div");
-                details.className = "gallery-section-card-details";
-
-                const title = document.createElement("h2");
-                title.textContent = section.title;
-
-                const summary = document.createElement("p");
-                summary.textContent = section.description;
-
-                const count = document.createElement("span");
-                count.className = "gallery-photo-count";
-                count.textContent = `${sectionCategories.length} ${sectionCategories.length === 1 ? "Category" : "Categories"}`;
-
-                details.append(title, summary, count);
-                card.append(image, details);
-                card.addEventListener("click", () => showGroupCategories(target, section, sectionCategories, items));
-                grid.appendChild(card);
-            });
-
-            target.append(intro, grid);
-            window.scrollTo({ top: 0, behavior: "smooth" });
+            showGroupCategories(
+                target,
+                selectedGroup,
+                selectedCategories,
+                selectedCategories,
+                false // Hide Back to Categories on the initial Hospital/Facilities screen.
+            );
         }
-
-        function showGroupCategories(target, section, sectionCategories, allCategories) {
+        function showGroupCategories(target, section, sectionCategories, allCategories, showBack = true) {
             target.innerHTML = "";
 
-            const backButton = document.createElement("button");
-            backButton.type = "button";
-            backButton.className = "gallery-back-button";
-            backButton.textContent = "← Back to Photo Gallery";
-            backButton.addEventListener("click", () => showCategories(target, allCategories));
+            if (showBack) {
+                const backButton = document.createElement("button");
+                backButton.type = "button";
+                backButton.className = "gallery-back-button";
+                backButton.textContent = "← Back to Categories";
+                backButton.addEventListener("click", () => showCategories(target, allCategories));
+                target.appendChild(backButton);
+            }
 
             const heading = document.createElement("h2");
             heading.className = "gallery-detail-heading";
@@ -195,7 +268,7 @@
                 grid.appendChild(card);
             });
 
-            target.append(backButton, heading, description, grid);
+            target.append(heading, description, grid);
             window.scrollTo({ top: 0, behavior: "smooth" });
         }
 
@@ -205,12 +278,23 @@
             const backButton = document.createElement("button");
             backButton.type = "button";
             backButton.className = "gallery-back-button";
-            backButton.textContent = "← Back to Categories";
+            backButton.textContent = galleryGroup === "facilities"
+                ? "← Back to Facilities"
+                : "← Back to Categories";
             backButton.addEventListener("click", () => {
-                const section = allCategories[0]?.group === "hospital"
-                    ? { title: "Hospital Gallery", description: "Explore our hospital exterior, reception, interiors, consultation rooms, departments and patient rooms." }
-                    : { title: "Facilities Gallery", description: "Explore our clinical, diagnostic, dialysis, ICU, operation theatre, pathology and research facilities." };
-                showGroupCategories(target, section, allCategories, categories);
+                const groupConfig = {
+                    hospital: {
+                        group: "hospital",
+                        title: "Hospital Gallery",
+                        description: "Explore our hospital exterior, reception, interiors, consultation rooms, departments and patient rooms."
+                    },
+                    facilities: {
+                        group: "facilities",
+                        title: "Hospital Facilities",
+                        description: "Explore Siddhi Hospital's facilities, equipment and specialised services."
+                    }
+                };
+                showGroupCategories(target, groupConfig[galleryGroup], allCategories, allCategories, false);
             });
 
             const heading = document.createElement("h2");
@@ -219,8 +303,15 @@
 
             const description = document.createElement("p");
             description.className = "gallery-detail-description";
-            description.textContent = category.description;
+            description.textContent = category.description || "";
 
+            if (shouldShowDetailsPane(category)) {
+                renderFacilityExperience(target, category, backButton, heading, description);
+                window.scrollTo({ top: 0, behavior: "smooth" });
+                return;
+            }
+
+            // Original Hospital Gallery presentation remains unchanged.
             const grid = document.createElement("div");
             grid.className = "gallery-grid";
 
@@ -246,113 +337,129 @@
                 grid.appendChild(card);
             });
 
+            backButton.textContent = "← Back to Photo Gallery";
             target.append(backButton, heading, description, grid);
             window.scrollTo({ top: 0, behavior: "smooth" });
         }
 
+        function renderFacilityExperience(target, category, backButton, heading, description) {
+            // Facility detail screens show the facility title in the details pane,
+            // so keep the back control compact and omit the duplicate outer heading.
+            backButton.classList.add("facility-gallery-back-button");
+
+            const experience = document.createElement("div");
+            experience.className = "facility-gallery-experience";
+
+            const photoPanel = document.createElement("section");
+            photoPanel.className = "facility-gallery-photos";
+            photoPanel.setAttribute("aria-label", `${category.title} photographs`);
+
+            const mainPhotoButton = document.createElement("button");
+            mainPhotoButton.type = "button";
+            mainPhotoButton.className = "facility-gallery-main-photo";
+            mainPhotoButton.setAttribute("aria-label", "Enlarge selected photograph");
+
+            const mainImage = document.createElement("img");
+            mainImage.src = category.images[0].largeUrl;
+            mainImage.alt = category.images[0].caption;
+            mainImage.decoding = "async";
+            mainPhotoButton.appendChild(mainImage);
+
+            const thumbnailsHeading = document.createElement("h3");
+            thumbnailsHeading.className = "facility-gallery-thumbnails-heading";
+            thumbnailsHeading.textContent = "Facility photographs";
+
+            const thumbnails = document.createElement("div");
+            thumbnails.className = "facility-gallery-thumbnails";
+            thumbnails.setAttribute("aria-label", "Select a photograph");
+
+            let selectedIndex = 0;
+
+            category.images.forEach((item, index) => {
+                const thumbnailButton = document.createElement("button");
+                thumbnailButton.type = "button";
+                thumbnailButton.className = "facility-gallery-thumbnail";
+                thumbnailButton.setAttribute("aria-label", `Show photograph ${index + 1}: ${item.caption}`);
+                thumbnailButton.setAttribute("aria-pressed", String(index === 0));
+
+                const thumbnailImage = document.createElement("img");
+                thumbnailImage.src = item.thumbnailUrl;
+                thumbnailImage.alt = "";
+                thumbnailImage.loading = index < 4 ? "eager" : "lazy";
+                thumbnailImage.decoding = "async";
+                thumbnailButton.appendChild(thumbnailImage);
+
+                thumbnailButton.addEventListener("click", () => {
+                    selectedIndex = index;
+                    mainImage.src = item.largeUrl;
+                    mainImage.alt = item.caption;
+
+                    thumbnails.querySelectorAll(".facility-gallery-thumbnail").forEach((button, buttonIndex) => {
+                        button.setAttribute("aria-pressed", String(buttonIndex === selectedIndex));
+                    });
+                });
+
+                thumbnails.appendChild(thumbnailButton);
+            });
+
+            mainPhotoButton.addEventListener("click", () => openViewer(category, selectedIndex));
+
+            const photoHint = document.createElement("p");
+            photoHint.className = "facility-gallery-photo-hint";
+            photoHint.textContent = "Click a photograph to enlarge";
+
+            photoPanel.append(mainPhotoButton, thumbnailsHeading, thumbnails, photoHint);
+
+            const detailsPanel = document.createElement("aside");
+            detailsPanel.className = "facility-gallery-details";
+            detailsPanel.setAttribute("aria-label", `${category.title} details`);
+
+            const detailsHeading = document.createElement("h2");
+            detailsHeading.className = "facility-gallery-details-title";
+            detailsHeading.textContent = category.title;
+
+            const detailsDescription = document.createElement("p");
+            detailsDescription.className = "facility-gallery-details-description";
+            detailsDescription.textContent = category.description || "";
+
+            const listHeading = document.createElement("h3");
+            listHeading.className = "facility-gallery-details-heading";
+            listHeading.textContent = "Facilities";
+
+            const list = document.createElement("ul");
+            list.className = "facility-gallery-details-list";
+
+            const detailItems = Array.isArray(category.details)
+                ? category.details.filter(item => typeof item === "string" && item.trim() !== "")
+                : [];
+
+            detailItems.forEach(item => {
+                const listItem = document.createElement("li");
+                listItem.textContent = item;
+                if (/^-{3,}$/.test(item.trim())) {
+                    listItem.className = "facility-gallery-details-separator";
+                    listItem.setAttribute("aria-hidden", "true");
+                }
+                list.appendChild(listItem);
+            });
+
+            detailsPanel.append(detailsHeading);
+            if (detailsDescription.textContent) detailsPanel.append(detailsDescription);
+            if (detailItems.length) {
+                detailsPanel.append(listHeading, list);
+            } else {
+                const emptyMessage = document.createElement("p");
+                emptyMessage.className = "facility-gallery-details-empty";
+                emptyMessage.textContent = "Facility details will be updated soon.";
+                detailsPanel.append(emptyMessage);
+            }
+
+            experience.append(photoPanel, detailsPanel);
+            target.append(backButton, experience);
+        }
+
         function openViewer(category, imageIndex) {
-            const viewer = document.getElementById("gallery-viewer");
-            viewer.hidden = false;
-            viewer.setAttribute("aria-label", `${category.title} photo viewer`);
-            viewer.dataset.categoryIndex = String(categories.indexOf(category));
-            viewer.dataset.imageIndex = String(imageIndex);
-            document.body.classList.add("gallery-viewer-open");
-            renderViewerImage(category, imageIndex);
-            viewer.querySelector(".gallery-viewer-close").focus();
-        }
-
-        function renderViewerImage(category, imageIndex) {
-            const viewer = document.getElementById("gallery-viewer");
-            const item = category.images[imageIndex];
-            const image = viewer.querySelector(".gallery-viewer-image");
-            const caption = viewer.querySelector(".gallery-viewer-caption");
-            const counter = viewer.querySelector(".gallery-viewer-counter");
-
-            image.style.transform = "scale(1)";
-            image.src = item.largeUrl;
-            image.alt = item.caption;
-            image.classList.remove("gallery-viewer-image-error");
-            image.onerror = () => image.classList.add("gallery-viewer-image-error");
-
-            caption.textContent = item.caption;
-            counter.textContent = `${imageIndex + 1} / ${category.images.length}`;
-            viewer.querySelector(".gallery-zoom-level").textContent = "100%";
-            viewer.dataset.zoom = "1";
-            viewer.querySelector(".gallery-viewer-prev").disabled = imageIndex === 0;
-            viewer.querySelector(".gallery-viewer-next").disabled = imageIndex === category.images.length - 1;
-        }
-
-        function moveViewer(step) {
-            const viewer = document.getElementById("gallery-viewer");
-            const categoryIndex = Number(viewer.dataset.categoryIndex);
-            const imageIndex = Number(viewer.dataset.imageIndex);
-            const category = categories[categoryIndex];
-            const nextIndex = imageIndex + step;
-            if (nextIndex < 0 || nextIndex >= category.images.length) return;
-            viewer.dataset.imageIndex = String(nextIndex);
-            renderViewerImage(category, nextIndex);
-        }
-
-        function closeViewer() {
-            const viewer = document.getElementById("gallery-viewer");
-            viewer.hidden = true;
-            document.body.classList.remove("gallery-viewer-open");
-        }
-
-        function setZoom(delta) {
-            const viewer = document.getElementById("gallery-viewer");
-            const image = viewer.querySelector(".gallery-viewer-image");
-            const current = Number(viewer.dataset.zoom || "1");
-            const next = Math.min(3, Math.max(1, current + delta));
-            viewer.dataset.zoom = String(next);
-            image.style.transform = `scale(${next})`;
-            viewer.querySelector(".gallery-zoom-level").textContent = `${Math.round(next * 100)}%`;
-        }
-
-        function createViewer() {
-            if (document.getElementById("gallery-viewer")) return;
-
-            const viewer = document.createElement("div");
-            viewer.id = "gallery-viewer";
-            viewer.className = "gallery-viewer";
-            viewer.hidden = true;
-            viewer.setAttribute("role", "dialog");
-            viewer.setAttribute("aria-modal", "true");
-
-            viewer.innerHTML = `
-                <div class="gallery-viewer-toolbar">
-                    <span class="gallery-viewer-counter"></span>
-                    <div class="gallery-viewer-tools">
-                        <button type="button" class="gallery-zoom-out" aria-label="Zoom out">−</button>
-                        <span class="gallery-zoom-level">100%</span>
-                        <button type="button" class="gallery-zoom-in" aria-label="Zoom in">+</button>
-                        <button type="button" class="gallery-viewer-close" aria-label="Close photo viewer">×</button>
-                    </div>
-                </div>
-                <button type="button" class="gallery-viewer-nav gallery-viewer-prev" aria-label="Previous photo">‹</button>
-                <div class="gallery-viewer-stage">
-                    <img class="gallery-viewer-image" alt="">
-                </div>
-                <button type="button" class="gallery-viewer-nav gallery-viewer-next" aria-label="Next photo">›</button>
-                <p class="gallery-viewer-caption"></p>
-            `;
-
-            document.body.appendChild(viewer);
-            viewer.querySelector(".gallery-viewer-close").addEventListener("click", closeViewer);
-            viewer.querySelector(".gallery-viewer-prev").addEventListener("click", () => moveViewer(-1));
-            viewer.querySelector(".gallery-viewer-next").addEventListener("click", () => moveViewer(1));
-            viewer.querySelector(".gallery-zoom-in").addEventListener("click", () => setZoom(0.25));
-            viewer.querySelector(".gallery-zoom-out").addEventListener("click", () => setZoom(-0.25));
-            viewer.addEventListener("click", event => {
-                if (event.target === viewer) closeViewer();
-            });
-
-            document.addEventListener("keydown", event => {
-                if (viewer.hidden) return;
-                if (event.key === "Escape") closeViewer();
-                if (event.key === "ArrowLeft") moveViewer(-1);
-                if (event.key === "ArrowRight") moveViewer(1);
-            });
+            window.SiddhiGalleryEngine.open(category.images, imageIndex);
         }
     }
 
