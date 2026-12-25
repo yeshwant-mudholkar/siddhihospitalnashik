@@ -47,8 +47,6 @@ document.addEventListener("DOMContentLoaded", function () {
                 throw new Error("Invalid doctors data");
             }
 
-            console.log("Total doctors:", data.doctors.length);
-
             console.table(data.doctors.map(doctor => ({
                 name: doctor.name,
                 image: doctor.image,
@@ -59,8 +57,11 @@ document.addEventListener("DOMContentLoaded", function () {
                 doctor.imageStatus === "available" &&
                 typeof doctor.image === "string" &&
                 doctor.image.trim() !== ""
-            );
-            console.log("Doctors available for slideshow:", doctors.length);
+            )
+                .sort((a, b) =>
+                    (a.displayPriority ?? 999) -
+                    (b.displayPriority ?? 999)
+                );
 
             if (doctors.length === 0) {
                 console.warn("No doctor photographs available.");

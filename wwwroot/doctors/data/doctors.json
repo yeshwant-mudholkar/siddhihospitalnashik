@@ -15,7 +15,8 @@
       "expertise": "Respiratory medicine; pulmonary function testing; bronchoscopy; sleep study; non-invasive ventilators; clinical research in asthma and COPD",
       "conditionsAndProcedures": "Asthma; COPD; pneumonia; TB; ILD; lung cancer; allergy; pleural effusion; chest trauma; pneumothorax; chronic cough",
       "otherNotes": "Source describes him as a leading chest physician and mentions board membership of medical associations.",
-      "imageStatus": "placeholder"
+      "imageStatus": "available",
+      "displayPriority": 1
     },
     {
       "id": "dr-abhinandan-b-mutha",
@@ -29,7 +30,8 @@
       "expertise": "Interventional pulmonology; bronchoscopy; thoracoscopy; sleep study; EBUS; medical thoracoscopy",
       "conditionsAndProcedures": "Asthma; COPD; pneumonia; TB; ILD; lung cancer; allergy; pleural effusion; chest trauma; pneumothorax; chronic cough",
       "otherNotes": "Internship at Navi Mumbai Municipal Hospital (2009). Source states he is the only pulmonologist doing EBUS and medical thoracoscopy in North Maharashtra;",
-      "imageStatus": "placeholder"
+      "imageStatus": "available",
+      "displayPriority": 2
     },
     {
       "id": "dr-umesh-ladhe",
@@ -43,7 +45,23 @@
       "expertise": "healthcare, clinical quality, and patient-centred medical services",
       "conditionsAndProcedures": "",
       "otherNotes": "As Medical Director, Dr. Umesh Ladhe provides medical leadership with a focus on maintaining high standards of clinical practice, patient safety, ethical medical care, and continuous improvement in healthcare delivery. He believes in combining medical expertise with compassion, integrity, and a patient-first approach. His vision is to promote a healthcare environment where every patient receives quality treatment, personalised attention, and care with dignity and respect.",
-      "imageStatus": "placeholder"
+      "imageStatus": "available",
+      "displayPriority": 3
+    },
+    {
+      "id": "dr-vishal-darade",
+      "name": "Dr. Vishal Darade",
+      "image": "/images/doctors-profile/dr-vishal-darade.jpg",
+      "department": "Medical Director",
+      "qualifications": "",
+      "experience": "",
+      "designation": "Medical Director",
+      "trainingAndInstitutions": "",
+      "expertise": "healthcare, clinical quality, and patient-centred medical services",
+      "conditionsAndProcedures": "",
+      "otherNotes": "As Medical Director, Dr. Vishal Darade provides medical leadership with a focus on maintaining high standards of clinical practice, patient safety, ethical medical care, and continuous improvement in healthcare delivery. He believes in combining medical expertise with compassion, integrity, and a patient-first approach. His vision is to promote a healthcare environment where every patient receives quality treatment, personalised attention, and care with dignity and respect.",
+      "imageStatus": "available",
+      "displayPriority": 4
     },
     {
       "id": "dr-bhushan-patil",
@@ -57,35 +75,38 @@
       "expertise": "healthcare, clinical quality, and patient-centred medical services",
       "conditionsAndProcedures": "",
       "otherNotes": "As Medical Director, Dr. Bhushan Patil provides medical leadership with a focus on maintaining high standards of clinical practice, patient safety, ethical medical care, and continuous improvement in healthcare delivery. He believes in combining medical expertise with compassion, integrity, and a patient-first approach. His vision is to promote a healthcare environment where every patient receives quality treatment, personalised attention, and care with dignity and respect.",
-      "imageStatus": "placeholder"
+      "imageStatus": "available",
+      "displayPriority": 5
     },
     {
-      "id": "dr-vishal-darade",
-      "name": "Dr. Vishal Darade",
-      "image": "/images/doctors-profile/dr-vishal-darade.jpg",
-      "department": "Medical Director",
-      "qualifications": "",
-      "experience": "",
-      "designation": "",
-      "trainingAndInstitutions": "",
-      "expertise": "",
-      "conditionsAndProcedures": "",
-      "otherNotes": "",
-      "imageStatus": "placeholder"
+      "id": "dr-nitin-ghaisas",
+      "name": "Dr. Nitin Ghaisas",
+      "image": "/images/doctors-profile/dr-nitin-ghaisas.jpg",
+      "department": "Cardiology",
+      "qualifications": "MBBS; MD (Medicine); MRCP (Royal College of Physicians in Ireland); MSc Diagnostic and Interventional Cardiology (Trinity College, Dublin); Specialist Registration in Cardiology (Irish Medical Council)",
+      "experience": "More than 20 years practicing in Nashik",
+      "designation": "Cardiology consultant",
+      "trainingAndInstitutions": "MBBS and MD Medicine, B.J. Medical College / Sassoon Hospitals, Pune; General Medicine and MRCP training in Ireland; cardiology training at St. James' Hospital and Adelaide and Meath Hospitals, Dublin",
+      "expertise": "Clinical, non-invasive and interventional cardiology; cardiac research; EECP therapy for heart failure and angina; cardiac and diabetic patient OPD/IPD care",
+      "conditionsAndProcedures": "ECG; echocardiography; treadmill stress testing; Holter monitoring; ambulatory BP monitoring; non-invasive therapy for angina and heart failure; external counter pulsation (ECP)",
+      "otherNotes": "Cardiology OPD Monday to Saturday except Thursday.",
+      "imageStatus": "available",
+      "displayPriority": 6
     },
     {
-      "id": "dr-rahul-bhamare",
-      "name": "Dr. Rahul Gangadhar Bhamre",
-      "image": "/images/doctors-profile/dr-rahul-bhamare.jpg",
-      "department": "Anesthesiology / Critical Care",
-      "qualifications": "MBBS; DA; DNB (Anesthesiology)",
-      "experience": null,
-      "designation": null,
-      "trainingAndInstitutions": null,
-      "expertise": "Anesthesia and critical care procedures (document describes an experienced anesthesiologist team)",
-      "conditionsAndProcedures": "Anesthesia and critical care procedures (team-level wording; no individual procedure list)",
-      "otherNotes": "MBBS; DNB (Anesthesiology)",
-      "imageStatus": "available"
+      "id": "dr-kaustubh-m-gokhale",
+      "name": "Dr. Kaustubh M. Gokhale",
+      "image": "/images/doctors-profile/dr-kaustubh-m-gokhale.jpg",
+      "department": "General Medicine",
+      "qualifications": "MBBS; MD (Internal Medicine)",
+      "experience": "More than 25 years in Medicine",
+      "designation": "Private practice at Siddhi Hospital, Nashik",
+      "trainingAndInstitutions": "MBBS (1994); MD Medicine (2000), MGIMS, Sevagram, Wardha; training in Neurology at NIMS Hyderabad (2000); Evidence-Based Medicine teaching training, Oxford (2004)",
+      "expertise": "Bedside medical practice; teaching clinical medicine; doctor-patient relationship and communication; evidence-based medicine",
+      "conditionsAndProcedures": "Paralysis/stroke; heart attack; urinary infections; epilepsy; diarrhoea; gastroenteritis; fever; typhoid/malaria/dengue; jaundice/hepatitis; hypertension; diabetes; chronic headache/migraine; chronic abdominal pain; asthma/COPD/pneumonia/TB/ILD/lung cancer/allergy/pleural effusion/chest trauma/pneumothorax/chronic cough",
+      "otherNotes": "Publications: Hypothyroidism presenting as Sleep Apnoea Hypoapnoea Syndrome(May, 2002), Mind, Heart and Medicine Issues in Medical Ethics Vol XI, No 4 (October-December 2003), Mycobacterium Tuberculosis Infection in Health Care Workers In rural India (June 8, 2005)",
+      "imageStatus": "available",
+      "displayPriority": 7
     },
     {
       "id": "dr-amit-sharad-kele",
@@ -107,7 +128,8 @@
         "Video presentation on Endoscopic Management of Metallophagia at MASICON, Mumbai."
       ],
       "otherNotes": "Registration with National Board of Examinations; registration number 3847.",
-      "imageStatus": "available"
+      "imageStatus": "available",
+      "displayPriority": 8
     },
     {
       "id": "dr-anuj-vilas-nehete",
@@ -121,7 +143,8 @@
       "expertise": "Neurology; seizures/epilepsy; stroke; headache/migraine; tremors; brain haemorrhage; brain tumour; EEG; NCV study",
       "conditionsAndProcedures": "Paralysis/stroke; convulsion/epilepsy; chronic headache; migraine; unconsciousness; tremors (source text appears as 'Flaps / Tremors'); brain haemorrhage; brain tumour; EEG; NCV study",
       "otherNotes": "Publications, platform/poster/paper presentations and quiz prizes are listed.",
-      "imageStatus": "available"
+      "imageStatus": "available",
+      "displayPriority": 9
     },
     {
       "id": "dr-chetan-arun-patil",
@@ -135,7 +158,8 @@
       "expertise": "Anesthesia and critical care procedures (document describes an experienced anesthesiologist team)",
       "conditionsAndProcedures": "Anesthesia and critical care procedures (team-level wording; no individual procedure list)",
       "otherNotes": "MBBS; DNB (Anesthesiology); BA LLB; LLM.",
-      "imageStatus": "available"
+      "imageStatus": "available",
+      "displayPriority": 10
     },
     {
       "id": "dr-mukesh-arun-dhande",
@@ -155,21 +179,8 @@
       ],
       "conditionsAndProcedures": "Brain haemorrhage; brain surgery; accidental brain injuries; skull fracture; brain tumour; endoscopic neurosurgery; minimally invasive spine surgery; spine injuries/fractures; spinal canal stenosis (source appears misspelled); spinal stenosis/compression; sciatica/leg pain",
       "otherNotes": "Publications: Research papers and presentations on appendicitis, pineal region tumours and pituitary apoplexy.",
-      "imageStatus": "available"
-    },
-    {
-      "id": "dr-kaustubh-m-gokhale",
-      "name": "Dr. Kaustubh M. Gokhale",
-      "image": "/images/doctors-profile/dr-kaustubh-m-gokhale.jpg",
-      "department": "General Medicine",
-      "qualifications": "MBBS; MD (Internal Medicine)",
-      "experience": "More than 25 years in Medicine",
-      "designation": "Private practice at Siddhi Hospital, Nashik",
-      "trainingAndInstitutions": "MBBS (1994); MD Medicine (2000), MGIMS, Sevagram, Wardha; training in Neurology at NIMS Hyderabad (2000); Evidence-Based Medicine teaching training, Oxford (2004)",
-      "expertise": "Bedside medical practice; teaching clinical medicine; doctor-patient relationship and communication; evidence-based medicine",
-      "conditionsAndProcedures": "Paralysis/stroke; heart attack; urinary infections; epilepsy; diarrhoea; gastroenteritis; fever; typhoid/malaria/dengue; jaundice/hepatitis; hypertension; diabetes; chronic headache/migraine; chronic abdominal pain; asthma/COPD/pneumonia/TB/ILD/lung cancer/allergy/pleural effusion/chest trauma/pneumothorax/chronic cough",
-      "otherNotes": "Publications: Hypothyroidism presenting as Sleep Apnoea Hypoapnoea Syndrome(May, 2002), Mind, Heart and Medicine Issues in Medical Ethics Vol XI, No 4 (October-December 2003), Mycobacterium Tuberculosis Infection in Health Care Workers In rural India (June 8, 2005)",
-      "imageStatus": "available"
+      "imageStatus": "available",
+      "displayPriority": 11
     },
     {
       "id": "dr-kaustubh-suryakant-mahamine",
@@ -183,7 +194,8 @@
       "expertise": "Cardiology; interventional skills; angiography; angioplasty; 2D ECHO; stress test; 24-hour NIBP monitoring",
       "conditionsAndProcedures": "Heart attack; chest pain; hypertension; cardiac failure; palpitations; fast heart rate; angiography; angioplasty; 2D ECHO; stress test; 24-hour NIBP monitoring",
       "otherNotes": "Work history includes Senior Resident, Lok Nayak Hospital; Intensivist, Shushrusha Hospital; Associate Consultant at P.D. Hinduja Hospital and NDMVPS Medical College. Publications/book chapters listed.",
-      "imageStatus": "available"
+      "imageStatus": "available",
+      "displayPriority": 12
     },
     {
       "id": "dr-lalit-derle",
@@ -197,7 +209,8 @@
       "expertise": "Plastic, reconstructive and cosmetic surgery; hand and microvascular surgery;  AV fistula construction for dialysis, Diabetic foot management, burn reconstruction and contracture release; body contouring; scar revision; facial aesthetic procedures; advanced wound management, Non healing wounds.",
       "conditionsAndProcedures": "Liposuction and body contouring; abdominoplasty (tummy tuck); breast augmentation, reduction and lift; gynecomastia correction; rhinoplasty; scar revision; post-burn reconstruction; hand trauma, tendon repair and replantation; skin grafting and flap surgery; diabetic foot and chronic wound care",
       "otherNotes": null,
-      "imageStatus": "placeholder"
+      "imageStatus": "available",
+      "displayPriority": 13
     },
     {
       "id": "dr-nagesh-aghor",
@@ -211,7 +224,8 @@
       "expertise": "Dialysis; clinical nephrology; renal transplantation",
       "conditionsAndProcedures": "Kidney disease; acute kidney injury management; hemodialysis; peritoneal dialysis; percutaneous kidney biopsy; glomerular diseases; urinary tract infections; kidney stones; hypertension management; kidney transplantation",
       "otherNotes": "Previous consultant roles at Lokmanya Care Hospital (2008–2009), Wockhardt Hospital Nashik (2009–2018), Ashoka Medicover Hospital (2018–May 2022). Over 2 lakh hemodialysis sessions under his supervision and 75 kidney transplants under his care.",
-      "imageStatus": "available"
+      "imageStatus": "available",
+      "displayPriority": 14
     },
     {
       "id": "dr-nilesh-shelar",
@@ -232,21 +246,8 @@
         "Post-operative Rehabilitation and Mobility Restoration"
       ],
       "otherNotes": "Special interest in the management of orthopaedic trauma, fractures, and joint replacement surgery.",
-      "imageStatus": "placeholder"
-    },
-    {
-      "id": "dr-nitin-ghaisas",
-      "name": "Dr. Nitin Ghaisas",
-      "image": "/images/doctors-profile/dr-nitin-ghaisas.jpg",
-      "department": "Cardiology",
-      "qualifications": "MBBS; MD (Medicine); MRCP (Royal College of Physicians in Ireland); MSc Diagnostic and Interventional Cardiology (Trinity College, Dublin); Specialist Registration in Cardiology (Irish Medical Council)",
-      "experience": "More than 20 years practicing in Nashik",
-      "designation": "Cardiology consultant",
-      "trainingAndInstitutions": "MBBS and MD Medicine, B.J. Medical College / Sassoon Hospitals, Pune; General Medicine and MRCP training in Ireland; cardiology training at St. James' Hospital and Adelaide and Meath Hospitals, Dublin",
-      "expertise": "Clinical, non-invasive and interventional cardiology; cardiac research; EECP therapy for heart failure and angina; cardiac and diabetic patient OPD/IPD care",
-      "conditionsAndProcedures": "ECG; echocardiography; treadmill stress testing; Holter monitoring; ambulatory BP monitoring; non-invasive therapy for angina and heart failure; external counter pulsation (ECP)",
-      "otherNotes": "Cardiology OPD Monday to Saturday except Thursday.",
-      "imageStatus": "available"
+      "imageStatus": "available",
+      "displayPriority": 15
     },
     {
       "id": "dr-nitin-pingale",
@@ -271,7 +272,8 @@
       ],
       "conditionsAndProcedures": "Kidney/ureteric/bladder stones; urinary obstruction; prostate diseases and cancers; urinary bladder cancer/tumours; urinary infections; male infertility; laser surgery",
       "otherNotes": null,
-      "imageStatus": "available"
+      "imageStatus": "available",
+      "displayPriority": 16
     },
     {
       "id": "dr-rhishikesh-kashinath-gangurde",
@@ -285,7 +287,8 @@
       "expertise": "Medicine; intensive care; consultant physician practice",
       "conditionsAndProcedures": "Paralysis/stroke; heart attack; urinary infections; epilepsy; diarrhoea; gastroenteritis; typhoid/malaria/dengue; jaundice/hepatitis; hypertension; diabetes; chronic headache/migraine; chronic abdominal pain; asthma/COPD/pneumonia/TB/ILD/lung cancer/allergy/pleural effusion/chest trauma/pneumothorax/chronic cough",
       "otherNotes": null,
-      "imageStatus": "placeholder"
+      "imageStatus": "available",
+      "displayPriority": 17
     },
     {
       "id": "dr-shabbir-aboojiwala",
@@ -299,7 +302,8 @@
       "expertise": "Micro-ear surgery; advanced endoscopic nose/sinus surgery; head and neck surgery",
       "conditionsAndProcedures": "Micro-ear surgeries; CSOM; stapes/otosclerosis; tympanoplasty; mastoidectomy; grommet; ear reconstruction; CSF otorrhea/rhinorrhea; DNS; epistaxis; FESS; endoscopic DCR; endoscopic skull-base surgery; tonsil/adenoid surgery; microlaryngeal surgery; thyroid surgery; parotid surgery; neck tumours",
       "otherNotes": "Source contains multiple spelling/terminology errors in procedure names; clinical wording should be confirmed before publication.",
-      "imageStatus": "available"
+      "imageStatus": "available",
+      "displayPriority": 18
     },
     {
       "id": "dr-sudarshan-patil",
@@ -320,7 +324,8 @@
       ],
       "conditionsAndProcedures": null,
       "otherNotes": "",
-      "imageStatus": "placeholder"
+      "imageStatus": "available",
+      "displayPriority": 19
     },
     {
       "id": "dr-mehul-sarkar",
@@ -339,7 +344,23 @@
       ],
       "conditionsAndProcedures": "",
       "otherNotes": "",
-      "imageStatus": "placeholder"
+      "imageStatus": "available",
+      "displayPriority": 20
+    },
+    {
+      "id": "dr-rahul-bhamare",
+      "name": "Dr. Rahul Gangadhar Bhamre",
+      "image": "/images/doctors-profile/dr-rahul-bhamare.jpg",
+      "department": "Anesthesiology / Critical Care",
+      "qualifications": "MBBS; DA; DNB (Anesthesiology)",
+      "experience": null,
+      "designation": null,
+      "trainingAndInstitutions": null,
+      "expertise": "Anesthesia and critical care procedures (document describes an experienced anesthesiologist team)",
+      "conditionsAndProcedures": "Anesthesia and critical care procedures (team-level wording; no individual procedure list)",
+      "otherNotes": "MBBS; DNB (Anesthesiology)",
+      "imageStatus": "available",
+      "displayPriority": 21
     }
   ]
 }
