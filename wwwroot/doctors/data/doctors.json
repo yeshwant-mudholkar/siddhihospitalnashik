@@ -14,7 +14,7 @@
       "trainingAndInstitutions": "Medical schooling at B.J. Medical College, Pune; MD completed in 1981",
       "expertise": "Respiratory medicine; pulmonary function testing; bronchoscopy; sleep study; non-invasive ventilators; clinical research in asthma and COPD",
       "conditionsAndProcedures": "Asthma; COPD; pneumonia; TB; ILD; lung cancer; allergy; pleural effusion; chest trauma; pneumothorax; chronic cough",
-      "otherNotes": "Source describes him as a leading chest physician and mentions board membership of medical associations.",
+      "otherNotes": "",
       "imageStatus": "available",
       "displayPriority": 1
     },
@@ -29,7 +29,7 @@
       "trainingAndInstitutions": "Interventional Pulmonology training, Singapore General Hospital (2019)",
       "expertise": "Interventional pulmonology; bronchoscopy; thoracoscopy; sleep study; EBUS; medical thoracoscopy",
       "conditionsAndProcedures": "Asthma; COPD; pneumonia; TB; ILD; lung cancer; allergy; pleural effusion; chest trauma; pneumothorax; chronic cough",
-      "otherNotes": "Internship at Navi Mumbai Municipal Hospital (2009). Source states he is the only pulmonologist doing EBUS and medical thoracoscopy in North Maharashtra;",
+      "otherNotes": "Internship at Navi Mumbai Municipal Hospital (2009).",
       "imageStatus": "available",
       "displayPriority": 2
     },
@@ -184,7 +184,7 @@
       "trainingAndInstitutions": "MBBS, Al-Amin Medical College, Bijapur; DNB, Sanjivan Medical Foundation, Miraj; DORL, Mumbai",
       "expertise": "Micro-ear surgery; advanced endoscopic nose/sinus surgery; head and neck surgery",
       "conditionsAndProcedures": "Micro-ear surgeries; CSOM; stapes/otosclerosis; tympanoplasty; mastoidectomy; grommet; ear reconstruction; CSF otorrhea/rhinorrhea; DNS; epistaxis; FESS; endoscopic DCR; endoscopic skull-base surgery; tonsil/adenoid surgery; microlaryngeal surgery; thyroid surgery; parotid surgery; neck tumours",
-      "otherNotes": "Source contains multiple spelling/terminology errors in procedure names; clinical wording should be confirmed before publication.",
+      "otherNotes": "",
       "imageStatus": "available",
       "displayPriority": 11
     },
@@ -198,7 +198,7 @@
       "designation": "Consultant",
       "trainingAndInstitutions": "DM Neurology, JSS Medical College & Hospital, Mysuru (2019); DNB Medicine, BM Hospital, Mysuru (2015); MBBS, MIMER Medical College, Talegaon (2010); NIMHANS postings for 3 months",
       "expertise": "Neurology; seizures/epilepsy; stroke; headache/migraine; tremors; brain haemorrhage; brain tumour; EEG; NCV study",
-      "conditionsAndProcedures": "Paralysis/stroke; convulsion/epilepsy; chronic headache; migraine; unconsciousness; tremors (source text appears as 'Flaps / Tremors'); brain haemorrhage; brain tumour; EEG; NCV study",
+      "conditionsAndProcedures": "Paralysis/stroke; convulsion/epilepsy; chronic headache; migraine; unconsciousness; Flaps / Tremors; brain haemorrhage; brain tumour; EEG; NCV study",
       "otherNotes": "Publications, platform/poster/paper presentations and quiz prizes are listed.",
       "imageStatus": "available",
       "displayPriority": 12
@@ -219,7 +219,7 @@
         "Neuro-oncology",
         "Endoscopic Neurosurgery"
       ],
-      "conditionsAndProcedures": "Brain haemorrhage; brain surgery; accidental brain injuries; skull fracture; brain tumour; endoscopic neurosurgery; minimally invasive spine surgery; spine injuries/fractures; spinal canal stenosis (source appears misspelled); spinal stenosis/compression; sciatica/leg pain",
+      "conditionsAndProcedures": "Brain haemorrhage; brain surgery; accidental brain injuries; skull fracture; brain tumour; endoscopic neurosurgery; minimally invasive spine surgery; spine injuries/fractures; spinal stenosis/compression; sciatica/leg pain",
       "otherNotes": "Publications: Research papers and presentations on appendicitis, pineal region tumours and pituitary apoplexy.",
       "imageStatus": "available",
       "displayPriority": 13
