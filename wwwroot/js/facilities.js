@@ -30,6 +30,29 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
             "id": 1,
+            "title": "EECP (Enhanced External Counterpulsation) - Cardiac Care",
+            "description": "Enhanced External Counterpulsation (EECP) is a non-invasive, FDA-approved treatment used mainly for patients suffering from chronic stable angina and certain cardiovascular conditions.",
+            "thumbnail": "/images/facilities/eecp/eecp-machine-overview.jpg",
+            "images": [
+                "/images/facilitieseecp/eecp-machine-overview.jpg"
+            ],
+            "details": [
+                "Importance of EECP",
+                "--------------------------",
+                "Improves Blood Circulation: Enhances blood flow to the heart muscle.",
+                "Reduces Chest Pain: Helps reduce the frequency and severity of angina (chest pain)",
+                "Non-Invasive Treatment: Does not require surgery, injections, or catheterization.",
+                "Improves Heart Function: Helps improve the efficiency of the cardiovascular system.",
+                "Reduces Heart Workload: Decreases the workload of the heart by improving blood circulation.",
+                "Promotes Collateral Circulation: May encourage the development of alternative small blood vessels around blocked coronary arteries.",
+                "Improves Exercise Capacity: Helps patients perform daily activities with less discomfort.",
+                "Enhances Quality of Life: May improve physical activity, energy levels, and overall well-being.",
+                "Useful for Selected Cardiac Patients: Can be considered for patients with chronic stable angina who have persistent symptoms despite optimal medical therapy.",
+                "No Hospitalization Usually Required: EECP is generally performed as an outpatient treatment.",
+                "--------------------------"]
+        }
+        {
+            "id": 2,
             "title": "Operation Theatres",
             "description": "Major and minor operation theatre facilities and equipment.",
             "thumbnail": "/images/facilities/operation-theatre/operation-theatre-room-01.webp",
@@ -59,7 +82,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ]
         },
         {
-            "id": 2,
+            "id": 3,
             "title": "Clinical Rooms",
             "description": "Room categories and inpatient accommodation facilities.",
             "thumbnail": "/images/facilities/clinical-room/clinical-treatment-room.webp",
@@ -78,7 +101,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ]
         },
         {
-            "id": 3,
+            "id": 4,
             "title": "Diagnostic & Extra Facilities",
             "description": "Diagnostic equipment, investigations and supporting services.",
             "thumbnail": "/images/facilities/diagnostic/diagnostic-room-equipment.webp",
@@ -108,7 +131,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ]
         },
         {
-            "id": 4,
+            "id": 5,
             "title": "Interventional Pulmonology",
             "description": "Specialised pulmonary procedures and respiratory investigations.",
             "thumbnail": "/images/facilities/diagnostic/pulmonary-function-test-room.webp",
@@ -127,7 +150,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ]
         },
         {
-            "id": 5,
+            "id": 6,
             "title": "Pathology",
             "description": "Pathology laboratory and testing facilities.",
             "thumbnail": "/images/facilities/pathology/laboratory-work-area.webp",
@@ -142,7 +165,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ]
         },
         {
-            "id": 6,
+            "id": 7,
             "title": "Other Procedures",
             "description": "Endoscopic and minimally invasive procedures.",
             "thumbnail": "/images/facilities/clinical-room/clinical-equipment-room.webp",
@@ -159,7 +182,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ]
         },
         {
-            "id": 7,
+            "id": 8,
             "title": "Emergency & Supporting Infrastructure",
             "description": "Emergency services and essential hospital infrastructure.",
             "thumbnail": "/images/facilities/icu/icu-room-corridor.webp",
@@ -177,7 +200,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ]
         },
         {
-            "id": 8,
+            "id": 9,
             "title": "Dialysis",
             "description": "Dialysis facilities and equipment.",
             "thumbnail": "/images/facilities/dialysis/dialysis-room-patient.webp",
@@ -187,7 +210,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "details": ""
         },
         {
-            "id": 9,
+            "id": 10,
             "title": "Clinical Research",
             "description": "Clinical research facilities and workspace.",
             "thumbnail": "/images/facilities/research/clinical-research-workspace.webp",
@@ -196,29 +219,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ],
             "details": ""
         },
-        {
-            "id": 10,
-            "title": "EECP (Enhanced External Counterpulsation) - Cardiac Care",
-            "description": "Enhanced External Counterpulsation (EECP) is a non-invasive, FDA-approved treatment used mainly for patients suffering from chronic stable angina and certain cardiovascular conditions.",
-            "thumbnail": "/images/facilities/eecp/eecp-machine-overview.jpg",
-            "images": [
-                "/images/facilitieseecp/eecp-machine-overview.jpg"
-            ],
-            "details": [
-                "Importance of EECP",
-                "--------------------------",
-                "Improves Blood Circulation: Enhances blood flow to the heart muscle.",
-                "Reduces Chest Pain: Helps reduce the frequency and severity of angina (chest pain)",
-                "Non-Invasive Treatment: Does not require surgery, injections, or catheterization.",
-                "Improves Heart Function: Helps improve the efficiency of the cardiovascular system.",
-                "Reduces Heart Workload: Decreases the workload of the heart by improving blood circulation.",
-                "Promotes Collateral Circulation: May encourage the development of alternative small blood vessels around blocked coronary arteries.",
-                "Improves Exercise Capacity: Helps patients perform daily activities with less discomfort.",
-                "Enhances Quality of Life: May improve physical activity, energy levels, and overall well-being.",
-                "Useful for Selected Cardiac Patients: Can be considered for patients with chronic stable angina who have persistent symptoms despite optimal medical therapy.",
-                "No Hospitalization Usually Required: EECP is generally performed as an outpatient treatment.",
-                "--------------------------"]
-        }];
+    ];
 
     const grid = document.getElementById("facilityCards");
     const modal = document.getElementById("facilityModal");
