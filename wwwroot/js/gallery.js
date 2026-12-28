@@ -35,7 +35,7 @@
                 "ABG, I-STAT Point of Care",
                 "Pacemaker",
                 "Positive Ventilation"
-            ], showDetailsPane: 1, showDetailsSection: 1
+            ], showDetailsPane: 1, showDetailsSection: 0
         },
         {
             group: "facilities", folder: "operation-theatre", title: "Operation Theatres", description: "", "details": [
@@ -56,7 +56,7 @@
                 "Anaesthesia Pendant",
                 "Automatic Hydraulic Operation Table",
                 "GE Anaesthesia Work Station"
-            ], showDetailsPane: 1, showDetailsSection: 1
+            ], showDetailsPane: 1, showDetailsSection: 0
         },
         {
             group: "facilities",
@@ -203,7 +203,7 @@
                 "General",
                 "----",
                 "All rooms have a Central Oxygen System"
-            ], showDetailsPane: 1, showDetailsSection: 1
+            ], showDetailsPane: 1, showDetailsSection: 0
         },
         {
             group: "facilities", folder: "diagnostic",
@@ -224,7 +224,7 @@
                 "24-Hour Pathology",
                 "24-Hour Pharmacy",
                 "Patient Stretcher Lift"
-            ], showDetailsPane: 1, showDetailsSection: 1
+            ], showDetailsPane: 1, showDetailsSection: 0
         },
         {
             group: "facilities", folder: "diagnostic", title: "Interventional Pulmonology", description: "", "details": [
@@ -235,12 +235,12 @@
                 "Thoracoscopy",
                 "Sleep Study",
                 "6 Minute Walk Test"
-            ], showDetailsPane: 1, showDetailsSection: 1
+            ], showDetailsPane: 1, showDetailsSection: 0
         }, {
             group: "facilities", folder: "pathology", title: "Pathology", description: "", "details": [
                 "Pathology laboratory and work areas",
                 "Diagnostic laboratory testing"
-            ], showDetailsPane: 1, showDetailsSection: 1
+            ], showDetailsPane: 1, showDetailsSection: 0
         }, {
             group: "facilities", folder: "clinical-room", title: "Other Procedures", description: "", "details": [
                 "Gastroscopy",
@@ -248,7 +248,7 @@
                 "Cystoscopy",
                 "Laparoscopy",
                 "Thoracoscopy"
-            ], showDetailsPane: 1, showDetailsSection: 1
+            ], showDetailsPane: 1, showDetailsSection: 0
         },
         {
             group: "facilities", folder: "icu", title: "Emergency & Supporting Infrastructure", description: "", "details": [
@@ -258,7 +258,7 @@
                 "24-Hour Pharmacy",
                 "Patient Stretcher Lift",
                 "Trained and Patient-Friendly Staff"
-            ], showDetailsPane: 1, showDetailsSection: 1
+            ], showDetailsPane: 1, showDetailsSection: 0
         },
         { group: "facilities", folder: "dialysis", title: "Dialysis", description: "", "details": "", showDetailsPane: 1 },
         {
@@ -266,7 +266,7 @@
             folder: "research",
             title: "Clinical Research",
             description: "", "details": "",
-            showDetailsPane: 1, showDetailsSection: 1
+            showDetailsPane: 1, showDetailsSection: 0
         },
     ];
 
