@@ -70,74 +70,11 @@
             ], showDetailsPane: 1, showDetailsSection: 1
         },
         {
-            group: "facilities", folder: "diagnostic",
-            title: "Diagnostic & Extra Facilities", description: "", "details": [
-                "Spirometry / Pulmonary Function Test",
-                "Oscillometry – Pending Hospital Confirmation",
-                "Digital X-ray",
-                "Sonography",
-                "2D Echo",
-                "Stress Test",
-                "Pulmonary Function Test (PFT)",
-                "FENO",
-                "Diffusion Study (DLCO)",
-                "ABG",
-                "----",
-                "Sleep Study",
-                "6 Minute Walk Test",
-                "24-Hour Pathology",
-                "24-Hour Pharmacy",
-                "Patient Stretcher Lift"
-            ], showDetailsPane: 1, showDetailsSection: 1
-        },
-        {
-            group: "facilities", folder: "diagnostic", title: "Interventional Pulmonology", description: "", "details": [
-                "Video Bronchoscopy",
-                "Rigid Bronchoscopy",
-                "EBUS – Radial and Curvilinear",
-                "Cryo Biopsy – Pending Hospital Confirmation",
-                "Thoracoscopy",
-                "Sleep Study",
-                "6 Minute Walk Test"
-            ], showDetailsPane: 1, showDetailsSection: 1
-        }, {
-            group: "facilities", folder: "pathology", title: "Pathology", description: "", "details": [
-                "Pathology laboratory and work areas",
-                "Diagnostic laboratory testing"
-            ], showDetailsPane: 1, showDetailsSection: 1
-        }, {
-            group: "facilities", folder: "clinical-room", title: "Other Procedures", description: "", "details": [
-                "Gastroscopy",
-                "Colonoscopy",
-                "Cystoscopy",
-                "Laparoscopy",
-                "Thoracoscopy"
-            ], showDetailsPane: 1, showDetailsSection: 1
-        },
-        {
-            group: "facilities", folder: "icu", title: "Emergency & Supporting Infrastructure", description: "", "details": [
-                "24-Hour Emergency Service",
-                "24-Hour Generator Backup",
-                "24-Hour Pathology",
-                "24-Hour Pharmacy",
-                "Patient Stretcher Lift",
-                "Trained and Patient-Friendly Staff"
-            ], showDetailsPane: 1, showDetailsSection: 1
-        },
-        { group: "facilities", folder: "dialysis", title: "Dialysis", description: "", "details": "", showDetailsPane: 1 },
-        {
-            group: "facilities",
-            folder: "research",
-            title: "Clinical Research",
-            description: "", "details": "",
-            showDetailsPane: 1, showDetailsSection: 1
-        },
-        {
             group: "facilities",
             folder: "eecp",
             title: "EECP (Enhanced External Counterpulsation) - Cardiac Care",
             description: "Advanced Non-Invasive Cardiac Therapy",
-            details:"",
+            details: "",
             detailsHtml: `
                 <div class="eecp-content">
                     <section class="eecp-section eecp-contributor">
@@ -267,6 +204,69 @@
             `,
             showDetailsPane: 1,
             showDetailsSection: 1
+        },
+        {
+            group: "facilities", folder: "diagnostic",
+            title: "Diagnostic & Extra Facilities", description: "", "details": [
+                "Spirometry / Pulmonary Function Test",
+                "Oscillometry – Pending Hospital Confirmation",
+                "Digital X-ray",
+                "Sonography",
+                "2D Echo",
+                "Stress Test",
+                "Pulmonary Function Test (PFT)",
+                "FENO",
+                "Diffusion Study (DLCO)",
+                "ABG",
+                "----",
+                "Sleep Study",
+                "6 Minute Walk Test",
+                "24-Hour Pathology",
+                "24-Hour Pharmacy",
+                "Patient Stretcher Lift"
+            ], showDetailsPane: 1, showDetailsSection: 1
+        },
+        {
+            group: "facilities", folder: "diagnostic", title: "Interventional Pulmonology", description: "", "details": [
+                "Video Bronchoscopy",
+                "Rigid Bronchoscopy",
+                "EBUS – Radial and Curvilinear",
+                "Cryo Biopsy – Pending Hospital Confirmation",
+                "Thoracoscopy",
+                "Sleep Study",
+                "6 Minute Walk Test"
+            ], showDetailsPane: 1, showDetailsSection: 1
+        }, {
+            group: "facilities", folder: "pathology", title: "Pathology", description: "", "details": [
+                "Pathology laboratory and work areas",
+                "Diagnostic laboratory testing"
+            ], showDetailsPane: 1, showDetailsSection: 1
+        }, {
+            group: "facilities", folder: "clinical-room", title: "Other Procedures", description: "", "details": [
+                "Gastroscopy",
+                "Colonoscopy",
+                "Cystoscopy",
+                "Laparoscopy",
+                "Thoracoscopy"
+            ], showDetailsPane: 1, showDetailsSection: 1
+        },
+        {
+            group: "facilities", folder: "icu", title: "Emergency & Supporting Infrastructure", description: "", "details": [
+                "24-Hour Emergency Service",
+                "24-Hour Generator Backup",
+                "24-Hour Pathology",
+                "24-Hour Pharmacy",
+                "Patient Stretcher Lift",
+                "Trained and Patient-Friendly Staff"
+            ], showDetailsPane: 1, showDetailsSection: 1
+        },
+        { group: "facilities", folder: "dialysis", title: "Dialysis", description: "", "details": "", showDetailsPane: 1 },
+        {
+            group: "facilities",
+            folder: "research",
+            title: "Clinical Research",
+            description: "", "details": "",
+            showDetailsPane: 1, showDetailsSection: 1
         },
     ];
 
