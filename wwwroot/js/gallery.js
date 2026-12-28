@@ -59,17 +59,6 @@
             ], showDetailsPane: 1, showDetailsSection: 1
         },
         {
-            group: "facilities", folder: "clinical-room", title: "Clinical Rooms", description: "", "details": [
-                "Super Deluxe",
-                "Deluxe",
-                "Special",
-                "Semi-Special",
-                "General",
-                "----",
-                "All rooms have a Central Oxygen System"
-            ], showDetailsPane: 1, showDetailsSection: 1
-        },
-        {
             group: "facilities",
             folder: "eecp",
             title: "EECP (Enhanced External Counterpulsation) - Cardiac Care",
@@ -204,6 +193,17 @@
             `,
             showDetailsPane: 1,
             showDetailsSection: 1
+        },
+        {
+            group: "facilities", folder: "clinical-room", title: "Clinical Rooms", description: "", "details": [
+                "Super Deluxe",
+                "Deluxe",
+                "Special",
+                "Semi-Special",
+                "General",
+                "----",
+                "All rooms have a Central Oxygen System"
+            ], showDetailsPane: 1, showDetailsSection: 1
         },
         {
             group: "facilities", folder: "diagnostic",
