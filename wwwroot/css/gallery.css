@@ -940,3 +940,104 @@ body.shared-viewer-open {
         height: 66px;
     }
 }
+
+
+
+/* Attractive EECP section divider */
+
+.facility-custom-details .eecp-section {
+    position: relative;
+    padding: 10px 0;
+    border-bottom: none;
+}
+
+    .facility-custom-details .eecp-section:not(:last-child)::after {
+        content: "";
+        display: block;
+        width: 100%;
+        height: 2px;
+        margin-top: 10px;
+        background: linear-gradient( 90deg, #147c72 0%, #9bd5ca 45%, #e8eff1 100% );
+        border-radius: 10px;
+    }
+
+/* ==========================================
+   FULL-WIDTH FACILITY DETAILS
+   Used only when showDetailsSection = 1
+   ========================================== */
+
+.facility-details-below-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 25px;
+    width: 100%;
+}
+
+    .facility-details-below-layout .facility-gallery-photos {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .facility-details-below-layout .facility-gallery-main-photo {
+        width: 100%;
+    }
+
+        .facility-details-below-layout .facility-gallery-main-photo img {
+            width: 100%;
+            height: 650px;
+            object-fit: contain;
+            background: #f1f5f7;
+        }
+
+    .facility-details-below-layout .facility-gallery-details {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 30px;
+    }
+
+@media (max-width: 768px) {
+    .facility-details-below-layout .facility-gallery-main-photo img {
+        height: 350px;
+    }
+
+    .facility-details-below-layout .facility-gallery-details {
+        padding: 20px;
+    }
+
+}
+
+.facility-details-below-layout .facility-gallery-photos {
+    position: relative;
+}
+
+.eecp-details-button {
+    position: absolute;
+    top: 10%;
+    left: 15%;
+    transform: translateX(-50%);
+    z-index: 5;
+    padding: 14px 28px;
+    background: rgba(0, 105, 95, 0.95);
+    color: #fff;
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    white-space: nowrap;
+}
+
+    .eecp-details-button:hover {
+        background: #00574f;
+    }
+
+@media (max-width: 768px) {
+    .eecp-details-button {
+        bottom: 15px;
+        padding: 11px 18px;
+        font-size: 14px;
+    }
+}
+

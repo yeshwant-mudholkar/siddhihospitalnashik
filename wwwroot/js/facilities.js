@@ -123,7 +123,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Cryo Biopsy – Pending Hospital Confirmation",
                 "Thoracoscopy",
                 "Sleep Study",
-                "6 Minute Walk Test"            
+                "6 Minute Walk Test"
             ]
         },
         {
@@ -173,7 +173,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "24-Hour Pathology",
                 "24-Hour Pharmacy",
                 "Patient Stretcher Lift",
-                "Trained and Patient-Friendly Staff"            
+                "Trained and Patient-Friendly Staff"
             ]
         },
         {
@@ -195,8 +195,31 @@ document.addEventListener("DOMContentLoaded", () => {
                 "/images/facilities/research/clinical-research-workspace.webp"
             ],
             "details": ""
-        }
-    ];
+        },
+        {
+            "id": 10,
+            "title": "EECP (Enhanced External Counterpulsation) - Cardiac Care",
+            "description": "Enhanced External Counterpulsation (EECP) is a non-invasive, FDA-approved treatment used mainly for patients suffering from chronic stable angina and certain cardiovascular conditions.",
+            "thumbnail": "/images/facilities/eecp/eecp-machine-overview.jpg",
+            "images": [
+                "/images/facilitieseecp/eecp-machine-overview.jpg"
+            ],
+            "details": [
+                "Importance of EECP",
+                "--------------------------",
+                "Improves Blood Circulation: Enhances blood flow to the heart muscle.",
+                "Reduces Chest Pain: Helps reduce the frequency and severity of angina (chest pain)",
+                "Non-Invasive Treatment: Does not require surgery, injections, or catheterization.",
+                "Improves Heart Function: Helps improve the efficiency of the cardiovascular system.",
+                "Reduces Heart Workload: Decreases the workload of the heart by improving blood circulation.",
+                "Promotes Collateral Circulation: May encourage the development of alternative small blood vessels around blocked coronary arteries.",
+                "Improves Exercise Capacity: Helps patients perform daily activities with less discomfort.",
+                "Enhances Quality of Life: May improve physical activity, energy levels, and overall well-being.",
+                "Useful for Selected Cardiac Patients: Can be considered for patients with chronic stable angina who have persistent symptoms despite optimal medical therapy.",
+                "No Hospitalization Usually Required: EECP is generally performed as an outpatient treatment.",
+                "--------------------------"]
+        }];
+
     const grid = document.getElementById("facilityCards");
     const modal = document.getElementById("facilityModal");
     const title = document.getElementById("facilityTitle");

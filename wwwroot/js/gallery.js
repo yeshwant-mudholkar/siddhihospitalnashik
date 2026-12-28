@@ -13,13 +13,13 @@
         document.body.dataset.galleryGroup || "hospital";
 
     const CATEGORY_CONFIG = [
-        { group: "hospital", folder: "exterior", title: "Hospital Exterior", description: "A look at Siddhi Hospital and its surroundings.", details: "", showDetailsPane: 0 },
-        { group: "hospital", folder: "reception", title: "Reception and Waiting Areas", description: "Our reception and visitor waiting spaces.", details: "", showDetailsPane: 0 },
-        { group: "hospital", folder: "interior", title: "Hospital Interiors", description: "Hospital corridors and interior spaces.", details: "", showDetailsPane: 0 },
-        { group: "hospital", folder: "consultation", title: "Consultation Rooms", description: "Consultation spaces within the hospital.", details: "", showDetailsPane: 0 },
-        { group: "hospital", folder: "departments", title: "Departments", description: "Department information and hospital service directories.", details: "", showDetailsPane: 0 },
-        { group: "hospital", folder: "rooms", title: "Hospital Rooms", description: "An overview of the hospital rooms and wards.", details: "", showDetailsPane: 0 },
-        { group: "hospital", folder: "exterior", title: "Hospital Exterior", description: "A look at Siddhi Hospital and its surroundings.", details: "", showDetailsPane: 0 },
+        { group: "hospital", folder: "exterior", title: "Hospital Exterior", description: "A look at Siddhi Hospital and its surroundings.", details: "", showDetailsPane: 0, showDetailsSection: 0, showDetailsSection: 0 },
+        { group: "hospital", folder: "reception", title: "Reception and Waiting Areas", description: "Our reception and visitor waiting spaces.", details: "", showDetailsPane: 0, showDetailsSection: 0 },
+        { group: "hospital", folder: "interior", title: "Hospital Interiors", description: "Hospital corridors and interior spaces.", details: "", showDetailsPane: 0, showDetailsSection: 0 },
+        { group: "hospital", folder: "consultation", title: "Consultation Rooms", description: "Consultation spaces within the hospital.", details: "", showDetailsPane: 0, showDetailsSection: 0 },
+        { group: "hospital", folder: "departments", title: "Departments", description: "Department information and hospital service directories.", details: "", showDetailsPane: 0, showDetailsSection: 0 },
+        { group: "hospital", folder: "rooms", title: "Hospital Rooms", description: "An overview of the hospital rooms and wards.", details: "", showDetailsPane: 0, showDetailsSection: 0 },
+        { group: "hospital", folder: "exterior", title: "Hospital Exterior", description: "A look at Siddhi Hospital and its surroundings.", details: "", showDetailsPane: 0, showDetailsSection: 0 },
 
         {
             group: "facilities", folder: "icu", title: "Intensive Care Unit (ICU)", description: "ICU", "details": [
@@ -35,7 +35,7 @@
                 "ABG, I-STAT Point of Care",
                 "Pacemaker",
                 "Positive Ventilation"
-            ], showDetailsPane: 1
+            ], showDetailsPane: 1, showDetailsSection: 1
         },
         {
             group: "facilities", folder: "operation-theatre", title: "Operation Theatres", description: "", "details": [
@@ -56,7 +56,7 @@
                 "Anaesthesia Pendant",
                 "Automatic Hydraulic Operation Table",
                 "GE Anaesthesia Work Station"
-            ], showDetailsPane: 1
+            ], showDetailsPane: 1, showDetailsSection: 1
         },
         {
             group: "facilities", folder: "clinical-room", title: "Clinical Rooms", description: "", "details": [
@@ -67,10 +67,11 @@
                 "General",
                 "----",
                 "All rooms have a Central Oxygen System"
-            ], showDetailsPane: 1
+            ], showDetailsPane: 1, showDetailsSection: 1
         },
         {
-            group: "facilities", folder: "diagnostic", title: "Diagnostic & Extra Facilities", description: "", "details": [
+            group: "facilities", folder: "diagnostic",
+            title: "Diagnostic & Extra Facilities", description: "", "details": [
                 "Spirometry / Pulmonary Function Test",
                 "Oscillometry – Pending Hospital Confirmation",
                 "Digital X-ray",
@@ -87,8 +88,9 @@
                 "24-Hour Pathology",
                 "24-Hour Pharmacy",
                 "Patient Stretcher Lift"
-            ], showDetailsPane: 1
-        }, {
+            ], showDetailsPane: 1, showDetailsSection: 1
+        },
+        {
             group: "facilities", folder: "diagnostic", title: "Interventional Pulmonology", description: "", "details": [
                 "Video Bronchoscopy",
                 "Rigid Bronchoscopy",
@@ -97,12 +99,12 @@
                 "Thoracoscopy",
                 "Sleep Study",
                 "6 Minute Walk Test"
-            ], showDetailsPane: 1
+            ], showDetailsPane: 1, showDetailsSection: 1
         }, {
             group: "facilities", folder: "pathology", title: "Pathology", description: "", "details": [
                 "Pathology laboratory and work areas",
                 "Diagnostic laboratory testing"
-            ], showDetailsPane: 1
+            ], showDetailsPane: 1, showDetailsSection: 1
         }, {
             group: "facilities", folder: "clinical-room", title: "Other Procedures", description: "", "details": [
                 "Gastroscopy",
@@ -110,7 +112,7 @@
                 "Cystoscopy",
                 "Laparoscopy",
                 "Thoracoscopy"
-            ], showDetailsPane: 1
+            ], showDetailsPane: 1, showDetailsSection: 1
         },
         {
             group: "facilities", folder: "icu", title: "Emergency & Supporting Infrastructure", description: "", "details": [
@@ -120,10 +122,152 @@
                 "24-Hour Pharmacy",
                 "Patient Stretcher Lift",
                 "Trained and Patient-Friendly Staff"
-            ], showDetailsPane: 1
+            ], showDetailsPane: 1, showDetailsSection: 1
         },
         { group: "facilities", folder: "dialysis", title: "Dialysis", description: "", "details": "", showDetailsPane: 1 },
-        { group: "facilities", folder: "research", title: "Clinical Research", description: "", "details": "", showDetailsPane: 1 },
+        {
+            group: "facilities",
+            folder: "research",
+            title: "Clinical Research",
+            description: "", "details": "",
+            showDetailsPane: 1, showDetailsSection: 1
+        },
+        {
+            group: "facilities",
+            folder: "eecp",
+            title: "EECP (Enhanced External Counterpulsation) - Cardiac Care",
+            description: "Advanced Non-Invasive Cardiac Therapy",
+            details:"",
+            detailsHtml: `
+                <div class="eecp-content">
+                    <section class="eecp-section eecp-contributor">
+                        <h3>Medical Information</h3>
+                        <strong>Dr. Nitin Ghaisas</strong>
+                    </section>
+                    <section class="eecp-section">
+                        <h3>Introduction to EECP</h3>
+                        <p>
+                            Enhanced External Counterpulsation (EECP) is a
+                            non-invasive cardiac therapy used mainly for
+                            selected patients with chronic stable angina
+                            and certain cardiovascular conditions.
+                        </p>
+                        <p>
+                            The treatment uses specially designed inflatable
+                            cuffs placed around the calves, thighs and
+                            buttocks. These cuffs inflate and deflate in
+                            synchronization with the patient's heartbeat.
+                        </p>
+                    </section>
+                    <section class="eecp-section">
+                        <h3>How Does EECP Work?</h3>
+                        <ul>
+                            <li>
+                                <strong>During Diastole:</strong>
+                                The cuffs inflate sequentially to help
+                                increase blood flow towards the heart.
+                            </li>
+                            <li>
+                                <strong>Before Systole:</strong>
+                                The cuffs deflate rapidly, helping reduce
+                                resistance against which the heart pumps.
+                            </li>
+                        </ul>
+                    </section>
+                    <section class="eecp-section">
+                        <h3>Importance & Benefits of EECP</h3>
+                        <ul>
+                            <li>
+                                <strong>Improves Blood Circulation:</strong>
+                                Supports blood flow to the heart muscle.
+                            </li>
+                            <li>
+                                <strong>Reduces Chest Pain:</strong>
+                                May reduce the frequency and severity
+                                of angina symptoms.
+                            </li>
+                            <li>
+                                <strong>Non-Invasive Treatment:</strong>
+                                Does not require surgery, injections
+                                or catheterization.
+                            </li>
+                            <li>
+                                <strong>Supports Heart Function:</strong>
+                                May improve cardiovascular efficiency
+                                in selected patients.
+                            </li>
+                            <li>
+                                <strong>Reduces Heart Workload:</strong>
+                                Helps reduce the workload of the heart.
+                            </li>
+                            <li>
+                                <strong>Promotes Collateral Circulation:</strong>
+                                May encourage the development of
+                                alternative small blood vessels.
+                            </li>
+                            <li>
+                                <strong>Improves Exercise Capacity:</strong>
+                                May help patients perform daily activities
+                                with less discomfort.
+                            </li>
+                            <li>
+                                <strong>Enhances Quality of Life:</strong>
+                                May improve physical activity and
+                                overall well-being.
+                            </li>
+                            <li>
+                                <strong>Additional Cardiac Care Option:</strong>
+                                Can be considered for selected patients
+                                with persistent angina symptoms.
+                            </li>
+                            <li>
+                                <strong>Outpatient Treatment:</strong>
+                                Generally performed without requiring
+                                hospital admission.
+                            </li>
+                        </ul>
+                    </section>
+                    <section class="eecp-section">
+                        <h3>Who May Benefit From EECP?</h3>
+                        <ul>
+                            <li>Patients experiencing chronic stable angina.</li>
+                            <li>
+                                Patients with persistent symptoms despite
+                                appropriate medical treatment.
+                            </li>
+                            <li>
+                                Patients who are not suitable candidates
+                                for certain invasive cardiac procedures.
+                            </li>
+                        </ul>
+                    </section>
+                    <section class="eecp-section">
+                        <h3>Why Is EECP Important?</h3>
+                        <p>
+                            EECP provides an additional non-invasive
+                            treatment option for selected patients with
+                            chronic heart-related chest pain. It aims to
+                            improve blood circulation, reduce angina
+                            symptoms and support everyday activities.
+                        </p>
+                    </section>
+                    <section class="eecp-section eecp-medical-note">
+                        <h3>Important Medical Information</h3>
+                        <p>
+                            EECP is not a replacement for prescribed cardiac
+                            medicines, angioplasty or bypass surgery when
+                            these are medically indicated.
+                        </p>
+                        <p>
+                            Its suitability must be assessed individually
+                            by a qualified cardiologist.
+                        </p>
+                    </section>
+                </div>
+            `,
+            showDetailsPane: 1,
+            showDetailsSection: 1
+        },
     ];
 
     document.addEventListener("DOMContentLoaded", initializeGallery);
@@ -132,8 +276,15 @@
         if (config.showDetailsPane === 0) return false;
         if (config.showDetailsPane === 1) return true;
 
-        return Array.isArray(config.details) &&
-            config.details.some(item => typeof item === "string" && item.trim() !== "");
+        return (
+            (typeof config.detailsHtml === "string" &&
+                config.detailsHtml.trim() !== "") ||
+            (Array.isArray(config.details) &&
+                config.details.some(item =>
+                    typeof item === "string" &&
+                    item.trim() !== ""
+                ))
+        );
     }
 
     async function initializeGallery() {
@@ -408,7 +559,43 @@
             photoHint.className = "facility-gallery-photo-hint";
             photoHint.textContent = "Click a photograph to enlarge";
 
-            photoPanel.append(mainPhotoButton, thumbnailsHeading, thumbnails, photoHint);
+            if (category.showDetailsSection === 1) {
+                if (category.showDetailsSection === 1) {
+                    photoPanel.appendChild(mainPhotoButton);
+
+                    const detailsButton = document.createElement("button");
+                    detailsButton.type = "button";
+                    detailsButton.className = "eecp-details-button";
+                    detailsButton.textContent = "Discover EECP Treatment ↓";
+
+                    detailsButton.addEventListener("click", (event) => {
+                        event.stopPropagation();
+
+                        detailsPanel.scrollIntoView({
+                            behavior: "smooth",
+                            block: "start"
+                        });
+                    });
+
+                    photoPanel.appendChild(detailsButton);
+
+                } else {
+                    photoPanel.append(
+                        mainPhotoButton,
+                        thumbnailsHeading,
+                        thumbnails,
+                        photoHint
+                    );
+                }
+
+            } else {
+                photoPanel.append(
+                    mainPhotoButton,
+                    thumbnailsHeading,
+                    thumbnails,
+                    photoHint
+                );
+            }
 
             const detailsPanel = document.createElement("aside");
             detailsPanel.className = "facility-gallery-details";
@@ -422,36 +609,62 @@
             detailsDescription.className = "facility-gallery-details-description";
             detailsDescription.textContent = category.description || "";
 
-            const listHeading = document.createElement("h3");
-            listHeading.className = "facility-gallery-details-heading";
-            listHeading.textContent = "Facilities";
-
-            const list = document.createElement("ul");
-            list.className = "facility-gallery-details-list";
 
             const detailItems = Array.isArray(category.details)
-                ? category.details.filter(item => typeof item === "string" && item.trim() !== "")
+                ? category.details.filter(item =>
+                    typeof item === "string" && item.trim() !== ""
+                )
                 : [];
 
-            detailItems.forEach(item => {
-                const listItem = document.createElement("li");
-                listItem.textContent = item;
-                if (/^-{3,}$/.test(item.trim())) {
-                    listItem.className = "facility-gallery-details-separator";
-                    listItem.setAttribute("aria-hidden", "true");
-                }
-                list.appendChild(listItem);
-            });
+            // EECP and other facilities with custom HTML presentation
+            if (typeof category.detailsHtml === "string" &&
+                category.detailsHtml.trim() !== "") {
 
-            detailsPanel.append(detailsHeading);
-            if (detailsDescription.textContent) detailsPanel.append(detailsDescription);
-            if (detailItems.length) {
+                const customDetails = document.createElement("div");
+                customDetails.className = "facility-custom-details";
+
+                // Only use trusted, developer-authored HTML from CATEGORY_CONFIG.
+                customDetails.innerHTML = category.detailsHtml;
+
+                detailsPanel.append(customDetails);
+
+            } else if (detailItems.length) {
+
+                // Existing presentation for all other facilities
+                const listHeading = document.createElement("h3");
+                listHeading.className = "facility-gallery-details-heading";
+                listHeading.textContent = "Facilities";
+
+                const list = document.createElement("ul");
+                list.className = "facility-gallery-details-list";
+
+                detailItems.forEach(item => {
+                    const listItem = document.createElement("li");
+                    listItem.textContent = item;
+
+                    if (/^-{3,}$/.test(item.trim())) {
+                        listItem.className = "facility-gallery-details-separator";
+                        listItem.setAttribute("aria-hidden", "true");
+                    }
+
+                    list.appendChild(listItem);
+                });
+
                 detailsPanel.append(listHeading, list);
+
             } else {
+
                 const emptyMessage = document.createElement("p");
                 emptyMessage.className = "facility-gallery-details-empty";
-                emptyMessage.textContent = "Facility details will be updated soon.";
+                emptyMessage.textContent =
+                    "";
+
                 detailsPanel.append(emptyMessage);
+            }
+
+            // Apply vertical layout only to categories configured for it
+            if (category.showDetailsSection === 1) {
+                experience.classList.add("facility-details-below-layout");
             }
 
             experience.append(photoPanel, detailsPanel);
